@@ -12,8 +12,8 @@
                 <option name="@string/lavender" overlapStyle="@style/PowerLiqLavender"/>
                 <option name="@string/mint" overlapStyle="@style/PowerLiqMint"/>
             </radio>
-            <option key="simple_seek" name="@string/simple_seek" overlapStyle="@com.maxmpz.audioplayer:style/ActivityTheme_Whitepro_StaticSeekbar" checkedByDefault="false"/>
             <option key="alternative" name="@string/alternative" overlapAttr="@com.maxmpz.audioplayer:attr/overlap_alt_layout" checkedByDefault="false"/>
+            <option key="simple_seek" name="@string/simple_seek" overlapAttr="@com.maxmpz.audioplayer:attr/overlap_plain_seekbar" checkedByDefault="true"/>
         </category>
     </skin>
 </skins>
