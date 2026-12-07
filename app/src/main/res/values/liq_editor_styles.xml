@@ -1857,10 +1857,6 @@
 <style name="LiqGlintBright" parent="">
 <item name="liq_button_glint">#60FFFFFF</item>
 </style>
-<style name="LiqCatsShow" parent="">
-<item name="liq_category_visibility">0</item>
-</style>
-<style name="LiqCatsHide" parent="">
-<item name="liq_category_visibility">8</item>
-</style>
+<style name="LiqCatsShow" parent=""><item name="com.maxmpz.audioplayer:TopPrevCat">@style/RefTopPrevCat</item><item name="com.maxmpz.audioplayer:TopNextCat">@style/RefTopNextCat</item></style>
+<style name="LiqCatsHide" parent=""><item name="com.maxmpz.audioplayer:TopPrevCat">@style/LiqHiddenPrevCat</item><item name="com.maxmpz.audioplayer:TopNextCat">@style/LiqHiddenNextCat</item></style>
 </resources>

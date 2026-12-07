@@ -36,5 +36,4 @@
 <attr name="liq_nav_size" format="dimension"/>
 <attr name="liq_nav_radius" format="dimension"/>
 <attr name="liq_button_glint" format="color"/>
-<attr name="liq_category_visibility" format="integer"/>
 </resources>

@@ -47,7 +47,7 @@ jobs:
               previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[] | select(.expired == false and (.name | startswith("PowerLiq-")) and .workflow_run.head_branch == "main")][0] | [.workflow_run.id,.name] | @tsv')
               if [ -n "$previous" ]; then
                 read -r run name <<< "$previous"
-                gh run download "$run" -n "$name" -D "$RUNNER_TEMP/previous-ids" || true
+                if [ -n "$run" ] && [ -n "$name" ]; then gh run download "$run" -n "$name" -D "$RUNNER_TEMP/previous-ids" || true; fi
                 if [ -f "$RUNNER_TEMP/previous-ids/powerliq-resource-ids.txt" ]; then cp "$RUNNER_TEMP/previous-ids/powerliq-resource-ids.txt" stable-ids.txt; fi
               fi
             fi

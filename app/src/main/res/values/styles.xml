@@ -146,7 +146,6 @@
 <item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbar</item>
 <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheet</item>
 <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwo</item>
-<item name="liq_category_visibility">0</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF171719</item>
 <item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
 <item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
@@ -333,7 +332,6 @@
 <item name="android:layout_marginRight">?attr/liq_category_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
-<item name="android:visibility">?attr/liq_category_visibility</item>
 </style>
 <style name="RefTopNextCat" parent="com.maxmpz.audioplayer:style/TopNextCat">
 <item name="android:layout_width">?attr/liq_small_size</item>
@@ -345,7 +343,6 @@
 <item name="android:layout_marginLeft">?attr/liq_category_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
-<item name="android:visibility">?attr/liq_category_visibility</item>
 </style>
 <style name="RefTopTrackElapsed" parent="com.maxmpz.audioplayer:style/TopTrackElapsedMoreButtons">
 <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/waveseek</item>
@@ -465,4 +462,6 @@
 <item name="android:scaleX">?attr/liq_time_scale</item>
 <item name="android:scaleY">?attr/liq_time_scale</item>
 </style>
+<style name="LiqHiddenPrevCat" parent="RefTopPrevCat"><item name="android:visibility">gone</item></style>
+<style name="LiqHiddenNextCat" parent="RefTopNextCat"><item name="android:visibility">gone</item></style>
 </resources>
