@@ -10,3 +10,6 @@ Use the SDK's native plain seekbar overlay, selected after the alternative layou
 
 ## 0.2.0
 Reference-inspired layout: compact waveform near artwork, independent transport row, understated neutral glass, transparent navigation option, alternate linear seekbar. Experimental scene overrides; verify layout on device before treating as final. On upgrade select the new reference layout and no-background option explicitly if old settings were retained. No true refraction.
+
+## 0.3.0
+Native granular editor, independent controls across seven pages. Reference-only geometry options retain the 0.2 layout. Glass is gradient-based. Resource IDs emitted with the build for future pinning. Device verification required; overlapping controls are possible at extreme sizes. The settings architecture is independently implemented using the official SDK; no assets or code from other commercial skins are included.

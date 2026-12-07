@@ -1,0 +1,1793 @@
+<resources>
+<style name="LiqCfg_artcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">0dp</item>
+</style>
+<style name="LiqCfg_artcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">2dp</item>
+</style>
+<style name="LiqCfg_artcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">4dp</item>
+</style>
+<style name="LiqCfg_artcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">6dp</item>
+</style>
+<style name="LiqCfg_artcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">8dp</item>
+</style>
+<style name="LiqCfg_artcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">10dp</item>
+</style>
+<style name="LiqCfg_artcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">12dp</item>
+</style>
+<style name="LiqCfg_artcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">14dp</item>
+</style>
+<style name="LiqCfg_artcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">16dp</item>
+</style>
+<style name="LiqCfg_artcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">18dp</item>
+</style>
+<style name="LiqCfg_artcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">20dp</item>
+</style>
+<style name="LiqCfg_artcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">22dp</item>
+</style>
+<style name="LiqCfg_artcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">24dp</item>
+</style>
+<style name="LiqCfg_artcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">26dp</item>
+</style>
+<style name="LiqCfg_artcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">28dp</item>
+</style>
+<style name="LiqCfg_artcorner_15" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">30dp</item>
+</style>
+<style name="LiqCfg_artcorner_16" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">32dp</item>
+</style>
+<style name="LiqCfg_artcorner_17" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">34dp</item>
+</style>
+<style name="LiqCfg_artcorner_18" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">36dp</item>
+</style>
+<style name="LiqCfg_artcorner_19" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">38dp</item>
+</style>
+<style name="LiqCfg_artcorner_20" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">40dp</item>
+</style>
+<style name="LiqCfg_artcorner_21" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">42dp</item>
+</style>
+<style name="LiqCfg_artcorner_22" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">44dp</item>
+</style>
+<style name="LiqCfg_artcorner_23" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">46dp</item>
+</style>
+<style name="LiqCfg_artcorner_24" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">48dp</item>
+</style>
+<style name="LiqCfg_artcorner_25" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">50dp</item>
+</style>
+<style name="LiqCfg_artcorner_26" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">52dp</item>
+</style>
+<style name="LiqCfg_artcorner_27" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">54dp</item>
+</style>
+<style name="LiqCfg_artcorner_28" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">56dp</item>
+</style>
+<style name="LiqCfg_artcorner_29" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">58dp</item>
+</style>
+<style name="LiqCfg_artcorner_30" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">60dp</item>
+</style>
+<style name="LiqCfg_artcorner_31" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">62dp</item>
+</style>
+<style name="LiqCfg_artcorner_32" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">64dp</item>
+</style>
+<style name="LiqCfg_trackcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">0dp</item>
+</style>
+<style name="LiqCfg_trackcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">2dp</item>
+</style>
+<style name="LiqCfg_trackcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">4dp</item>
+</style>
+<style name="LiqCfg_trackcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">6dp</item>
+</style>
+<style name="LiqCfg_trackcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">8dp</item>
+</style>
+<style name="LiqCfg_trackcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">10dp</item>
+</style>
+<style name="LiqCfg_trackcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">12dp</item>
+</style>
+<style name="LiqCfg_trackcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">14dp</item>
+</style>
+<style name="LiqCfg_trackcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">16dp</item>
+</style>
+<style name="LiqCfg_trackcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">18dp</item>
+</style>
+<style name="LiqCfg_trackcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">20dp</item>
+</style>
+<style name="LiqCfg_trackcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">22dp</item>
+</style>
+<style name="LiqCfg_trackcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">24dp</item>
+</style>
+<style name="LiqCfg_trackcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">26dp</item>
+</style>
+<style name="LiqCfg_trackcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">28dp</item>
+</style>
+<style name="LiqCfg_trackcorner_15" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">30dp</item>
+</style>
+<style name="LiqCfg_trackcorner_16" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">32dp</item>
+</style>
+<style name="LiqCfg_trackcorner_17" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">34dp</item>
+</style>
+<style name="LiqCfg_trackcorner_18" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">36dp</item>
+</style>
+<style name="LiqCfg_trackcorner_19" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">38dp</item>
+</style>
+<style name="LiqCfg_trackcorner_20" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">40dp</item>
+</style>
+<style name="LiqCfg_albumcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">0dp</item>
+</style>
+<style name="LiqCfg_albumcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">2dp</item>
+</style>
+<style name="LiqCfg_albumcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">4dp</item>
+</style>
+<style name="LiqCfg_albumcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">6dp</item>
+</style>
+<style name="LiqCfg_albumcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">8dp</item>
+</style>
+<style name="LiqCfg_albumcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">10dp</item>
+</style>
+<style name="LiqCfg_albumcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">12dp</item>
+</style>
+<style name="LiqCfg_albumcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">14dp</item>
+</style>
+<style name="LiqCfg_albumcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">16dp</item>
+</style>
+<style name="LiqCfg_albumcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">18dp</item>
+</style>
+<style name="LiqCfg_albumcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">20dp</item>
+</style>
+<style name="LiqCfg_albumcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">22dp</item>
+</style>
+<style name="LiqCfg_albumcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">24dp</item>
+</style>
+<style name="LiqCfg_albumcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">26dp</item>
+</style>
+<style name="LiqCfg_albumcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">28dp</item>
+</style>
+<style name="LiqCfg_albumcorner_15" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">30dp</item>
+</style>
+<style name="LiqCfg_albumcorner_16" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">32dp</item>
+</style>
+<style name="LiqCfg_albumcorner_17" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">34dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">34dp</item>
+</style>
+<style name="LiqCfg_albumcorner_18" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">36dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">36dp</item>
+</style>
+<style name="LiqCfg_albumcorner_19" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">38dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">38dp</item>
+</style>
+<style name="LiqCfg_albumcorner_20" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">40dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">40dp</item>
+</style>
+<style name="LiqCfg_albumcorner_21" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">42dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">42dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">42dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">42dp</item>
+</style>
+<style name="LiqCfg_albumcorner_22" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">44dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">44dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">44dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">44dp</item>
+</style>
+<style name="LiqCfg_albumcorner_23" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">46dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">46dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">46dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">46dp</item>
+</style>
+<style name="LiqCfg_albumcorner_24" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">48dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">48dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">48dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">48dp</item>
+</style>
+<style name="LiqCfg_albumcorner_25" parent="">
+<item name="com.maxmpz.audioplayer:corners_aa_albums">50dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">50dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">50dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">50dp</item>
+</style>
+<style name="LiqCfg_artshadow_0" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">0dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">5dp</item>
+</style>
+<style name="LiqCfg_artshadow_1" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">1dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">5dp</item>
+</style>
+<style name="LiqCfg_artshadow_2" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">2dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">5dp</item>
+</style>
+<style name="LiqCfg_artshadow_3" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">3dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">5dp</item>
+</style>
+<style name="LiqCfg_artshadow_4" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">5dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">6dp</item>
+</style>
+<style name="LiqCfg_artshadow_5" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">5dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">6dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">7dp</item>
+</style>
+<style name="LiqCfg_artshadow_6" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">6dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">7dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">8dp</item>
+</style>
+<style name="LiqCfg_artshadow_7" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">7dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">8dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">9dp</item>
+</style>
+<style name="LiqCfg_artshadow_8" parent="">
+<item name="com.maxmpz.audioplayer:aa_elevation">8dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation">9dp</item>
+<item name="com.maxmpz.audioplayer:over_aa_elevation_plus">10dp</item>
+</style>
+<style name="LiqCfg_libshadow_0" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">0dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">0dp</item>
+</style>
+<style name="LiqCfg_libshadow_1" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">1dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">1dp</item>
+</style>
+<style name="LiqCfg_libshadow_2" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">2dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">2dp</item>
+</style>
+<style name="LiqCfg_libshadow_3" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">3dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">3dp</item>
+</style>
+<style name="LiqCfg_libshadow_4" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">4dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">4dp</item>
+</style>
+<style name="LiqCfg_libshadow_5" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">5dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">5dp</item>
+</style>
+<style name="LiqCfg_libshadow_6" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">6dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">6dp</item>
+</style>
+<style name="LiqCfg_libshadow_7" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">7dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">7dp</item>
+</style>
+<style name="LiqCfg_libshadow_8" parent="">
+<item name="com.maxmpz.audioplayer:list_aa_elevation">8dp</item>
+<item name="com.maxmpz.audioplayer:grid_aa_elevation">8dp</item>
+</style>
+<style name="LiqCfg_artscale_0" parent="">
+<item name="liq_art_scale">0.6825</item>
+<item name="liq_art_scale_playing">0.7</item>
+</style>
+<style name="LiqCfg_artscale_1" parent="">
+<item name="liq_art_scale">0.73125</item>
+<item name="liq_art_scale_playing">0.75</item>
+</style>
+<style name="LiqCfg_artscale_2" parent="">
+<item name="liq_art_scale">0.78</item>
+<item name="liq_art_scale_playing">0.8</item>
+</style>
+<style name="LiqCfg_artscale_3" parent="">
+<item name="liq_art_scale">0.82875</item>
+<item name="liq_art_scale_playing">0.85</item>
+</style>
+<style name="LiqCfg_artscale_4" parent="">
+<item name="liq_art_scale">0.8775</item>
+<item name="liq_art_scale_playing">0.9</item>
+</style>
+<style name="LiqCfg_artscale_5" parent="">
+<item name="liq_art_scale">0.9262499999999999</item>
+<item name="liq_art_scale_playing">0.95</item>
+</style>
+<style name="LiqCfg_artscale_6" parent="">
+<item name="liq_art_scale">0.975</item>
+<item name="liq_art_scale_playing">1</item>
+</style>
+<style name="LiqRefArt" parent="com.maxmpz.audioplayer:style/Alt_ItemTrackAAImage_scene_aa">
+<item name="com.maxmpz.audioplayer:scale">?attr/liq_art_scale</item>
+</style>
+<style name="LiqRefArtPlaying" parent="com.maxmpz.audioplayer:style/ItemTrackAAImage_scene_aa_playing">
+<item name="com.maxmpz.audioplayer:scale">?attr/liq_art_scale_playing</item>
+</style>
+<style name="LiqCfg_playsize_0" parent="">
+<item name="liq_play_size">48dp</item>
+<item name="liq_play_y">52dp</item>
+</style>
+<style name="LiqCfg_playsize_1" parent="">
+<item name="liq_play_size">52dp</item>
+<item name="liq_play_y">50dp</item>
+</style>
+<style name="LiqCfg_playsize_2" parent="">
+<item name="liq_play_size">56dp</item>
+<item name="liq_play_y">48dp</item>
+</style>
+<style name="LiqCfg_playsize_3" parent="">
+<item name="liq_play_size">60dp</item>
+<item name="liq_play_y">46dp</item>
+</style>
+<style name="LiqCfg_playsize_4" parent="">
+<item name="liq_play_size">64dp</item>
+<item name="liq_play_y">44dp</item>
+</style>
+<style name="LiqCfg_playsize_5" parent="">
+<item name="liq_play_size">68dp</item>
+<item name="liq_play_y">42dp</item>
+</style>
+<style name="LiqCfg_playsize_6" parent="">
+<item name="liq_play_size">72dp</item>
+<item name="liq_play_y">40dp</item>
+</style>
+<style name="LiqCfg_playsize_7" parent="">
+<item name="liq_play_size">76dp</item>
+<item name="liq_play_y">38dp</item>
+</style>
+<style name="LiqCfg_playsize_8" parent="">
+<item name="liq_play_size">80dp</item>
+<item name="liq_play_y">36dp</item>
+</style>
+<style name="LiqCfg_playsize_9" parent="">
+<item name="liq_play_size">84dp</item>
+<item name="liq_play_y">34dp</item>
+</style>
+<style name="LiqCfg_playsize_10" parent="">
+<item name="liq_play_size">88dp</item>
+<item name="liq_play_y">32dp</item>
+</style>
+<style name="LiqCfg_playsize_11" parent="">
+<item name="liq_play_size">92dp</item>
+<item name="liq_play_y">30dp</item>
+</style>
+<style name="LiqCfg_playsize_12" parent="">
+<item name="liq_play_size">96dp</item>
+<item name="liq_play_y">28dp</item>
+</style>
+<style name="LiqCfg_mediumsize_0" parent="">
+<item name="liq_medium_size">32dp</item>
+<item name="liq_medium_y">60dp</item>
+</style>
+<style name="LiqCfg_mediumsize_1" parent="">
+<item name="liq_medium_size">36dp</item>
+<item name="liq_medium_y">58dp</item>
+</style>
+<style name="LiqCfg_mediumsize_2" parent="">
+<item name="liq_medium_size">40dp</item>
+<item name="liq_medium_y">56dp</item>
+</style>
+<style name="LiqCfg_mediumsize_3" parent="">
+<item name="liq_medium_size">44dp</item>
+<item name="liq_medium_y">54dp</item>
+</style>
+<style name="LiqCfg_mediumsize_4" parent="">
+<item name="liq_medium_size">48dp</item>
+<item name="liq_medium_y">52dp</item>
+</style>
+<style name="LiqCfg_mediumsize_5" parent="">
+<item name="liq_medium_size">52dp</item>
+<item name="liq_medium_y">50dp</item>
+</style>
+<style name="LiqCfg_mediumsize_6" parent="">
+<item name="liq_medium_size">56dp</item>
+<item name="liq_medium_y">48dp</item>
+</style>
+<style name="LiqCfg_mediumsize_7" parent="">
+<item name="liq_medium_size">60dp</item>
+<item name="liq_medium_y">46dp</item>
+</style>
+<style name="LiqCfg_mediumsize_8" parent="">
+<item name="liq_medium_size">64dp</item>
+<item name="liq_medium_y">44dp</item>
+</style>
+<style name="LiqCfg_mediumsize_9" parent="">
+<item name="liq_medium_size">68dp</item>
+<item name="liq_medium_y">42dp</item>
+</style>
+<style name="LiqCfg_smallsize_0" parent="">
+<item name="liq_small_size">20dp</item>
+<item name="liq_small_y">66dp</item>
+</style>
+<style name="LiqCfg_smallsize_1" parent="">
+<item name="liq_small_size">24dp</item>
+<item name="liq_small_y">64dp</item>
+</style>
+<style name="LiqCfg_smallsize_2" parent="">
+<item name="liq_small_size">28dp</item>
+<item name="liq_small_y">62dp</item>
+</style>
+<style name="LiqCfg_smallsize_3" parent="">
+<item name="liq_small_size">32dp</item>
+<item name="liq_small_y">60dp</item>
+</style>
+<style name="LiqCfg_smallsize_4" parent="">
+<item name="liq_small_size">36dp</item>
+<item name="liq_small_y">58dp</item>
+</style>
+<style name="LiqCfg_smallsize_5" parent="">
+<item name="liq_small_size">40dp</item>
+<item name="liq_small_y">56dp</item>
+</style>
+<style name="LiqCfg_smallsize_6" parent="">
+<item name="liq_small_size">44dp</item>
+<item name="liq_small_y">54dp</item>
+</style>
+<style name="LiqCfg_rowposition_0" parent="">
+<item name="liq_transport_shift">-16dp</item>
+</style>
+<style name="LiqCfg_rowposition_1" parent="">
+<item name="liq_transport_shift">-12dp</item>
+</style>
+<style name="LiqCfg_rowposition_2" parent="">
+<item name="liq_transport_shift">-8dp</item>
+</style>
+<style name="LiqCfg_rowposition_3" parent="">
+<item name="liq_transport_shift">-4dp</item>
+</style>
+<style name="LiqCfg_rowposition_4" parent="">
+<item name="liq_transport_shift">0dp</item>
+</style>
+<style name="LiqCfg_rowposition_5" parent="">
+<item name="liq_transport_shift">4dp</item>
+</style>
+<style name="LiqCfg_rowposition_6" parent="">
+<item name="liq_transport_shift">8dp</item>
+</style>
+<style name="LiqCfg_rowposition_7" parent="">
+<item name="liq_transport_shift">12dp</item>
+</style>
+<style name="LiqCfg_rowposition_8" parent="">
+<item name="liq_transport_shift">16dp</item>
+</style>
+<style name="LiqCfg_buttongap_0" parent="">
+<item name="liq_transport_gap">2dp</item>
+</style>
+<style name="LiqCfg_buttongap_1" parent="">
+<item name="liq_transport_gap">4dp</item>
+</style>
+<style name="LiqCfg_buttongap_2" parent="">
+<item name="liq_transport_gap">6dp</item>
+</style>
+<style name="LiqCfg_buttongap_3" parent="">
+<item name="liq_transport_gap">8dp</item>
+</style>
+<style name="LiqCfg_buttongap_4" parent="">
+<item name="liq_transport_gap">10dp</item>
+</style>
+<style name="LiqCfg_buttongap_5" parent="">
+<item name="liq_transport_gap">12dp</item>
+</style>
+<style name="LiqCfg_buttongap_6" parent="">
+<item name="liq_transport_gap">14dp</item>
+</style>
+<style name="LiqCfg_buttongap_7" parent="">
+<item name="liq_transport_gap">16dp</item>
+</style>
+<style name="LiqCfg_buttongap_8" parent="">
+<item name="liq_transport_gap">18dp</item>
+</style>
+<style name="LiqCfg_categorygap_0" parent="">
+<item name="liq_category_gap">1dp</item>
+</style>
+<style name="LiqCfg_categorygap_1" parent="">
+<item name="liq_category_gap">3dp</item>
+</style>
+<style name="LiqCfg_categorygap_2" parent="">
+<item name="liq_category_gap">5dp</item>
+</style>
+<style name="LiqCfg_categorygap_3" parent="">
+<item name="liq_category_gap">7dp</item>
+</style>
+<style name="LiqCfg_categorygap_4" parent="">
+<item name="liq_category_gap">9dp</item>
+</style>
+<style name="LiqCfg_categorygap_5" parent="">
+<item name="liq_category_gap">11dp</item>
+</style>
+<style name="LiqCfg_categorygap_6" parent="">
+<item name="liq_category_gap">13dp</item>
+</style>
+<style name="LiqCfg_buttonshape_0" parent="">
+<item name="liq_button_radius">100dp</item>
+</style>
+<style name="LiqCfg_buttonshape_1" parent="">
+<item name="liq_button_radius">18dp</item>
+</style>
+<style name="LiqCfg_buttonshape_2" parent="">
+<item name="liq_button_radius">9dp</item>
+</style>
+<style name="LiqCfg_buttonshape_3" parent="">
+<item name="liq_button_radius">0dp</item>
+</style>
+<style name="LiqCfg_buttonfill_0" parent="">
+<item name="liq_button_top">#27FFFFFF</item>
+<item name="liq_button_mid">#20FFFFFF</item>
+<item name="liq_button_end">#15FFFFFF</item>
+</style>
+<style name="LiqCfg_buttonfill_1" parent="">
+<item name="liq_button_top">#55FFFFFF</item>
+<item name="liq_button_mid">#38FFFFFF</item>
+<item name="liq_button_end">#28FFFFFF</item>
+</style>
+<style name="LiqCfg_buttonfill_2" parent="">
+<item name="liq_button_top">#A0282C34</item>
+<item name="liq_button_mid">#90242A31</item>
+<item name="liq_button_end">#90121318</item>
+</style>
+<style name="LiqCfg_buttonfill_3" parent="">
+<item name="liq_button_top">#00000000</item>
+<item name="liq_button_mid">#00000000</item>
+<item name="liq_button_end">#00000000</item>
+</style>
+<style name="LiqCfg_buttonfill_4" parent="">
+<item name="liq_button_top">#FFF2F2F2</item>
+<item name="liq_button_mid">#FFE0E0E0</item>
+<item name="liq_button_end">#FFD0D0D0</item>
+</style>
+<style name="LiqCfg_buttonborder_0" parent="">
+<item name="liq_button_border">0dp</item>
+</style>
+<style name="LiqCfg_buttonborder_1" parent="">
+<item name="liq_button_border">1dp</item>
+</style>
+<style name="LiqCfg_buttonborder_2" parent="">
+<item name="liq_button_border">2dp</item>
+</style>
+<style name="LiqCfg_buttonborder_3" parent="">
+<item name="liq_button_border">3dp</item>
+</style>
+<style name="LiqCfg_borderopacity_0" parent="">
+<item name="liq_button_stroke">#00FFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_1" parent="">
+<item name="liq_button_stroke">#1AFFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_2" parent="">
+<item name="liq_button_stroke">#33FFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_3" parent="">
+<item name="liq_button_stroke">#4DFFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_4" parent="">
+<item name="liq_button_stroke">#66FFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_5" parent="">
+<item name="liq_button_stroke">#80FFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_6" parent="">
+<item name="liq_button_stroke">#99FFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_7" parent="">
+<item name="liq_button_stroke">#CCFFFFFF</item>
+</style>
+<style name="LiqCfg_borderopacity_8" parent="">
+<item name="liq_button_stroke">#FFFFFFFF</item>
+</style>
+<style name="LiqCfg_buttonink_0" parent="">
+<item name="liq_button_ink">#FFF7F7F7</item>
+</style>
+<style name="LiqCfg_buttonink_1" parent="">
+<item name="liq_button_ink">#FF101014</item>
+</style>
+<style name="LiqCfg_buttonink_2" parent="">
+<item name="liq_button_ink">#FFB9C1CB</item>
+</style>
+<style name="LiqCfg_buttonink_3" parent="">
+<item name="liq_button_ink">#FFBCE5FF</item>
+</style>
+<style name="LiqCfg_buttonink_4" parent="">
+<item name="liq_button_ink">#FFFFB9C4</item>
+</style>
+<style name="LiqCfg_buttonink_5" parent="">
+<item name="liq_button_ink">#FFE45A65</item>
+</style>
+<style name="LiqCfg_buttonink_6" parent="">
+<item name="liq_button_ink">#FFB0F0D8</item>
+</style>
+<style name="LiqCfg_waveheight_0" parent="">
+<item name="liq_wave_height">12dp</item>
+</style>
+<style name="LiqCfg_waveheight_1" parent="">
+<item name="liq_wave_height">15dp</item>
+</style>
+<style name="LiqCfg_waveheight_2" parent="">
+<item name="liq_wave_height">18dp</item>
+</style>
+<style name="LiqCfg_waveheight_3" parent="">
+<item name="liq_wave_height">21dp</item>
+</style>
+<style name="LiqCfg_waveheight_4" parent="">
+<item name="liq_wave_height">24dp</item>
+</style>
+<style name="LiqCfg_waveheight_5" parent="">
+<item name="liq_wave_height">27dp</item>
+</style>
+<style name="LiqCfg_waveheight_6" parent="">
+<item name="liq_wave_height">30dp</item>
+</style>
+<style name="LiqCfg_waveheight_7" parent="">
+<item name="liq_wave_height">33dp</item>
+</style>
+<style name="LiqCfg_waveheight_8" parent="">
+<item name="liq_wave_height">36dp</item>
+</style>
+<style name="LiqCfg_waveheight_9" parent="">
+<item name="liq_wave_height">39dp</item>
+</style>
+<style name="LiqCfg_waveheight_10" parent="">
+<item name="liq_wave_height">42dp</item>
+</style>
+<style name="LiqCfg_waveheight_11" parent="">
+<item name="liq_wave_height">45dp</item>
+</style>
+<style name="LiqCfg_waveheight_12" parent="">
+<item name="liq_wave_height">48dp</item>
+</style>
+<style name="LiqCfg_waveposition_0" parent="">
+<item name="liq_wave_margin">0dp</item>
+</style>
+<style name="LiqCfg_waveposition_1" parent="">
+<item name="liq_wave_margin">2dp</item>
+</style>
+<style name="LiqCfg_waveposition_2" parent="">
+<item name="liq_wave_margin">4dp</item>
+</style>
+<style name="LiqCfg_waveposition_3" parent="">
+<item name="liq_wave_margin">6dp</item>
+</style>
+<style name="LiqCfg_waveposition_4" parent="">
+<item name="liq_wave_margin">8dp</item>
+</style>
+<style name="LiqCfg_waveposition_5" parent="">
+<item name="liq_wave_margin">10dp</item>
+</style>
+<style name="LiqCfg_waveposition_6" parent="">
+<item name="liq_wave_margin">12dp</item>
+</style>
+<style name="LiqCfg_waveposition_7" parent="">
+<item name="liq_wave_margin">14dp</item>
+</style>
+<style name="LiqCfg_waveposition_8" parent="">
+<item name="liq_wave_margin">16dp</item>
+</style>
+<style name="LiqCfg_wavepadding_0" parent="">
+<item name="liq_wave_padding">8dp</item>
+</style>
+<style name="LiqCfg_wavepadding_1" parent="">
+<item name="liq_wave_padding">12dp</item>
+</style>
+<style name="LiqCfg_wavepadding_2" parent="">
+<item name="liq_wave_padding">16dp</item>
+</style>
+<style name="LiqCfg_wavepadding_3" parent="">
+<item name="liq_wave_padding">20dp</item>
+</style>
+<style name="LiqCfg_wavepadding_4" parent="">
+<item name="liq_wave_padding">24dp</item>
+</style>
+<style name="LiqCfg_wavepadding_5" parent="">
+<item name="liq_wave_padding">28dp</item>
+</style>
+<style name="LiqCfg_wavepadding_6" parent="">
+<item name="liq_wave_padding">32dp</item>
+</style>
+<style name="LiqCfg_wavepadding_7" parent="">
+<item name="liq_wave_padding">36dp</item>
+</style>
+<style name="LiqCfg_wavepadding_8" parent="">
+<item name="liq_wave_padding">40dp</item>
+</style>
+<style name="LiqCfg_wavepadding_9" parent="">
+<item name="liq_wave_padding">44dp</item>
+</style>
+<style name="LiqCfg_wavepadding_10" parent="">
+<item name="liq_wave_padding">48dp</item>
+</style>
+<style name="LiqCfg_wavebars_0" parent="">
+<item name="liq_wave_bars">24</item>
+</style>
+<style name="LiqCfg_wavebars_1" parent="">
+<item name="liq_wave_bars">36</item>
+</style>
+<style name="LiqCfg_wavebars_2" parent="">
+<item name="liq_wave_bars">48</item>
+</style>
+<style name="LiqCfg_wavebars_3" parent="">
+<item name="liq_wave_bars">60</item>
+</style>
+<style name="LiqCfg_wavebars_4" parent="">
+<item name="liq_wave_bars">72</item>
+</style>
+<style name="LiqCfg_wavebars_5" parent="">
+<item name="liq_wave_bars">84</item>
+</style>
+<style name="LiqCfg_wavebars_6" parent="">
+<item name="liq_wave_bars">96</item>
+</style>
+<style name="LiqCfg_wavebars_7" parent="">
+<item name="liq_wave_bars">108</item>
+</style>
+<style name="LiqCfg_wavebars_8" parent="">
+<item name="liq_wave_bars">120</item>
+</style>
+<style name="LiqCfg_wavegap_0" parent="">
+<item name="liq_wave_gap">0.5dp</item>
+</style>
+<style name="LiqCfg_wavegap_1" parent="">
+<item name="liq_wave_gap">1dp</item>
+</style>
+<style name="LiqCfg_wavegap_2" parent="">
+<item name="liq_wave_gap">1.5dp</item>
+</style>
+<style name="LiqCfg_wavegap_3" parent="">
+<item name="liq_wave_gap">2dp</item>
+</style>
+<style name="LiqCfg_wavegap_4" parent="">
+<item name="liq_wave_gap">2.5dp</item>
+</style>
+<style name="LiqCfg_wavegap_5" parent="">
+<item name="liq_wave_gap">3dp</item>
+</style>
+<style name="LiqCfg_wavegap_6" parent="">
+<item name="liq_wave_gap">4dp</item>
+</style>
+<style name="LiqCfg_wavemin_0" parent="">
+<item name="liq_wave_min">1dp</item>
+</style>
+<style name="LiqCfg_wavemin_1" parent="">
+<item name="liq_wave_min">2dp</item>
+</style>
+<style name="LiqCfg_wavemin_2" parent="">
+<item name="liq_wave_min">3dp</item>
+</style>
+<style name="LiqCfg_wavemin_3" parent="">
+<item name="liq_wave_min">4dp</item>
+</style>
+<style name="LiqCfg_wavemin_4" parent="">
+<item name="liq_wave_min">5dp</item>
+</style>
+<style name="LiqCfg_wavemin_5" parent="">
+<item name="liq_wave_min">6dp</item>
+</style>
+<style name="LiqCfg_wavemin_6" parent="">
+<item name="liq_wave_min">7dp</item>
+</style>
+<style name="LiqCfg_wavemin_7" parent="">
+<item name="liq_wave_min">8dp</item>
+</style>
+<style name="LiqCfg_timesize_0" parent="">
+<item name="liq_time_scale">0.65</item>
+</style>
+<style name="LiqCfg_timesize_1" parent="">
+<item name="liq_time_scale">0.7</item>
+</style>
+<style name="LiqCfg_timesize_2" parent="">
+<item name="liq_time_scale">0.75</item>
+</style>
+<style name="LiqCfg_timesize_3" parent="">
+<item name="liq_time_scale">0.8</item>
+</style>
+<style name="LiqCfg_timesize_4" parent="">
+<item name="liq_time_scale">0.85</item>
+</style>
+<style name="LiqCfg_timesize_5" parent="">
+<item name="liq_time_scale">0.9</item>
+</style>
+<style name="LiqCfg_timesize_6" parent="">
+<item name="liq_time_scale">1</item>
+</style>
+<style name="LiqCfg_timesize_7" parent="">
+<item name="liq_time_scale">1.1</item>
+</style>
+<style name="LiqCfg_timeopacity_0" parent="">
+<item name="liq_time_ink">#4DFFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_1" parent="">
+<item name="liq_time_ink">#66FFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_2" parent="">
+<item name="liq_time_ink">#80FFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_3" parent="">
+<item name="liq_time_ink">#99FFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_4" parent="">
+<item name="liq_time_ink">#B3FFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_5" parent="">
+<item name="liq_time_ink">#CCFFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_6" parent="">
+<item name="liq_time_ink">#E6FFFFFF</item>
+</style>
+<style name="LiqCfg_timeopacity_7" parent="">
+<item name="liq_time_ink">#FFFFFFFF</item>
+</style>
+<style name="LiqCfg_timeinset_0" parent="">
+<item name="liq_time_margin">8dp</item>
+</style>
+<style name="LiqCfg_timeinset_1" parent="">
+<item name="liq_time_margin">10dp</item>
+</style>
+<style name="LiqCfg_timeinset_2" parent="">
+<item name="liq_time_margin">12dp</item>
+</style>
+<style name="LiqCfg_timeinset_3" parent="">
+<item name="liq_time_margin">14dp</item>
+</style>
+<style name="LiqCfg_timeinset_4" parent="">
+<item name="liq_time_margin">16dp</item>
+</style>
+<style name="LiqCfg_timeinset_5" parent="">
+<item name="liq_time_margin">18dp</item>
+</style>
+<style name="LiqCfg_timeinset_6" parent="">
+<item name="liq_time_margin">20dp</item>
+</style>
+<style name="LiqCfg_timeinset_7" parent="">
+<item name="liq_time_margin">22dp</item>
+</style>
+<style name="LiqCfg_timeinset_8" parent="">
+<item name="liq_time_margin">24dp</item>
+</style>
+<style name="LiqCfg_timeinset_9" parent="">
+<item name="liq_time_margin">26dp</item>
+</style>
+<style name="LiqCfg_timeinset_10" parent="">
+<item name="liq_time_margin">28dp</item>
+</style>
+<style name="LiqCfg_timeinset_11" parent="">
+<item name="liq_time_margin">30dp</item>
+</style>
+<style name="LiqCfg_timeinset_12" parent="">
+<item name="liq_time_margin">32dp</item>
+</style>
+<style name="LiqCfg_timeinset_13" parent="">
+<item name="liq_time_margin">34dp</item>
+</style>
+<style name="LiqCfg_timeinset_14" parent="">
+<item name="liq_time_margin">36dp</item>
+</style>
+<style name="LiqCfg_titlesize_0" parent="">
+<item name="liq_title_scale">0.75</item>
+</style>
+<style name="LiqCfg_titlesize_1" parent="">
+<item name="liq_title_scale">0.8</item>
+</style>
+<style name="LiqCfg_titlesize_2" parent="">
+<item name="liq_title_scale">0.85</item>
+</style>
+<style name="LiqCfg_titlesize_3" parent="">
+<item name="liq_title_scale">0.9</item>
+</style>
+<style name="LiqCfg_titlesize_4" parent="">
+<item name="liq_title_scale">0.95</item>
+</style>
+<style name="LiqCfg_titlesize_5" parent="">
+<item name="liq_title_scale">1</item>
+</style>
+<style name="LiqCfg_titlesize_6" parent="">
+<item name="liq_title_scale">1.05</item>
+</style>
+<style name="LiqCfg_titlesize_7" parent="">
+<item name="liq_title_scale">1.1</item>
+</style>
+<style name="LiqCfg_titlesize_8" parent="">
+<item name="liq_title_scale">1.15</item>
+</style>
+<style name="LiqCfg_artistsize_0" parent="">
+<item name="liq_line_scale">0.65</item>
+</style>
+<style name="LiqCfg_artistsize_1" parent="">
+<item name="liq_line_scale">0.7</item>
+</style>
+<style name="LiqCfg_artistsize_2" parent="">
+<item name="liq_line_scale">0.75</item>
+</style>
+<style name="LiqCfg_artistsize_3" parent="">
+<item name="liq_line_scale">0.8</item>
+</style>
+<style name="LiqCfg_artistsize_4" parent="">
+<item name="liq_line_scale">0.85</item>
+</style>
+<style name="LiqCfg_artistsize_5" parent="">
+<item name="liq_line_scale">0.9</item>
+</style>
+<style name="LiqCfg_artistsize_6" parent="">
+<item name="liq_line_scale">0.95</item>
+</style>
+<style name="LiqCfg_artistsize_7" parent="">
+<item name="liq_line_scale">1</item>
+</style>
+<style name="LiqCfg_artistsize_8" parent="">
+<item name="liq_line_scale">1.05</item>
+</style>
+<style name="LiqCfg_titleopacity_0" parent="">
+<item name="liq_title_ink">#80FFFFFF</item>
+</style>
+<style name="LiqCfg_titleopacity_1" parent="">
+<item name="liq_title_ink">#99FFFFFF</item>
+</style>
+<style name="LiqCfg_titleopacity_2" parent="">
+<item name="liq_title_ink">#B3FFFFFF</item>
+</style>
+<style name="LiqCfg_titleopacity_3" parent="">
+<item name="liq_title_ink">#CCFFFFFF</item>
+</style>
+<style name="LiqCfg_titleopacity_4" parent="">
+<item name="liq_title_ink">#E6FFFFFF</item>
+</style>
+<style name="LiqCfg_titleopacity_5" parent="">
+<item name="liq_title_ink">#FFFFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_0" parent="">
+<item name="liq_line_ink">#4DFFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_1" parent="">
+<item name="liq_line_ink">#66FFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_2" parent="">
+<item name="liq_line_ink">#80FFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_3" parent="">
+<item name="liq_line_ink">#99FFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_4" parent="">
+<item name="liq_line_ink">#B3FFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_5" parent="">
+<item name="liq_line_ink">#CCFFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_6" parent="">
+<item name="liq_line_ink">#E6FFFFFF</item>
+</style>
+<style name="LiqCfg_artistopacity_7" parent="">
+<item name="liq_line_ink">#FFFFFFFF</item>
+</style>
+<style name="LiqTitleText" parent="com.maxmpz.audioplayer:style/ItemTrackTitle_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
+<item name="android:textStyle">?attr/liq_title_weight</item>
+</style>
+<style name="LiqLineText" parent="com.maxmpz.audioplayer:style/ItemTrackLine2_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
+</style>
+<style name="LiqCfg_font_0" parent="">
+<item name="liq_font">sans-serif</item>
+</style>
+<style name="LiqCfg_font_1" parent="">
+<item name="liq_font">sans-serif-condensed</item>
+</style>
+<style name="LiqCfg_font_2" parent="">
+<item name="liq_font">sans-serif-light</item>
+</style>
+<style name="LiqCfg_font_3" parent="">
+<item name="liq_font">sans-serif-medium</item>
+</style>
+<style name="LiqCfg_font_4" parent="">
+<item name="liq_font">monospace</item>
+</style>
+<style name="LiqCfg_font_5" parent="">
+<item name="liq_font">serif</item>
+</style>
+<style name="LiqCfg_titleweight_0" parent="">
+<item name="liq_title_weight">0</item>
+</style>
+<style name="LiqCfg_titleweight_1" parent="">
+<item name="liq_title_weight">1</item>
+</style>
+<style name="LiqCfg_menubg_0" parent="">
+<item name="liq_menu_bg">@drawable/liq_small_outline</item>
+</style>
+<style name="LiqCfg_menubg_1" parent="">
+<item name="liq_menu_bg">#00000000</item>
+</style>
+<style name="LiqCfg_menubg_2" parent="">
+<item name="liq_menu_bg">@drawable/liq_play_glass_only</item>
+</style>
+<style name="LiqCfg_navsize_0" parent="">
+<item name="liq_nav_size">16dp</item>
+</style>
+<style name="LiqCfg_navsize_1" parent="">
+<item name="liq_nav_size">18dp</item>
+</style>
+<style name="LiqCfg_navsize_2" parent="">
+<item name="liq_nav_size">20dp</item>
+</style>
+<style name="LiqCfg_navsize_3" parent="">
+<item name="liq_nav_size">22dp</item>
+</style>
+<style name="LiqCfg_navsize_4" parent="">
+<item name="liq_nav_size">24dp</item>
+</style>
+<style name="LiqCfg_navsize_5" parent="">
+<item name="liq_nav_size">26dp</item>
+</style>
+<style name="LiqCfg_navsize_6" parent="">
+<item name="liq_nav_size">28dp</item>
+</style>
+<style name="LiqCfg_navsize_7" parent="">
+<item name="liq_nav_size">30dp</item>
+</style>
+<style name="LiqCfg_navsize_8" parent="">
+<item name="liq_nav_size">32dp</item>
+</style>
+<style name="LiqCfg_navinset_0" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">0dp</item>
+</style>
+<style name="LiqCfg_navinset_1" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">2dp</item>
+</style>
+<style name="LiqCfg_navinset_2" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">4dp</item>
+</style>
+<style name="LiqCfg_navinset_3" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">6dp</item>
+</style>
+<style name="LiqCfg_navinset_4" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">8dp</item>
+</style>
+<style name="LiqCfg_navinset_5" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">10dp</item>
+</style>
+<style name="LiqCfg_navinset_6" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">12dp</item>
+</style>
+<style name="LiqCfg_navinset_7" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">14dp</item>
+</style>
+<style name="LiqCfg_navinset_8" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">16dp</item>
+</style>
+<style name="LiqCfg_navinset_9" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">18dp</item>
+</style>
+<style name="LiqCfg_navinset_10" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">20dp</item>
+</style>
+<style name="LiqCfg_navinset_11" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">22dp</item>
+</style>
+<style name="LiqCfg_navinset_12" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">24dp</item>
+</style>
+<style name="LiqCfg_navinset_13" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">26dp</item>
+</style>
+<style name="LiqCfg_navinset_14" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginLR">28dp</item>
+</style>
+<style name="LiqCfg_navbottom_0" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">0dp</item>
+</style>
+<style name="LiqCfg_navbottom_1" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">2dp</item>
+</style>
+<style name="LiqCfg_navbottom_2" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">4dp</item>
+</style>
+<style name="LiqCfg_navbottom_3" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">6dp</item>
+</style>
+<style name="LiqCfg_navbottom_4" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">8dp</item>
+</style>
+<style name="LiqCfg_navbottom_5" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">10dp</item>
+</style>
+<style name="LiqCfg_navbottom_6" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">12dp</item>
+</style>
+<style name="LiqCfg_navbottom_7" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">14dp</item>
+</style>
+<style name="LiqCfg_navbottom_8" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">16dp</item>
+</style>
+<style name="LiqCfg_navbottom_9" parent="">
+<item name="com.maxmpz.audioplayer:navbar_marginB">18dp</item>
+</style>
+<style name="LiqCfg_navradius_0" parent="">
+<item name="liq_nav_radius">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
+</style>
+<style name="LiqCfg_navradius_1" parent="">
+<item name="liq_nav_radius">1dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">1dp</item>
+</style>
+<style name="LiqCfg_navradius_2" parent="">
+<item name="liq_nav_radius">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">2dp</item>
+</style>
+<style name="LiqCfg_navradius_3" parent="">
+<item name="liq_nav_radius">3dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">3dp</item>
+</style>
+<style name="LiqCfg_navradius_4" parent="">
+<item name="liq_nav_radius">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">4dp</item>
+</style>
+<style name="LiqCfg_navradius_5" parent="">
+<item name="liq_nav_radius">5dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">5dp</item>
+</style>
+<style name="LiqCfg_navradius_6" parent="">
+<item name="liq_nav_radius">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">6dp</item>
+</style>
+<style name="LiqCfg_navradius_7" parent="">
+<item name="liq_nav_radius">7dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">7dp</item>
+</style>
+<style name="LiqCfg_navradius_8" parent="">
+<item name="liq_nav_radius">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">8dp</item>
+</style>
+<style name="LiqCfg_navradius_9" parent="">
+<item name="liq_nav_radius">9dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">9dp</item>
+</style>
+<style name="LiqCfg_navradius_10" parent="">
+<item name="liq_nav_radius">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">10dp</item>
+</style>
+<style name="LiqCfg_navradius_11" parent="">
+<item name="liq_nav_radius">11dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">11dp</item>
+</style>
+<style name="LiqCfg_navradius_12" parent="">
+<item name="liq_nav_radius">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">12dp</item>
+</style>
+<style name="LiqCfg_navradius_13" parent="">
+<item name="liq_nav_radius">13dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">13dp</item>
+</style>
+<style name="LiqCfg_navradius_14" parent="">
+<item name="liq_nav_radius">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">14dp</item>
+</style>
+<style name="LiqCfg_navradius_15" parent="">
+<item name="liq_nav_radius">15dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">15dp</item>
+</style>
+<style name="LiqCfg_navradius_16" parent="">
+<item name="liq_nav_radius">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">16dp</item>
+</style>
+<style name="LiqCfg_navradius_17" parent="">
+<item name="liq_nav_radius">17dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">17dp</item>
+</style>
+<style name="LiqCfg_navradius_18" parent="">
+<item name="liq_nav_radius">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">18dp</item>
+</style>
+<style name="LiqCfg_navradius_19" parent="">
+<item name="liq_nav_radius">19dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">19dp</item>
+</style>
+<style name="LiqCfg_navradius_20" parent="">
+<item name="liq_nav_radius">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">20dp</item>
+</style>
+<style name="LiqCfg_navradius_21" parent="">
+<item name="liq_nav_radius">21dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">21dp</item>
+</style>
+<style name="LiqCfg_navradius_22" parent="">
+<item name="liq_nav_radius">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">22dp</item>
+</style>
+<style name="LiqCfg_navradius_23" parent="">
+<item name="liq_nav_radius">23dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">23dp</item>
+</style>
+<style name="LiqCfg_navradius_24" parent="">
+<item name="liq_nav_radius">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">24dp</item>
+</style>
+<style name="LiqCfg_navradius_25" parent="">
+<item name="liq_nav_radius">25dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">25dp</item>
+</style>
+<style name="LiqCfg_navradius_26" parent="">
+<item name="liq_nav_radius">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">26dp</item>
+</style>
+<style name="LiqCfg_navradius_27" parent="">
+<item name="liq_nav_radius">27dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">27dp</item>
+</style>
+<style name="LiqCfg_navradius_28" parent="">
+<item name="liq_nav_radius">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">28dp</item>
+</style>
+<style name="LiqCfg_navradius_29" parent="">
+<item name="liq_nav_radius">29dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">29dp</item>
+</style>
+<style name="LiqCfg_navradius_30" parent="">
+<item name="liq_nav_radius">30dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">30dp</item>
+</style>
+<style name="LiqCfg_navradius_31" parent="">
+<item name="liq_nav_radius">31dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">31dp</item>
+</style>
+<style name="LiqCfg_navradius_32" parent="">
+<item name="liq_nav_radius">32dp</item>
+<item name="com.maxmpz.audioplayer:corners_navbar">32dp</item>
+</style>
+<style name="LiqCfg_navcolor_0" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FF9C9C9F</item>
+</style>
+<style name="LiqCfg_navcolor_1" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFF5F5F5</item>
+</style>
+<style name="LiqCfg_navcolor_2" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FF68686C</item>
+</style>
+<style name="LiqCfg_navcolor_3" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFBCE5FF</item>
+</style>
+<style name="LiqCfg_navcolor_4" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE45A65</item>
+</style>
+<style name="LiqCfg_navcolor_5" parent="">
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFB0F0D8</item>
+</style>
+<style name="LiqCfg_blurintensity_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.5</item>
+</style>
+<style name="LiqCfg_blurintensity_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.75</item>
+</style>
+<style name="LiqCfg_blurintensity_2" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1</item>
+</style>
+<style name="LiqCfg_blurintensity_3" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1.25</item>
+</style>
+<style name="LiqCfg_blurintensity_4" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1.5</item>
+</style>
+<style name="LiqCfg_blurintensity_5" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1.75</item>
+</style>
+<style name="LiqCfg_blurintensity_6" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">2</item>
+</style>
+<style name="LiqCfg_blurintensity_7" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">2.5</item>
+</style>
+<style name="LiqCfg_blursaturation_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0</item>
+</style>
+<style name="LiqCfg_blursaturation_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0.5</item>
+</style>
+<style name="LiqCfg_blursaturation_2" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1</item>
+</style>
+<style name="LiqCfg_blursaturation_3" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.25</item>
+</style>
+<style name="LiqCfg_blursaturation_4" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
+</style>
+<style name="LiqCfg_blursaturation_5" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">2</item>
+</style>
+<style name="LiqCfg_blursaturation_6" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">2.25</item>
+</style>
+<style name="LiqCfg_blursaturation_7" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">2.5</item>
+</style>
+<style name="LiqCfg_blurdarken_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.25</item>
+</style>
+<style name="LiqCfg_blurdarken_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
+</style>
+<style name="LiqCfg_blurdarken_2" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.55</item>
+</style>
+<style name="LiqCfg_blurdarken_3" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.7</item>
+</style>
+<style name="LiqCfg_blurdarken_4" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.85</item>
+</style>
+<style name="LiqCfg_blurdarken_5" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
+</style>
+<style name="LiqCfg_blurlight_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.25</item>
+</style>
+<style name="LiqCfg_blurlight_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.4</item>
+</style>
+<style name="LiqCfg_blurlight_2" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.55</item>
+</style>
+<style name="LiqCfg_blurlight_3" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.7</item>
+</style>
+<style name="LiqCfg_blurlight_4" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.85</item>
+</style>
+<style name="LiqCfg_blurlight_5" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurLighten">1</item>
+</style>
+<style name="LiqCfg_minicorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">0dp</item>
+</style>
+<style name="LiqCfg_minicorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">2dp</item>
+</style>
+<style name="LiqCfg_minicorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">4dp</item>
+</style>
+<style name="LiqCfg_minicorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">6dp</item>
+</style>
+<style name="LiqCfg_minicorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">8dp</item>
+</style>
+<style name="LiqCfg_minicorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">10dp</item>
+</style>
+<style name="LiqCfg_minicorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">12dp</item>
+</style>
+<style name="LiqCfg_minicorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">14dp</item>
+</style>
+<style name="LiqCfg_minicorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">16dp</item>
+</style>
+<style name="LiqCfg_minicorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">18dp</item>
+</style>
+<style name="LiqCfg_minicorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">20dp</item>
+</style>
+<style name="LiqCfg_minicorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">22dp</item>
+</style>
+<style name="LiqCfg_minicorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">24dp</item>
+</style>
+<style name="LiqCfg_popupcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">0dp</item>
+</style>
+<style name="LiqCfg_popupcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">2dp</item>
+</style>
+<style name="LiqCfg_popupcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">4dp</item>
+</style>
+<style name="LiqCfg_popupcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">6dp</item>
+</style>
+<style name="LiqCfg_popupcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">8dp</item>
+</style>
+<style name="LiqCfg_popupcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">10dp</item>
+</style>
+<style name="LiqCfg_popupcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">12dp</item>
+</style>
+<style name="LiqCfg_popupcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">14dp</item>
+</style>
+<style name="LiqCfg_popupcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">16dp</item>
+</style>
+<style name="LiqCfg_popupcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">18dp</item>
+</style>
+<style name="LiqCfg_popupcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">20dp</item>
+</style>
+<style name="LiqCfg_popupcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">22dp</item>
+</style>
+<style name="LiqCfg_popupcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">24dp</item>
+</style>
+<style name="LiqCfg_popupcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">26dp</item>
+</style>
+<style name="LiqCfg_popupcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">28dp</item>
+</style>
+<style name="LiqCfg_popupcorner_15" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">30dp</item>
+</style>
+<style name="LiqCfg_popupcorner_16" parent="">
+<item name="com.maxmpz.audioplayer:corners_popup">32dp</item>
+</style>
+<style name="LiqCfg_searchcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">0dp</item>
+</style>
+<style name="LiqCfg_searchcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">2dp</item>
+</style>
+<style name="LiqCfg_searchcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">4dp</item>
+</style>
+<style name="LiqCfg_searchcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">6dp</item>
+</style>
+<style name="LiqCfg_searchcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">8dp</item>
+</style>
+<style name="LiqCfg_searchcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">10dp</item>
+</style>
+<style name="LiqCfg_searchcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">12dp</item>
+</style>
+<style name="LiqCfg_searchcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">14dp</item>
+</style>
+<style name="LiqCfg_searchcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">16dp</item>
+</style>
+<style name="LiqCfg_searchcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">18dp</item>
+</style>
+<style name="LiqCfg_searchcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">20dp</item>
+</style>
+<style name="LiqCfg_searchcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">22dp</item>
+</style>
+<style name="LiqCfg_searchcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">24dp</item>
+</style>
+<style name="LiqCfg_searchcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">26dp</item>
+</style>
+<style name="LiqCfg_searchcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">28dp</item>
+</style>
+<style name="LiqCfg_searchcorner_15" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">30dp</item>
+</style>
+<style name="LiqCfg_searchcorner_16" parent="">
+<item name="com.maxmpz.audioplayer:corners_searchbar">32dp</item>
+</style>
+<style name="LiqCfg_genericcorner_0" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">0dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">0dp</item>
+</style>
+<style name="LiqCfg_genericcorner_1" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">2dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">2dp</item>
+</style>
+<style name="LiqCfg_genericcorner_2" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">4dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">4dp</item>
+</style>
+<style name="LiqCfg_genericcorner_3" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">6dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">6dp</item>
+</style>
+<style name="LiqCfg_genericcorner_4" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">8dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">8dp</item>
+</style>
+<style name="LiqCfg_genericcorner_5" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">10dp</item>
+</style>
+<style name="LiqCfg_genericcorner_6" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">12dp</item>
+</style>
+<style name="LiqCfg_genericcorner_7" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">14dp</item>
+</style>
+<style name="LiqCfg_genericcorner_8" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">16dp</item>
+</style>
+<style name="LiqCfg_genericcorner_9" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">18dp</item>
+</style>
+<style name="LiqCfg_genericcorner_10" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">20dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">20dp</item>
+</style>
+<style name="LiqCfg_genericcorner_11" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">22dp</item>
+</style>
+<style name="LiqCfg_genericcorner_12" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">24dp</item>
+</style>
+<style name="LiqCfg_genericcorner_13" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">26dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">26dp</item>
+</style>
+<style name="LiqCfg_genericcorner_14" parent="">
+<item name="com.maxmpz.audioplayer:corners_medium">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">28dp</item>
+</style>
+<style name="LiqCfg_libbg_0" parent="">
+<item name="com.maxmpz.audioplayer:colorBgPrimary">#FF171719</item>
+</style>
+<style name="LiqCfg_libbg_1" parent="">
+<item name="com.maxmpz.audioplayer:colorBgPrimary">#FF000000</item>
+</style>
+<style name="LiqCfg_libbg_2" parent="">
+<item name="com.maxmpz.audioplayer:colorBgPrimary">#FF24262A</item>
+</style>
+<style name="LiqCfg_libbg_3" parent="">
+<item name="com.maxmpz.audioplayer:colorBgPrimary">#FF101C2B</item>
+</style>
+<style name="LiqCfg_libbg_4" parent="">
+<item name="com.maxmpz.audioplayer:colorBgPrimary">#FF241B1B</item>
+</style>
+</resources>

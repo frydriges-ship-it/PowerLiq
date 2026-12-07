@@ -29,7 +29,7 @@ public class MainActivity extends Activity {
         title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         root.addView(title);
         TextView instructions = new TextView(this);
-        instructions.setText("LIQUID GLASS  /  0.2.0\n\nPoweramp → Settings → Look and Feel → Skin → PowerLiq\n\nВ Poweramp выбери скин PowerLiq в настройках оформления.");
+        instructions.setText("LIQUID GLASS  /  0.3.0\n\nPoweramp → Settings → Look and Feel → Skin → PowerLiq\n\nВ Poweramp выбери скин PowerLiq в настройках оформления.");
         instructions.setGravity(Gravity.CENTER);
         instructions.setTextSize(16);
         instructions.setTextColor(0xffc7d7eb);
