@@ -28,3 +28,6 @@ Expanded native settings based on analysis of the reference skin menu, not copie
 
 ## 0.8.0
 All eight reference menu areas covered using native Poweramp styles. Original background gradients, two layouts, 32 font families (21 OFL downloads and 11 Android fonts), 33 lyrics fonts, six artwork motion configurations, six seekbar configurations, DSP master volume slider, sleep timer, navigation variants, parametric EQ and 12 bar spectrum configurations. Not a pixel-identical clone; custom modes use available native SDK behavior. Actual rendering and all controls require device testing. No new release published without compilation. Permanent signing requires a configured secret.
+
+## 0.8.1
+Screenshot regression fix: dark native background defaults and disabled PinLight; only checked tracks get the custom selection drawable; explicit square transport bounds and stable playing state; more visible navigation; artwork and buttons reset to larger defaults. Affected option keys reset intentionally; other settings retained. Checked-list styling and exact player rendering need device testing.

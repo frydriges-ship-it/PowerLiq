@@ -22,14 +22,14 @@
 <item name="com.maxmpz.audioplayer:colorBgNavbar">#00101012</item>
 <item name="com.maxmpz.audioplayer:ItemTrackTitle_Text">@style/LiqTitleText</item>
 <item name="com.maxmpz.audioplayer:ItemTrackLine2_Text">@style/LiqLineText</item>
-<item name="liq_art_scale">0.975</item>
-<item name="liq_art_scale_playing">1</item>
-<item name="liq_play_size">80dp</item>
-<item name="liq_medium_size">52dp</item>
-<item name="liq_small_size">32dp</item>
-<item name="liq_play_y">36dp</item>
-<item name="liq_medium_y">50dp</item>
-<item name="liq_small_y">60dp</item>
+
+
+
+
+
+
+
+
 <item name="liq_transport_shift">0dp</item>
 <item name="liq_transport_gap">12dp</item>
 <item name="liq_category_gap">9dp</item>
@@ -48,9 +48,9 @@
 <item name="liq_title_ink">#FFF5F5F5</item>
 <item name="liq_line_ink">#FFB8B8BC</item>
 <item name="liq_font">sans-serif</item>
-<item name="liq_title_weight">1</item>
+
 <item name="liq_menu_bg">@drawable/liq_small_outline</item>
-<item name="liq_nav_size">20dp</item>
+
 <item name="liq_nav_radius">23dp</item>
 <item name="com.maxmpz.audioplayer:VisPanelContainer">@com.maxmpz.audioplayer:style/Alt_VisPanelContainer</item>
 <item name="com.maxmpz.audioplayer:TopAABounds">@com.maxmpz.audioplayer:style/Alt_TopAABounds</item>
@@ -125,7 +125,7 @@
 <item name="liq_button_ink">#FFF5F7FA</item>
 <item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFC0CBD8</item>
 <item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFE2EBF5</item>
-<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFC2C7CF</item>
+
 <item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbar</item>
 <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheet</item>
 <item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwo</item>
@@ -138,7 +138,7 @@
 <item name="liq_art_rotation_y">-2</item>
 <item name="liq_art_rotation_z">0</item>
 <item name="liq_art_transition_scale">1</item>
-<item name="liq_aux_background">#00000000</item>
+
 <item name="com.maxmpz.audioplayer:alt_sub_aa_button_bg">?attr/liq_aux_background</item>
 <item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFF3F4F6</item>
 <item name="com.maxmpz.audioplayer:waveseek_bar">@com.maxmpz.audioplayer:drawable/inverse_narrow_bar</item>
@@ -152,9 +152,9 @@
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF101114</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0101114</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50101114</item>
-<item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
-<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
-<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
+
+
+
 
 <item name="liq_accent_start">#FFF2F3F5</item>
 <item name="liq_accent_end">#FFA6B6D1</item>
@@ -201,7 +201,7 @@
 <item name="liq_bg_trans">#00000000</item>
 <item name="liq_bg_base">#FF101114</item>
 <item name="liq_library_blur_mode">5</item>
-<item name="liq_blur_intensity">1</item>
+
 <item name="liq_blur_saturation">1.5</item>
 <item name="liq_layout_liststyle">@style/Liq6List</item>
 <item name="liq_art_pos_time">550</item>
@@ -213,21 +213,52 @@
 <item name="liq_like_vis">2</item>
 <item name="liq_rating_start">#22FFFFFF</item>
 <item name="liq_rating_end">#0AFFFFFF</item>
-<item name="liq_title_text_size">18sp</item>
-<item name="liq_line_text_size">14sp</item>
+
+
 <item name="liq_lyrics_text_size">22sp</item>
 <item name="com.maxmpz.audioplayer:ItemMiniplayerTitle_Text">@style/Liq8ItemMiniplayerTitle_Text</item>
 <item name="com.maxmpz.audioplayer:ItemMiniplayerLine2_Text">@style/Liq8ItemMiniplayerLine2_Text</item>
 <item name="com.maxmpz.audioplayer:ItemGenericTitle_Text">@style/Liq8ItemGenericTitle_Text</item>
 <item name="com.maxmpz.audioplayer:ItemGenericLine2_Text">@style/Liq8ItemGenericLine2_Text</item>
-<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkVisible</item>
+
 <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">?attr/liq_menu_scene</item>
 <item name="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">?attr/liq_lyrics_scene</item>
-<item name="com.maxmpz.audioplayer:colorAABgColor">?attr/liq_bg_base</item>
-<item name="liq_button_inset">2dp</item><item name="liq_side_surface">@drawable/p8_button_surface</item><item name="liq_seek_alpha">1</item><item name="liq_seek_progress">@drawable/p8_seek_gradient</item><item name="liq_volume_layout">@null</item><item name="liq_counter_layout">@null</item><item name="liq_volume_height">14dp</item><item name="liq_volume_margin">36dp</item><item name="liq_volume_color1">#FFBDC6D2</item><item name="liq_volume_color2">#FFBDC6D2</item><item name="liq_nav_floating_margin">8dp</item><item name="liq_nav_actual_margin">?attr/liq_nav_floating_margin</item><item name="liq_nav_draw_radius">?attr/liq_nav_radius</item><item name="liq_nav_main_bg">@drawable/p7_nav_bg</item><item name="liq_mini_art_vis">0</item><item name="liq_mini_art_overlay">#00000000</item><item name="liq_knob_ring_dash">0dp</item><item name="liq_knob_ring_gap">0dp</item><item name="liq_knob_ring_width">2dp</item><item name="liq_knob_body_bg">#FF292D34</item><item name="com.maxmpz.audioplayer:navbar_marginLR">?attr/liq_nav_actual_margin</item><item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/p8_extra</item><item name="com.maxmpz.audioplayer:OptionCounter">@style/Liq8Counter</item><item name="com.maxmpz.audioplayer:ItemMiniplayerAAImage">@style/Liq8MiniArt</item><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item></style>
-<style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar"><item name="android:background">@android:color/transparent</item></style>
-<style name="LiqNavbarSheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet"><item name="android:background">@android:color/transparent</item></style>
-<style name="LiqNavbarTwo" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines"><item name="android:background">@android:color/transparent</item></style>
+
+<item name="liq_side_surface">@drawable/p8_button_surface</item><item name="liq_seek_alpha">1</item><item name="liq_seek_progress">@drawable/p8_seek_gradient</item><item name="liq_volume_layout">@null</item><item name="liq_counter_layout">@null</item><item name="liq_volume_height">14dp</item><item name="liq_volume_margin">36dp</item><item name="liq_volume_color1">#FFBDC6D2</item><item name="liq_volume_color2">#FFBDC6D2</item><item name="liq_nav_floating_margin">8dp</item><item name="liq_nav_actual_margin">?attr/liq_nav_floating_margin</item><item name="liq_nav_draw_radius">?attr/liq_nav_radius</item><item name="liq_nav_main_bg">@drawable/p7_nav_bg</item><item name="liq_mini_art_vis">0</item><item name="liq_mini_art_overlay">#00000000</item><item name="liq_knob_ring_dash">0dp</item><item name="liq_knob_ring_gap">0dp</item><item name="liq_knob_ring_width">2dp</item><item name="liq_knob_body_bg">#FF292D34</item><item name="com.maxmpz.audioplayer:navbar_marginLR">?attr/liq_nav_actual_margin</item><item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/p8_extra</item><item name="com.maxmpz.audioplayer:OptionCounter">@style/Liq8Counter</item><item name="com.maxmpz.audioplayer:ItemMiniplayerAAImage">@style/Liq8MiniArt</item><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item>
+<item name="android:windowBackground">#FF101114</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF101114</item>
+<item name="com.maxmpz.audioplayer:TopMilk">@com.maxmpz.audioplayer:style/TopMilk</item>
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">1</item>
+<item name="liq_blur_intensity">.45</item>
+<item name="liq_art_scale">.975</item>
+<item name="liq_art_scale_playing">1</item>
+<item name="liq_play_size">90dp</item>
+<item name="liq_medium_size">58dp</item>
+<item name="liq_small_size">36dp</item>
+<item name="liq_play_y">31dp</item>
+<item name="liq_medium_y">47dp</item>
+<item name="liq_small_y">58dp</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE1E3E7</item>
+<item name="liq_nav_size">24dp</item>
+<item name="liq_title_weight">1</item>
+<item name="liq_title_text_size">18sp</item>
+<item name="liq_line_text_size">14sp</item>
+<item name="liq_button_inset">1dp</item>
+<item name="liq_aux_background">#00000000</item>
+</style>
+<style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar">
+<item name="android:background">@drawable/p7_nav_bg</item>
+</style>
+<style name="LiqNavbarSheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">
+<item name="android:background">@drawable/p7_nav_bg</item>
+</style>
+<style name="LiqNavbarTwo" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">
+<item name="android:background">@drawable/p7_nav_bg</item>
+</style>
 <style name="LiqWave" parent="com.maxmpz.audioplayer:TopWaveseek"><item name="com.maxmpz.audioplayer:barSpacing">1.5dp</item>
 <item name="com.maxmpz.audioplayer:minBarHeight">5dp</item></style>
 <style name="PowerLiqFrost"><item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbarFrost</item>
@@ -290,55 +321,91 @@
 <item name="android:alpha">0.72</item>
 </style>
 <style name="RefTopPlay" parent="com.maxmpz.audioplayer:style/TopPlay">
-<item name="android:layout_width">?attr/liq_play_size</item>
-<item name="android:layout_height">?attr/liq_play_size</item>
+
+
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_play_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_play_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
 
+
+<item name="android:layout_width">?attr/liq_play_size</item>
+<item name="android:layout_height">?attr/liq_play_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopPlay_scene_playing" parent="com.maxmpz.audioplayer:style/TopPlayMoreButtons_scene_playing">
-<item name="android:layout_width">?attr/liq_play_size</item>
-<item name="android:layout_height">?attr/liq_play_size</item>
+
+
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_play_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_play_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
+
+
+
+<item name="android:layout_width">?attr/liq_play_size</item>
+<item name="android:layout_height">?attr/liq_play_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+<item name="android:gravity">fill</item>
+
+
+
+<item name="android:visibility">invisible</item>
 <item name="com.maxmpz.audioplayer:recalcChildren">on_end</item>
-<item name="com.maxmpz.audioplayer:scale">0.75</item>
+<item name="com.maxmpz.audioplayer:scale">1</item>
 </style>
 <style name="RefTopPause" parent="com.maxmpz.audioplayer:style/TopPauseMoreButtons">
-<item name="android:layout_width">?attr/liq_play_size</item>
-<item name="android:layout_height">?attr/liq_play_size</item>
+
+
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_play_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_play_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
 
+
+<item name="android:layout_width">?attr/liq_play_size</item>
+<item name="android:layout_height">?attr/liq_play_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopPause_scene_playing" parent="com.maxmpz.audioplayer:style/TopPauseMoreButtons_scene_playing">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_play_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_play_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
+
+
+
+
+
+
+<item name="android:layout_width">?attr/liq_play_size</item>
+<item name="android:layout_height">?attr/liq_play_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_play_y</item>
+<item name="android:gravity">fill</item>
+
+
+
+<item name="android:visibility">visible</item>
 <item name="com.maxmpz.audioplayer:jumpVisibility">true</item>
-
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
-
+<item name="com.maxmpz.audioplayer:scale">1</item>
 </style>
 <style name="RefTopPlayPauseBehind" parent="com.maxmpz.audioplayer:style/TopPlayPauseBehind">
 <item name="android:layout_width">?attr/liq_play_size</item>
@@ -351,75 +418,115 @@
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_medium_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_medium_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+
 <item name="android:layout_marginRight">?attr/liq_transport_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_medium_size</item>
+<item name="android:layout_height">?attr/liq_medium_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopRw_scene_playing" parent="com.maxmpz.audioplayer:style/TopRw_scene_playing">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_medium_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_medium_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+
 <item name="android:layout_marginRight">?attr/liq_transport_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
 
 
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_medium_size</item>
+<item name="android:layout_height">?attr/liq_medium_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+<item name="android:gravity">fill</item>
+
+<item name="com.maxmpz.audioplayer:scale">1</item>
 </style>
 <style name="RefTopFf" parent="com.maxmpz.audioplayer:style/TopFf">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_medium_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_medium_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+
 <item name="android:layout_marginLeft">?attr/liq_transport_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_medium_size</item>
+<item name="android:layout_height">?attr/liq_medium_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopFf_scene_playing" parent="com.maxmpz.audioplayer:style/TopFf_scene_playing">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_medium_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_medium_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+
 <item name="android:layout_marginLeft">?attr/liq_transport_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
 
 
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_medium_size</item>
+<item name="android:layout_height">?attr/liq_medium_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_medium_y</item>
+<item name="android:gravity">fill</item>
+
+<item name="com.maxmpz.audioplayer:scale">1</item>
 </style>
 <style name="RefTopPrevCat" parent="com.maxmpz.audioplayer:style/TopPrevCat">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_small_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_small_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_small_y</item>
+
 <item name="android:layout_marginRight">?attr/liq_category_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_small_size</item>
+<item name="android:layout_height">?attr/liq_small_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_small_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopNextCat" parent="com.maxmpz.audioplayer:style/TopNextCat">
 <item name="com.maxmpz.audioplayer:layout_maxWidth">?attr/liq_small_size</item>
 <item name="com.maxmpz.audioplayer:layout_maxHeight">?attr/liq_small_size</item>
 <item name="android:layout_gravity">bottom|center_horizontal</item>
-<item name="android:layout_marginBottom">?attr/liq_small_y</item>
+
 <item name="android:layout_marginLeft">?attr/liq_category_gap</item>
 
 <item name="android:translationY">?attr/liq_transport_shift</item>
 
-<item name="android:layout_width">0dp</item>
-<item name="android:layout_height">match_parent</item>
+
+
+
+<item name="android:layout_width">?attr/liq_small_size</item>
+<item name="android:layout_height">?attr/liq_small_size</item>
+<item name="com.maxmpz.audioplayer:layout_matchDimension">widthToHeight</item>
+<item name="android:layout_marginBottom">?attr/liq_small_y</item>
+<item name="android:gravity">fill</item>
 </style>
 <style name="RefTopTrackElapsed" parent="com.maxmpz.audioplayer:style/TopTrackElapsedMoreButtons">
 <item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/waveseek</item>
@@ -525,6 +632,11 @@
 
 </style>
 <style name="LiqNavButton" parent="com.maxmpz.audioplayer:style/NavBarButton">
+
+
+
+<item name="com.maxmpz.audioplayer:drawableTint">?com.maxmpz.audioplayer:attr/colorNavbarIcons</item>
+<item name="android:alpha">1</item>
 <item name="com.maxmpz.audioplayer:drawableWidth">?attr/liq_nav_size</item>
 <item name="com.maxmpz.audioplayer:drawableHeight">?attr/liq_nav_size</item>
 </style>

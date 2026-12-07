@@ -1220,7 +1220,9 @@
 <item name="liq_nav_size">18dp</item>
 </style>
 <style name="LiqCfg_navsize_2" parent="">
-<item name="liq_nav_size">20dp</item>
+
+
+<item name="liq_nav_size">24dp</item>
 </style>
 <style name="LiqCfg_navsize_3" parent="">
 <item name="liq_nav_size">22dp</item>
@@ -1448,7 +1450,9 @@
 <item name="com.maxmpz.audioplayer:corners_navbar">32dp</item>
 </style>
 <style name="LiqCfg_navcolor_0" parent="">
-<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FF9C9C9F</item>
+
+
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE1E3E7</item>
 </style>
 <style name="LiqCfg_navcolor_1" parent="">
 <item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFF5F5F5</item>
@@ -5924,6 +5928,10 @@
 <item name="liq_lib_angle">315</item>
 </style>
 <style name="Liq7Track" parent="com.maxmpz.audioplayer:style/ItemTrack">
+
+
+
+
 <item name="android:background">@drawable/p7_track_selector</item>
 </style>
 <style name="Liq7_selected_0" parent="">
@@ -6233,7 +6241,9 @@
 </style>
 <style name="Liq7Nav" parent="LiqNavbar">
 
-<item name="android:background">?attr/liq_nav_main_bg</item></style>
+
+<item name="android:background">?attr/liq_nav_main_bg</item>
+</style>
 <style name="Liq7NavSheet" parent="LiqNavbarSheet">
 <item name="android:background">@drawable/p7_nav_bg</item>
 </style>
@@ -6702,8 +6712,12 @@
 <item name="com.maxmpz.audioplayer:aaBlurSaturation">?attr/liq_blur_saturation</item>
 </style>
 <style name="Liq8_backgroundmode_0" parent="">
-<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkVisible</item>
-<item name="android:windowBackground">@android:color/transparent</item>
+
+
+
+
+<item name="com.maxmpz.audioplayer:TopMilk">@com.maxmpz.audioplayer:style/TopMilk</item>
+<item name="android:windowBackground">#FF101114</item>
 <item name="android:windowShowWallpaper">false</item>
 </style>
 <style name="Liq8_backgroundmode_1" parent="">
@@ -6829,8 +6843,11 @@
 <item name="com.maxmpz.audioplayer:aaBlurIntensity">0.25</item>
 </style>
 <style name="Liq8_blurintensity_2" parent="">
-<item name="liq_blur_intensity">0.5</item>
-<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.5</item>
+
+
+
+<item name="liq_blur_intensity">.45</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
 </style>
 <style name="Liq8_blurintensity_3" parent="">
 <item name="liq_blur_intensity">0.75</item>
@@ -6889,34 +6906,52 @@
 <item name="com.maxmpz.audioplayer:aaBlurSaturation">2</item>
 </style>
 <style name="Liq8_bluroverlay_0" parent="">
-<item name="com.maxmpz.audioplayer:aaBlurPinLight">0</item>
+
+
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">1</item>
 </style>
 <style name="Liq8_bluroverlay_1" parent="">
-<item name="com.maxmpz.audioplayer:aaBlurPinLight">.9</item>
+
+
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">.17</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">1</item>
 </style>
 <style name="Liq8_bluropacity_0" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.4</item>
 </style>
 <style name="Liq8_bluropacity_1" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.5</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.5</item>
 </style>
 <style name="Liq8_bluropacity_2" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.6</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.6</item>
 </style>
 <style name="Liq8_bluropacity_3" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.7</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.7</item>
 </style>
 <style name="Liq8_bluropacity_4" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.8</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.8</item>
 </style>
 <style name="Liq8_bluropacity_5" parent="">
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurDarken">0.9</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">0.9</item>
 </style>
 <style name="Liq8List2" parent="com.maxmpz.audioplayer:style/Alt2_ListSubstyle">
 <item name="com.maxmpz.audioplayer:aaMaxXRotation">?attr/liq_art_x</item>
@@ -7520,7 +7555,9 @@
 <style name="Liq8NavLogoHidden" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">gone</item></style>
 <style name="Liq8NavLogoPA" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">visible</item><item name="android:drawable">@com.maxmpz.audioplayer:drawable/logo_navbar_hamburger</item></style>
 <style name="Liq8NavLogoPL" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">visible</item><item name="android:drawable">@drawable/powerliq_icon</item><item name="com.maxmpz.audioplayer:drawableTint">@null</item></style>
-<style name="Liq8_navlogo_0" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoHidden</item></style>
+<style name="Liq8_navlogo_0" parent="">
+<item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@com.maxmpz.audioplayer:style/NavbarExtensionLogo</item>
+</style>
 <style name="Liq8_navlogo_1" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoPA</item></style>
 <style name="Liq8_navlogo_2" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoPL</item></style>
 <style name="Liq8NavSeek0" parent="com.maxmpz.audioplayer:style/NavbarSeekbar"><item name="android:progressDrawable">@drawable/p8_seek_gradient</item><item name="android:alpha">1</item></style>
