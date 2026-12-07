@@ -109,4 +109,13 @@
 <attr name="liq_knob_ring_dash" format="dimension"/>
 <attr name="liq_knob_ring_gap" format="dimension"/>
 <attr name="liq_knob_ring_width" format="dimension"/>
-<attr name="liq_knob_body_bg" format="color"/></resources>
+<attr name="liq_knob_body_bg" format="color"/><attr name="liq_blur_brightness_mult" format="float"/>
+<attr name="liq_blur_saturation_mult" format="float"/>
+<attr name="liq_blur_darken" format="float"/>
+<attr name="liq_blur_pin" format="float"/>
+<attr name="liq_blur_palette" format="integer"/>
+<attr name="liq_background_surface" format="reference|color"/>
+<attr name="liq_aux_fill" format="reference|color"/>
+<attr name="liq_aux_ink" format="color"/>
+<attr name="liq_aux_icon_size" format="dimension"/>
+</resources>

@@ -225,14 +225,14 @@
 <item name="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">?attr/liq_lyrics_scene</item>
 
 <item name="liq_side_surface">@drawable/p8_button_surface</item><item name="liq_seek_alpha">1</item><item name="liq_seek_progress">@drawable/p8_seek_gradient</item><item name="liq_volume_layout">@null</item><item name="liq_counter_layout">@null</item><item name="liq_volume_height">14dp</item><item name="liq_volume_margin">36dp</item><item name="liq_volume_color1">#FFBDC6D2</item><item name="liq_volume_color2">#FFBDC6D2</item><item name="liq_nav_floating_margin">8dp</item><item name="liq_nav_actual_margin">?attr/liq_nav_floating_margin</item><item name="liq_nav_draw_radius">?attr/liq_nav_radius</item><item name="liq_nav_main_bg">@drawable/p7_nav_bg</item><item name="liq_mini_art_vis">0</item><item name="liq_mini_art_overlay">#00000000</item><item name="liq_knob_ring_dash">0dp</item><item name="liq_knob_ring_gap">0dp</item><item name="liq_knob_ring_width">2dp</item><item name="liq_knob_body_bg">#FF292D34</item><item name="com.maxmpz.audioplayer:navbar_marginLR">?attr/liq_nav_actual_margin</item><item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/p8_extra</item><item name="com.maxmpz.audioplayer:OptionCounter">@style/Liq8Counter</item><item name="com.maxmpz.audioplayer:ItemMiniplayerAAImage">@style/Liq8MiniArt</item><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item>
-<item name="android:windowBackground">#FF101114</item>
-<item name="com.maxmpz.audioplayer:colorAABgColor">#FF101114</item>
-<item name="com.maxmpz.audioplayer:TopMilk">@com.maxmpz.audioplayer:style/TopMilk</item>
-<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+
+
+
+
 <item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
 <item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
-<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
-<item name="com.maxmpz.audioplayer:aaBlurLighten">1</item>
+
+
 <item name="liq_blur_intensity">.45</item>
 <item name="liq_art_scale">.975</item>
 <item name="liq_art_scale_playing">1</item>
@@ -242,13 +242,46 @@
 <item name="liq_play_y">31dp</item>
 <item name="liq_medium_y">47dp</item>
 <item name="liq_small_y">58dp</item>
-<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE1E3E7</item>
+
 <item name="liq_nav_size">24dp</item>
 <item name="liq_title_weight">1</item>
 <item name="liq_title_text_size">18sp</item>
 <item name="liq_line_text_size">14sp</item>
 <item name="liq_button_inset">1dp</item>
 <item name="liq_aux_background">#00000000</item>
+
+<item name="com.maxmpz.audioplayer:TopContainer">@style/Liq9TopContainer</item>
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">?attr/liq_bg_base</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">?attr/liq_bg_base</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0</item>
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+<item name="com.maxmpz.audioplayer:aaBlurDarken">.6</item>
+<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#24FFFFFF</item>
+<item name="com.maxmpz.audioplayer:colorIconPrimary">#FFF5F6F8</item>
+<item name="com.maxmpz.audioplayer:colorIconLessContrast">#FFB9C1CB</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE1E3E7</item>
+<item name="android:textColorPrimary">#FFF5F6F8</item>
+<item name="android:textColorSecondary">#FFB9C1CB</item>
+
+<item name="liq_blur_brightness_mult">.35</item>
+<item name="liq_blur_saturation_mult">1</item>
+<item name="liq_blur_darken">.6</item>
+<item name="liq_blur_pin">-1</item>
+<item name="liq_blur_palette">-1</item>
+<item name="liq_background_surface">#FF101114</item>
+<item name="liq_aux_fill">#00000000</item>
+<item name="liq_aux_ink">#FFB9C1CB</item>
+<item name="liq_aux_icon_size">24dp</item>
+<item name="com.maxmpz.audioplayer:TopEditableButtonLayout">@style/Liq9_TopEditableButtonLayout</item>
+<item name="com.maxmpz.audioplayer:TopEditableButton24dpLayout">@style/Liq9_TopEditableButton24dpLayout</item>
+<item name="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">@style/Liq9_TopEditableDynamicButtonLayout</item>
+<item name="com.maxmpz.audioplayer:TopEditableCounterSubAaButton">@style/Liq9_TopEditableCounterSubAaButton</item>
+<item name="com.maxmpz.audioplayer:TopEditableSubAaButton">@style/Liq9_TopEditableSubAaButton</item>
+<item name="com.maxmpz.audioplayer:TopEditableSubAaButtonTinted">@style/Liq9_TopEditableSubAaButtonTinted</item>
+<item name="com.maxmpz.audioplayer:TopEditableSubAaButtonCast">@style/Liq9_TopEditableSubAaButtonCast</item>
+<item name="com.maxmpz.audioplayer:EditablePopupButton">@style/Liq9_EditablePopupButton</item>
+<item name="com.maxmpz.audioplayer:EditablePopupButton24dp">@style/Liq9_EditablePopupButton24dp</item>
 </style>
 <style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar">
 <item name="android:background">@drawable/p7_nav_bg</item>

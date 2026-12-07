@@ -31,3 +31,6 @@ All eight reference menu areas covered using native Poweramp styles. Original ba
 
 ## 0.8.1
 Screenshot regression fix: dark native background defaults and disabled PinLight; only checked tracks get the custom selection drawable; explicit square transport bounds and stable playing state; more visible navigation; artwork and buttons reset to larger defaults. Affected option keys reset intentionally; other settings retained. Checked-list styling and exact player rendering need device testing.
+
+## 0.9.0
+Rebuilt native settings by element and effect. Opaque solid dark default; documented MilkView multipliers and zero lighten; native adaptive modes. Build-1003 editable utility button styles, fixed/static waveform behavior, and custom geometry for native linear seekbars. Checked track style only applies to checked items. Solid/gradient/wallpaper modes hide MilkView and can affect fullscreen visualization; album modes retain MilkView. Device validation remains required. Signing still requires configured secret.

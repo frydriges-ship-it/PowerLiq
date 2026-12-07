@@ -1,31 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
-<skins targetBuild="1025"><skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" forceGlobalOptions="false" allowNewPadding="true"><page name="@string/p6_personal" summary="@string/p6_personal_desc" icon="@drawable/preview_page_background" iconTint="none">
-<category name="@string/p7_playerscreen">
-<multiSwitch key="p8_layout_r9" name="@string/p8_layout" defaultValue="@style/Liq8_layout_0">
-<option name="@string/p8_layout_v0" overlapStyle="@style/Liq8_layout_0"/>
-<option name="@string/p8_layout_v1" overlapStyle="@style/Liq8_layout_1"/>
+<skins targetBuild="1025"><skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" forceGlobalOptions="false" allowNewPadding="true"><page name="@string/p9_personal" summary="@string/p9_personal_desc" icon="@drawable/preview_page_background" iconTint="none">
+<category name="@string/p9_background">
+<radio key="p9_bgmode" name="@string/p9_bgmode" defaultValue="@style/Liq9_bgmode_0">
+<option name="@string/p9_bgmode_v0" overlapStyle="@style/Liq9_bgmode_0" icon="@drawable/preview_page_background" iconTint="none"/>
+<option name="@string/p9_bgmode_v1" overlapStyle="@style/Liq9_bgmode_1" icon="@drawable/preview_page_art" iconTint="none"/>
+<option name="@string/p9_bgmode_v2" overlapStyle="@style/Liq9_bgmode_2"/>
+<option name="@string/p9_bgmode_v3" overlapStyle="@style/Liq9_bgmode_3" icon="@drawable/p8_bg_preview_linear" iconTint="none"/>
+<option name="@string/p9_bgmode_v4" overlapStyle="@style/Liq9_bgmode_4" icon="@drawable/p8_bg_preview_radial" iconTint="none"/>
+<option name="@string/p9_bgmode_v5" overlapStyle="@style/Liq9_bgmode_5" icon="@drawable/p8_bg_preview_dual" iconTint="none"/>
+<option name="@string/p9_bgmode_v6" overlapStyle="@style/Liq9_bgmode_6" icon="@drawable/p8_bg_preview_multi" iconTint="none"/>
+<option name="@string/p9_bgmode_v7" overlapStyle="@style/Liq9_bgmode_7"/>
+</radio>
+<multiSwitch key="p7_background" name="@string/p7_background" defaultValue="@style/Liq7_background_0">
+<option name="@string/p7_background_v0" overlapStyle="@style/Liq7_background_0" icon="@drawable/p7_bg_0" iconTint="none"/>
+<option name="@string/p7_background_v1" overlapStyle="@style/Liq7_background_1" icon="@drawable/p7_bg_1" iconTint="none"/>
+<option name="@string/p7_background_v2" overlapStyle="@style/Liq7_background_2" icon="@drawable/p7_bg_2" iconTint="none"/>
+<option name="@string/p7_background_v3" overlapStyle="@style/Liq7_background_3" icon="@drawable/p7_bg_3" iconTint="none"/>
+<option name="@string/p7_background_v4" overlapStyle="@style/Liq7_background_4" icon="@drawable/p7_bg_4" iconTint="none"/>
+<option name="@string/p7_background_v5" overlapStyle="@style/Liq7_background_5" icon="@drawable/p7_bg_5" iconTint="none"/>
+<option name="@string/p7_background_v6" overlapStyle="@style/Liq7_background_6" icon="@drawable/p7_bg_6" iconTint="none"/>
+<option name="@string/p7_background_v7" overlapStyle="@style/Liq7_background_7" icon="@drawable/p7_bg_7" iconTint="none"/>
+<option name="@string/p7_background_v8" overlapStyle="@style/Liq7_background_8" icon="@drawable/p7_bg_8" iconTint="none"/>
+<option name="@string/p7_background_v9" overlapStyle="@style/Liq7_background_9" icon="@drawable/p7_bg_9" iconTint="none"/>
+<option name="@string/p7_background_v10" overlapStyle="@style/Liq7_background_10" icon="@drawable/p7_bg_10" iconTint="none"/>
+<option name="@string/p7_background_v11" overlapStyle="@style/Liq7_background_11" icon="@drawable/p7_bg_11" iconTint="none"/>
+<option name="@string/p7_background_v12" overlapStyle="@style/Liq7_background_12" icon="@drawable/p7_bg_12" iconTint="none"/>
+<option name="@string/p7_background_v13" overlapStyle="@style/Liq7_background_13" icon="@drawable/p7_bg_13" iconTint="none"/>
+<option name="@string/p7_background_v14" overlapStyle="@style/Liq7_background_14" icon="@drawable/p7_bg_14" iconTint="none"/>
+<option name="@string/p7_background_v15" overlapStyle="@style/Liq7_background_15" icon="@drawable/p7_bg_15" iconTint="none"/>
 </multiSwitch>
-<multiSwitch key="p8_element" name="@string/p8_element" defaultValue="@style/Liq8_element_0">
-<option name="@string/p8_element_v0" overlapStyle="@style/Liq8_element_0"/>
-<option name="@string/p8_element_v1" overlapStyle="@style/Liq8_element_1"/>
+<multiSwitch key="p7_dynamicbg" name="@string/p7_dynamicbg" defaultValue="@style/Liq7_dynamicbg_0" minSdk="31">
+<option name="@string/p7_dynamicbg_v0" overlapStyle="@style/Liq7_dynamicbg_0"/>
+<option name="@string/p7_dynamicbg_v1" overlapStyle="@style/Liq7_dynamicbg_1"/>
+<option name="@string/p7_dynamicbg_v2" overlapStyle="@style/Liq7_dynamicbg_2"/>
+<option name="@string/p7_dynamicbg_v3" overlapStyle="@style/Liq7_dynamicbg_3"/>
 </multiSwitch>
-<multiSwitch key="p8_menubuttons" name="@string/p8_menubuttons" defaultValue="@style/Liq8_menubuttons_3">
-<option name="@string/p8_menubuttons_v0" overlapStyle="@style/Liq8_menubuttons_0"/>
-<option name="@string/p8_menubuttons_v1" overlapStyle="@style/Liq8_menubuttons_1"/>
-<option name="@string/p8_menubuttons_v2" overlapStyle="@style/Liq8_menubuttons_2"/>
-<option name="@string/p8_menubuttons_v3" overlapStyle="@style/Liq8_menubuttons_3"/>
-</multiSwitch>
-<multiSwitch key="p8_rating" name="@string/p8_rating" defaultValue="@style/Liq8_rating_0">
-<option name="@string/p8_rating_v0" overlapStyle="@style/Liq8_rating_0"/>
-<option name="@string/p8_rating_v1" overlapStyle="@style/Liq8_rating_1"/>
-</multiSwitch>
-<multiSwitch key="p8_ratingstyle" name="@string/p8_ratingstyle" defaultValue="@style/Liq8_ratingstyle_0">
-<option name="@string/p8_ratingstyle_v0" overlapStyle="@style/Liq8_ratingstyle_0"/>
-<option name="@string/p8_ratingstyle_v1" overlapStyle="@style/Liq8_ratingstyle_1"/>
-<option name="@string/p8_ratingstyle_v2" overlapStyle="@style/Liq8_ratingstyle_2"/>
-</multiSwitch>
+<msg smallLine1="@string/p9_bg_hint"/>
 </category>
-<category name="@string/p6_app">
+<category name="@string/p9_accent">
 <multiSwitch key="p7_accent" name="@string/p7_accent" defaultValue="@style/Liq7_accent_0">
 <option name="@string/p7_accent_v0" overlapStyle="@style/Liq7_accent_0" icon="@drawable/p7_accent_01" iconTint="none"/>
 <option name="@string/p7_accent_v1" overlapStyle="@style/Liq7_accent_1" icon="@drawable/p7_accent_02" iconTint="none"/>
@@ -96,24 +108,6 @@
 <option name="@string/p7_accent_v66" overlapStyle="@style/Liq7_accent_66" icon="@drawable/p7_accent_67" iconTint="none"/>
 <option name="@string/p7_accent_v67" overlapStyle="@style/Liq7_accent_67" icon="@drawable/p7_accent_68" iconTint="none"/>
 </multiSwitch>
-<multiSwitch key="p7_background" name="@string/p7_background" defaultValue="@style/Liq7_background_0">
-<option name="@string/p7_background_v0" overlapStyle="@style/Liq7_background_0" icon="@drawable/p7_bg_0" iconTint="none"/>
-<option name="@string/p7_background_v1" overlapStyle="@style/Liq7_background_1" icon="@drawable/p7_bg_1" iconTint="none"/>
-<option name="@string/p7_background_v2" overlapStyle="@style/Liq7_background_2" icon="@drawable/p7_bg_2" iconTint="none"/>
-<option name="@string/p7_background_v3" overlapStyle="@style/Liq7_background_3" icon="@drawable/p7_bg_3" iconTint="none"/>
-<option name="@string/p7_background_v4" overlapStyle="@style/Liq7_background_4" icon="@drawable/p7_bg_4" iconTint="none"/>
-<option name="@string/p7_background_v5" overlapStyle="@style/Liq7_background_5" icon="@drawable/p7_bg_5" iconTint="none"/>
-<option name="@string/p7_background_v6" overlapStyle="@style/Liq7_background_6" icon="@drawable/p7_bg_6" iconTint="none"/>
-<option name="@string/p7_background_v7" overlapStyle="@style/Liq7_background_7" icon="@drawable/p7_bg_7" iconTint="none"/>
-<option name="@string/p7_background_v8" overlapStyle="@style/Liq7_background_8" icon="@drawable/p7_bg_8" iconTint="none"/>
-<option name="@string/p7_background_v9" overlapStyle="@style/Liq7_background_9" icon="@drawable/p7_bg_9" iconTint="none"/>
-<option name="@string/p7_background_v10" overlapStyle="@style/Liq7_background_10" icon="@drawable/p7_bg_10" iconTint="none"/>
-<option name="@string/p7_background_v11" overlapStyle="@style/Liq7_background_11" icon="@drawable/p7_bg_11" iconTint="none"/>
-<option name="@string/p7_background_v12" overlapStyle="@style/Liq7_background_12" icon="@drawable/p7_bg_12" iconTint="none"/>
-<option name="@string/p7_background_v13" overlapStyle="@style/Liq7_background_13" icon="@drawable/p7_bg_13" iconTint="none"/>
-<option name="@string/p7_background_v14" overlapStyle="@style/Liq7_background_14" icon="@drawable/p7_bg_14" iconTint="none"/>
-<option name="@string/p7_background_v15" overlapStyle="@style/Liq7_background_15" icon="@drawable/p7_bg_15" iconTint="none"/>
-</multiSwitch>
 <multiSwitch key="p7_dynamicaccent" name="@string/p7_dynamicaccent" defaultValue="@style/Liq7_dynamicaccent_0" minSdk="31">
 <option name="@string/p7_dynamicaccent_v0" overlapStyle="@style/Liq7_dynamicaccent_0"/>
 <option name="@string/p7_dynamicaccent_v1" overlapStyle="@style/Liq7_dynamicaccent_1"/>
@@ -121,23 +115,70 @@
 <option name="@string/p7_dynamicaccent_v3" overlapStyle="@style/Liq7_dynamicaccent_3"/>
 <option name="@string/p7_dynamicaccent_v4" overlapStyle="@style/Liq7_dynamicaccent_4"/>
 </multiSwitch>
-<multiSwitch key="p7_dynamicbg" name="@string/p7_dynamicbg" defaultValue="@style/Liq7_dynamicbg_0" minSdk="31">
-<option name="@string/p7_dynamicbg_v0" overlapStyle="@style/Liq7_dynamicbg_0"/>
-<option name="@string/p7_dynamicbg_v1" overlapStyle="@style/Liq7_dynamicbg_1"/>
-<option name="@string/p7_dynamicbg_v2" overlapStyle="@style/Liq7_dynamicbg_2"/>
-<option name="@string/p7_dynamicbg_v3" overlapStyle="@style/Liq7_dynamicbg_3"/>
-</multiSwitch>
 </category>
-<category name="@string/p8_gradient">
-<multiSwitch key="p8_backgroundmode_r9" name="@string/p8_backgroundmode" defaultValue="@style/Liq8_backgroundmode_0">
-<option name="@string/p8_backgroundmode_v0" overlapStyle="@style/Liq8_backgroundmode_0"/>
-<option name="@string/p8_backgroundmode_v1" overlapStyle="@style/Liq8_backgroundmode_1"/>
-<option name="@string/p8_backgroundmode_v2" overlapStyle="@style/Liq8_backgroundmode_2" icon="@drawable/p8_bg_preview_linear" iconTint="none"/>
-<option name="@string/p8_backgroundmode_v3" overlapStyle="@style/Liq8_backgroundmode_3" icon="@drawable/p8_bg_preview_radial" iconTint="none"/>
-<option name="@string/p8_backgroundmode_v4" overlapStyle="@style/Liq8_backgroundmode_4" icon="@drawable/p8_bg_preview_dual" iconTint="none"/>
-<option name="@string/p8_backgroundmode_v5" overlapStyle="@style/Liq8_backgroundmode_5" icon="@drawable/p8_bg_preview_multi" iconTint="none"/>
-<option name="@string/p8_backgroundmode_v6" overlapStyle="@style/Liq8_backgroundmode_6"/>
+<category name="@string/p9_album">
+<seekbarOptions key="p9_blurbrightness" name="@string/p9_blurbrightness" defaultValue="@style/Liq9_blurbrightness_5" summary="%s" leftLabel="10%" rightLabel="65%">
+<option name="@string/p9_blurbrightness_v0" overlapStyle="@style/Liq9_blurbrightness_0"/>
+<option name="@string/p9_blurbrightness_v1" overlapStyle="@style/Liq9_blurbrightness_1"/>
+<option name="@string/p9_blurbrightness_v2" overlapStyle="@style/Liq9_blurbrightness_2"/>
+<option name="@string/p9_blurbrightness_v3" overlapStyle="@style/Liq9_blurbrightness_3"/>
+<option name="@string/p9_blurbrightness_v4" overlapStyle="@style/Liq9_blurbrightness_4"/>
+<option name="@string/p9_blurbrightness_v5" overlapStyle="@style/Liq9_blurbrightness_5"/>
+<option name="@string/p9_blurbrightness_v6" overlapStyle="@style/Liq9_blurbrightness_6"/>
+<option name="@string/p9_blurbrightness_v7" overlapStyle="@style/Liq9_blurbrightness_7"/>
+<option name="@string/p9_blurbrightness_v8" overlapStyle="@style/Liq9_blurbrightness_8"/>
+<option name="@string/p9_blurbrightness_v9" overlapStyle="@style/Liq9_blurbrightness_9"/>
+<option name="@string/p9_blurbrightness_v10" overlapStyle="@style/Liq9_blurbrightness_10"/>
+<option name="@string/p9_blurbrightness_v11" overlapStyle="@style/Liq9_blurbrightness_11"/>
+</seekbarOptions>
+<seekbarOptions key="p9_blursat" name="@string/p9_blursat" defaultValue="@style/Liq9_blursat_10" summary="%s" leftLabel="0%" rightLabel="200%">
+<option name="@string/p9_blursat_v0" overlapStyle="@style/Liq9_blursat_0"/>
+<option name="@string/p9_blursat_v1" overlapStyle="@style/Liq9_blursat_1"/>
+<option name="@string/p9_blursat_v2" overlapStyle="@style/Liq9_blursat_2"/>
+<option name="@string/p9_blursat_v3" overlapStyle="@style/Liq9_blursat_3"/>
+<option name="@string/p9_blursat_v4" overlapStyle="@style/Liq9_blursat_4"/>
+<option name="@string/p9_blursat_v5" overlapStyle="@style/Liq9_blursat_5"/>
+<option name="@string/p9_blursat_v6" overlapStyle="@style/Liq9_blursat_6"/>
+<option name="@string/p9_blursat_v7" overlapStyle="@style/Liq9_blursat_7"/>
+<option name="@string/p9_blursat_v8" overlapStyle="@style/Liq9_blursat_8"/>
+<option name="@string/p9_blursat_v9" overlapStyle="@style/Liq9_blursat_9"/>
+<option name="@string/p9_blursat_v10" overlapStyle="@style/Liq9_blursat_10"/>
+<option name="@string/p9_blursat_v11" overlapStyle="@style/Liq9_blursat_11"/>
+<option name="@string/p9_blursat_v12" overlapStyle="@style/Liq9_blursat_12"/>
+<option name="@string/p9_blursat_v13" overlapStyle="@style/Liq9_blursat_13"/>
+<option name="@string/p9_blursat_v14" overlapStyle="@style/Liq9_blursat_14"/>
+<option name="@string/p9_blursat_v15" overlapStyle="@style/Liq9_blursat_15"/>
+<option name="@string/p9_blursat_v16" overlapStyle="@style/Liq9_blursat_16"/>
+<option name="@string/p9_blursat_v17" overlapStyle="@style/Liq9_blursat_17"/>
+<option name="@string/p9_blursat_v18" overlapStyle="@style/Liq9_blursat_18"/>
+<option name="@string/p9_blursat_v19" overlapStyle="@style/Liq9_blursat_19"/>
+<option name="@string/p9_blursat_v20" overlapStyle="@style/Liq9_blursat_20"/>
+</seekbarOptions>
+<seekbarOptions key="p9_darken" name="@string/p9_darken" defaultValue="@style/Liq9_darken_4" summary="%s" leftLabel="0%" rightLabel="100%">
+<option name="@string/p9_darken_v0" overlapStyle="@style/Liq9_darken_0"/>
+<option name="@string/p9_darken_v1" overlapStyle="@style/Liq9_darken_1"/>
+<option name="@string/p9_darken_v2" overlapStyle="@style/Liq9_darken_2"/>
+<option name="@string/p9_darken_v3" overlapStyle="@style/Liq9_darken_3"/>
+<option name="@string/p9_darken_v4" overlapStyle="@style/Liq9_darken_4"/>
+<option name="@string/p9_darken_v5" overlapStyle="@style/Liq9_darken_5"/>
+<option name="@string/p9_darken_v6" overlapStyle="@style/Liq9_darken_6"/>
+<option name="@string/p9_darken_v7" overlapStyle="@style/Liq9_darken_7"/>
+<option name="@string/p9_darken_v8" overlapStyle="@style/Liq9_darken_8"/>
+<option name="@string/p9_darken_v9" overlapStyle="@style/Liq9_darken_9"/>
+<option name="@string/p9_darken_v10" overlapStyle="@style/Liq9_darken_10"/>
+</seekbarOptions>
+<radio key="p9_pin" name="@string/p9_pin" defaultValue="@style/Liq9_pin_0">
+<option name="@string/p9_pin_v0" overlapStyle="@style/Liq9_pin_0"/>
+<option name="@string/p9_pin_v1" overlapStyle="@style/Liq9_pin_1"/>
+<option name="@string/p9_pin_v2" overlapStyle="@style/Liq9_pin_2"/>
+</radio>
+<multiSwitch key="p8_libraryblur" name="@string/p8_libraryblur" defaultValue="@style/Liq8_libraryblur_0">
+<option name="@string/p8_libraryblur_v0" overlapStyle="@style/Liq8_libraryblur_0"/>
+<option name="@string/p8_libraryblur_v1" overlapStyle="@style/Liq8_libraryblur_1"/>
 </multiSwitch>
+<msg smallLine1="@string/p9_blur_hint"/>
+</category>
+<category name="@string/p9_grad">
 <seekbarOptions key="p8_gradientstrength" name="@string/p8_gradientstrength" defaultValue="@style/Liq8_gradientstrength_4" summary="%s" leftLabel="10%" rightLabel="70%">
 <option name="@string/p8_gradientstrength_v0" overlapStyle="@style/Liq8_gradientstrength_0"/>
 <option name="@string/p8_gradientstrength_v1" overlapStyle="@style/Liq8_gradientstrength_1"/>
@@ -159,46 +200,7 @@
 <option name="@string/p8_gradientangle_v8" overlapStyle="@style/Liq8_gradientangle_8"/>
 </seekbarOptions>
 </category>
-<category name="@string/p6_blur">
-<multiSwitch key="p8_libraryblur" name="@string/p8_libraryblur" defaultValue="@style/Liq8_libraryblur_0">
-<option name="@string/p8_libraryblur_v0" overlapStyle="@style/Liq8_libraryblur_0"/>
-<option name="@string/p8_libraryblur_v1" overlapStyle="@style/Liq8_libraryblur_1"/>
-</multiSwitch>
-<multiSwitch key="p8_bluroverlay_r9" name="@string/p8_bluroverlay" defaultValue="@style/Liq8_bluroverlay_0">
-<option name="@string/p8_bluroverlay_v0" overlapStyle="@style/Liq8_bluroverlay_0"/>
-<option name="@string/p8_bluroverlay_v1" overlapStyle="@style/Liq8_bluroverlay_1"/>
-</multiSwitch>
-<seekbarOptions key="p8_bluropacity_r9" name="@string/p8_bluropacity" defaultValue="@style/Liq8_bluropacity_5" summary="%s" leftLabel="40%" rightLabel="90%">
-<option name="@string/p8_bluropacity_v0" overlapStyle="@style/Liq8_bluropacity_0"/>
-<option name="@string/p8_bluropacity_v1" overlapStyle="@style/Liq8_bluropacity_1"/>
-<option name="@string/p8_bluropacity_v2" overlapStyle="@style/Liq8_bluropacity_2"/>
-<option name="@string/p8_bluropacity_v3" overlapStyle="@style/Liq8_bluropacity_3"/>
-<option name="@string/p8_bluropacity_v4" overlapStyle="@style/Liq8_bluropacity_4"/>
-<option name="@string/p8_bluropacity_v5" overlapStyle="@style/Liq8_bluropacity_5"/>
-</seekbarOptions>
-<seekbarOptions key="p8_blurintensity_r9" name="@string/p8_blurintensity" defaultValue="@style/Liq8_blurintensity_2" summary="%s" leftLabel="0%" rightLabel="200%">
-<option name="@string/p8_blurintensity_v0" overlapStyle="@style/Liq8_blurintensity_0"/>
-<option name="@string/p8_blurintensity_v1" overlapStyle="@style/Liq8_blurintensity_1"/>
-<option name="@string/p8_blurintensity_v2" overlapStyle="@style/Liq8_blurintensity_2"/>
-<option name="@string/p8_blurintensity_v3" overlapStyle="@style/Liq8_blurintensity_3"/>
-<option name="@string/p8_blurintensity_v4" overlapStyle="@style/Liq8_blurintensity_4"/>
-<option name="@string/p8_blurintensity_v5" overlapStyle="@style/Liq8_blurintensity_5"/>
-<option name="@string/p8_blurintensity_v6" overlapStyle="@style/Liq8_blurintensity_6"/>
-<option name="@string/p8_blurintensity_v7" overlapStyle="@style/Liq8_blurintensity_7"/>
-</seekbarOptions>
-<seekbarOptions key="p8_blursaturation" name="@string/p8_blursaturation" defaultValue="@style/Liq8_blursaturation_6" summary="%s" leftLabel="0%" rightLabel="200%">
-<option name="@string/p8_blursaturation_v0" overlapStyle="@style/Liq8_blursaturation_0"/>
-<option name="@string/p8_blursaturation_v1" overlapStyle="@style/Liq8_blursaturation_1"/>
-<option name="@string/p8_blursaturation_v2" overlapStyle="@style/Liq8_blursaturation_2"/>
-<option name="@string/p8_blursaturation_v3" overlapStyle="@style/Liq8_blursaturation_3"/>
-<option name="@string/p8_blursaturation_v4" overlapStyle="@style/Liq8_blursaturation_4"/>
-<option name="@string/p8_blursaturation_v5" overlapStyle="@style/Liq8_blursaturation_5"/>
-<option name="@string/p8_blursaturation_v6" overlapStyle="@style/Liq8_blursaturation_6"/>
-<option name="@string/p8_blursaturation_v7" overlapStyle="@style/Liq8_blursaturation_7"/>
-<option name="@string/p8_blursaturation_v8" overlapStyle="@style/Liq8_blursaturation_8"/>
-</seekbarOptions>
-</category>
-<category name="@string/p8_transparent">
+<category name="@string/p9_wall">
 <seekbarOptions key="p8_wallpaperopacity" name="@string/p8_wallpaperopacity" defaultValue="@style/Liq8_wallpaperopacity_0" summary="%s" leftLabel="0%" rightLabel="90%">
 <option name="@string/p8_wallpaperopacity_v0" overlapStyle="@style/Liq8_wallpaperopacity_0"/>
 <option name="@string/p8_wallpaperopacity_v1" overlapStyle="@style/Liq8_wallpaperopacity_1"/>
@@ -213,464 +215,33 @@
 </seekbarOptions>
 </category>
 </page>
-<page name="@string/p6_library" summary="@string/p6_library_desc" icon="@drawable/preview_page_library" iconTint="none">
-<category name="@string/p7_libstyle">
-<multiSwitch key="p8_libmaterial" name="@string/p8_libmaterial" defaultValue="@style/Liq8_libmaterial_4">
-<option name="@string/p8_libmaterial_v0" overlapStyle="@style/Liq8_libmaterial_0" icon="@drawable/p8_libmat_0" iconTint="none"/>
-<option name="@string/p8_libmaterial_v1" overlapStyle="@style/Liq8_libmaterial_1" icon="@drawable/p8_libmat_1" iconTint="none"/>
-<option name="@string/p8_libmaterial_v2" overlapStyle="@style/Liq8_libmaterial_2" icon="@drawable/p8_libmat_2" iconTint="none"/>
-<option name="@string/p8_libmaterial_v3" overlapStyle="@style/Liq8_libmaterial_3" icon="@drawable/p8_libmat_3" iconTint="none"/>
-<option name="@string/p8_libmaterial_v4" overlapStyle="@style/Liq8_libmaterial_4" icon="@drawable/p8_libmat_4" iconTint="none"/>
-<option name="@string/p8_libmaterial_v5" overlapStyle="@style/Liq8_libmaterial_5" icon="@drawable/p8_libmat_5" iconTint="none"/>
-<option name="@string/p8_libmaterial_v6" overlapStyle="@style/Liq8_libmaterial_6" icon="@drawable/p8_libmat_6" iconTint="none"/>
-<option name="@string/p8_libmaterial_v7" overlapStyle="@style/Liq8_libmaterial_7" icon="@drawable/p8_libmat_7" iconTint="none"/>
-<option name="@string/p8_libmaterial_v8" overlapStyle="@style/Liq8_libmaterial_8" icon="@drawable/p8_libmat_8" iconTint="none"/>
-<option name="@string/p8_libmaterial_v9" overlapStyle="@style/Liq8_libmaterial_9" icon="@drawable/p8_libmat_9" iconTint="none"/>
-<option name="@string/p8_libmaterial_v10" overlapStyle="@style/Liq8_libmaterial_10" icon="@drawable/p8_libmat_10" iconTint="none"/>
-<option name="@string/p8_libmaterial_v11" overlapStyle="@style/Liq8_libmaterial_11" icon="@drawable/p8_libmat_11" iconTint="none"/>
-<option name="@string/p8_libmaterial_v12" overlapStyle="@style/Liq8_libmaterial_12" icon="@drawable/p8_libmat_12" iconTint="none"/>
-<option name="@string/p8_libmaterial_v13" overlapStyle="@style/Liq8_libmaterial_13" icon="@drawable/p8_libmat_13" iconTint="none"/>
-<option name="@string/p8_libmaterial_v14" overlapStyle="@style/Liq8_libmaterial_14" icon="@drawable/p8_libmat_14" iconTint="none"/>
-<option name="@string/p8_libmaterial_v15" overlapStyle="@style/Liq8_libmaterial_15" icon="@drawable/p8_libmat_15" iconTint="none"/>
+<page name="@string/p9_player" summary="@string/p9_player_desc" icon="@drawable/preview_page_art" iconTint="none">
+<category name="@string/p9_layout">
+<multiSwitch key="p8_layout_r9" name="@string/p8_layout" defaultValue="@style/Liq8_layout_0">
+<option name="@string/p8_layout_v0" overlapStyle="@style/Liq8_layout_0"/>
+<option name="@string/p8_layout_v1" overlapStyle="@style/Liq8_layout_1"/>
 </multiSwitch>
-<seekbarOptions key="p7_libangle" name="@string/p7_libangle" defaultValue="@style/Liq7_libangle_6" summary="%s" leftLabel="0°" rightLabel="315°">
-<option name="@string/p7_libangle_v0" overlapStyle="@style/Liq7_libangle_0"/>
-<option name="@string/p7_libangle_v1" overlapStyle="@style/Liq7_libangle_1"/>
-<option name="@string/p7_libangle_v2" overlapStyle="@style/Liq7_libangle_2"/>
-<option name="@string/p7_libangle_v3" overlapStyle="@style/Liq7_libangle_3"/>
-<option name="@string/p7_libangle_v4" overlapStyle="@style/Liq7_libangle_4"/>
-<option name="@string/p7_libangle_v5" overlapStyle="@style/Liq7_libangle_5"/>
-<option name="@string/p7_libangle_v6" overlapStyle="@style/Liq7_libangle_6"/>
-<option name="@string/p7_libangle_v7" overlapStyle="@style/Liq7_libangle_7"/>
-</seekbarOptions>
-<multiSwitch key="p7_libraryshape" name="@string/p7_libraryshape" defaultValue="@style/Liq7_libraryshape_1">
-<option name="@string/p7_libraryshape_v0" overlapStyle="@style/Liq7_libraryshape_0" icon="@drawable/p7_library_shape_0" iconTint="none"/>
-<option name="@string/p7_libraryshape_v1" overlapStyle="@style/Liq7_libraryshape_1" icon="@drawable/p7_library_shape_1" iconTint="none"/>
-<option name="@string/p7_libraryshape_v2" overlapStyle="@style/Liq7_libraryshape_2" icon="@drawable/p7_library_shape_2" iconTint="none"/>
-<option name="@string/p7_libraryshape_v3" overlapStyle="@style/Liq7_libraryshape_3" icon="@drawable/p7_library_shape_3" iconTint="none"/>
-<option name="@string/p7_libraryshape_v4" overlapStyle="@style/Liq7_libraryshape_4" icon="@drawable/p7_library_shape_4" iconTint="none"/>
-<option name="@string/p7_libraryshape_v5" overlapStyle="@style/Liq7_libraryshape_5" icon="@drawable/p7_library_shape_5" iconTint="none"/>
-<option name="@string/p7_libraryshape_v6" overlapStyle="@style/Liq7_libraryshape_6" icon="@drawable/p7_library_shape_6" iconTint="none"/>
-<option name="@string/p7_libraryshape_v7" overlapStyle="@style/Liq7_libraryshape_7" icon="@drawable/p7_library_shape_7" iconTint="none"/>
+<multiSwitch key="p8_element" name="@string/p8_element" defaultValue="@style/Liq8_element_0">
+<option name="@string/p8_element_v0" overlapStyle="@style/Liq8_element_0"/>
+<option name="@string/p8_element_v1" overlapStyle="@style/Liq8_element_1"/>
 </multiSwitch>
-<seekbarOptions key="p7_librarytl" name="@string/p7_librarytl" defaultValue="@style/Liq7_librarytl_0" summary="%s">
-<option name="@string/p7_librarytl_v0" overlapStyle="@style/Liq7_librarytl_0"/>
-<option name="@string/p7_librarytl_v1" overlapStyle="@style/Liq7_librarytl_1"/>
-<option name="@string/p7_librarytl_v2" overlapStyle="@style/Liq7_librarytl_2"/>
-<option name="@string/p7_librarytl_v3" overlapStyle="@style/Liq7_librarytl_3"/>
-<option name="@string/p7_librarytl_v4" overlapStyle="@style/Liq7_librarytl_4"/>
-<option name="@string/p7_librarytl_v5" overlapStyle="@style/Liq7_librarytl_5"/>
-<option name="@string/p7_librarytl_v6" overlapStyle="@style/Liq7_librarytl_6"/>
-<option name="@string/p7_librarytl_v7" overlapStyle="@style/Liq7_librarytl_7"/>
-<option name="@string/p7_librarytl_v8" overlapStyle="@style/Liq7_librarytl_8"/>
-<option name="@string/p7_librarytl_v9" overlapStyle="@style/Liq7_librarytl_9"/>
-<option name="@string/p7_librarytl_v10" overlapStyle="@style/Liq7_librarytl_10"/>
-<option name="@string/p7_librarytl_v11" overlapStyle="@style/Liq7_librarytl_11"/>
-<option name="@string/p7_librarytl_v12" overlapStyle="@style/Liq7_librarytl_12"/>
-<option name="@string/p7_librarytl_v13" overlapStyle="@style/Liq7_librarytl_13"/>
-<option name="@string/p7_librarytl_v14" overlapStyle="@style/Liq7_librarytl_14"/>
-<option name="@string/p7_librarytl_v15" overlapStyle="@style/Liq7_librarytl_15"/>
-<option name="@string/p7_librarytl_v16" overlapStyle="@style/Liq7_librarytl_16"/>
-<option name="@string/p7_librarytl_v17" overlapStyle="@style/Liq7_librarytl_17"/>
-<option name="@string/p7_librarytl_v18" overlapStyle="@style/Liq7_librarytl_18"/>
-<option name="@string/p7_librarytl_v19" overlapStyle="@style/Liq7_librarytl_19"/>
-<option name="@string/p7_librarytl_v20" overlapStyle="@style/Liq7_librarytl_20"/>
-<option name="@string/p7_librarytl_v21" overlapStyle="@style/Liq7_librarytl_21"/>
-<option name="@string/p7_librarytl_v22" overlapStyle="@style/Liq7_librarytl_22"/>
-<option name="@string/p7_librarytl_v23" overlapStyle="@style/Liq7_librarytl_23"/>
-<option name="@string/p7_librarytl_v24" overlapStyle="@style/Liq7_librarytl_24"/>
-<option name="@string/p7_librarytl_v25" overlapStyle="@style/Liq7_librarytl_25"/>
-<option name="@string/p7_librarytl_v26" overlapStyle="@style/Liq7_librarytl_26"/>
-<option name="@string/p7_librarytl_v27" overlapStyle="@style/Liq7_librarytl_27"/>
-<option name="@string/p7_librarytl_v28" overlapStyle="@style/Liq7_librarytl_28"/>
-<option name="@string/p7_librarytl_v29" overlapStyle="@style/Liq7_librarytl_29"/>
-<option name="@string/p7_librarytl_v30" overlapStyle="@style/Liq7_librarytl_30"/>
-<option name="@string/p7_librarytl_v31" overlapStyle="@style/Liq7_librarytl_31"/>
-</seekbarOptions>
-<seekbarOptions key="p7_librarytr" name="@string/p7_librarytr" defaultValue="@style/Liq7_librarytr_0" summary="%s">
-<option name="@string/p7_librarytr_v0" overlapStyle="@style/Liq7_librarytr_0"/>
-<option name="@string/p7_librarytr_v1" overlapStyle="@style/Liq7_librarytr_1"/>
-<option name="@string/p7_librarytr_v2" overlapStyle="@style/Liq7_librarytr_2"/>
-<option name="@string/p7_librarytr_v3" overlapStyle="@style/Liq7_librarytr_3"/>
-<option name="@string/p7_librarytr_v4" overlapStyle="@style/Liq7_librarytr_4"/>
-<option name="@string/p7_librarytr_v5" overlapStyle="@style/Liq7_librarytr_5"/>
-<option name="@string/p7_librarytr_v6" overlapStyle="@style/Liq7_librarytr_6"/>
-<option name="@string/p7_librarytr_v7" overlapStyle="@style/Liq7_librarytr_7"/>
-<option name="@string/p7_librarytr_v8" overlapStyle="@style/Liq7_librarytr_8"/>
-<option name="@string/p7_librarytr_v9" overlapStyle="@style/Liq7_librarytr_9"/>
-<option name="@string/p7_librarytr_v10" overlapStyle="@style/Liq7_librarytr_10"/>
-<option name="@string/p7_librarytr_v11" overlapStyle="@style/Liq7_librarytr_11"/>
-<option name="@string/p7_librarytr_v12" overlapStyle="@style/Liq7_librarytr_12"/>
-<option name="@string/p7_librarytr_v13" overlapStyle="@style/Liq7_librarytr_13"/>
-<option name="@string/p7_librarytr_v14" overlapStyle="@style/Liq7_librarytr_14"/>
-<option name="@string/p7_librarytr_v15" overlapStyle="@style/Liq7_librarytr_15"/>
-<option name="@string/p7_librarytr_v16" overlapStyle="@style/Liq7_librarytr_16"/>
-<option name="@string/p7_librarytr_v17" overlapStyle="@style/Liq7_librarytr_17"/>
-<option name="@string/p7_librarytr_v18" overlapStyle="@style/Liq7_librarytr_18"/>
-<option name="@string/p7_librarytr_v19" overlapStyle="@style/Liq7_librarytr_19"/>
-<option name="@string/p7_librarytr_v20" overlapStyle="@style/Liq7_librarytr_20"/>
-<option name="@string/p7_librarytr_v21" overlapStyle="@style/Liq7_librarytr_21"/>
-<option name="@string/p7_librarytr_v22" overlapStyle="@style/Liq7_librarytr_22"/>
-<option name="@string/p7_librarytr_v23" overlapStyle="@style/Liq7_librarytr_23"/>
-<option name="@string/p7_librarytr_v24" overlapStyle="@style/Liq7_librarytr_24"/>
-<option name="@string/p7_librarytr_v25" overlapStyle="@style/Liq7_librarytr_25"/>
-<option name="@string/p7_librarytr_v26" overlapStyle="@style/Liq7_librarytr_26"/>
-<option name="@string/p7_librarytr_v27" overlapStyle="@style/Liq7_librarytr_27"/>
-<option name="@string/p7_librarytr_v28" overlapStyle="@style/Liq7_librarytr_28"/>
-<option name="@string/p7_librarytr_v29" overlapStyle="@style/Liq7_librarytr_29"/>
-<option name="@string/p7_librarytr_v30" overlapStyle="@style/Liq7_librarytr_30"/>
-<option name="@string/p7_librarytr_v31" overlapStyle="@style/Liq7_librarytr_31"/>
-</seekbarOptions>
-<seekbarOptions key="p7_librarybl" name="@string/p7_librarybl" defaultValue="@style/Liq7_librarybl_0" summary="%s">
-<option name="@string/p7_librarybl_v0" overlapStyle="@style/Liq7_librarybl_0"/>
-<option name="@string/p7_librarybl_v1" overlapStyle="@style/Liq7_librarybl_1"/>
-<option name="@string/p7_librarybl_v2" overlapStyle="@style/Liq7_librarybl_2"/>
-<option name="@string/p7_librarybl_v3" overlapStyle="@style/Liq7_librarybl_3"/>
-<option name="@string/p7_librarybl_v4" overlapStyle="@style/Liq7_librarybl_4"/>
-<option name="@string/p7_librarybl_v5" overlapStyle="@style/Liq7_librarybl_5"/>
-<option name="@string/p7_librarybl_v6" overlapStyle="@style/Liq7_librarybl_6"/>
-<option name="@string/p7_librarybl_v7" overlapStyle="@style/Liq7_librarybl_7"/>
-<option name="@string/p7_librarybl_v8" overlapStyle="@style/Liq7_librarybl_8"/>
-<option name="@string/p7_librarybl_v9" overlapStyle="@style/Liq7_librarybl_9"/>
-<option name="@string/p7_librarybl_v10" overlapStyle="@style/Liq7_librarybl_10"/>
-<option name="@string/p7_librarybl_v11" overlapStyle="@style/Liq7_librarybl_11"/>
-<option name="@string/p7_librarybl_v12" overlapStyle="@style/Liq7_librarybl_12"/>
-<option name="@string/p7_librarybl_v13" overlapStyle="@style/Liq7_librarybl_13"/>
-<option name="@string/p7_librarybl_v14" overlapStyle="@style/Liq7_librarybl_14"/>
-<option name="@string/p7_librarybl_v15" overlapStyle="@style/Liq7_librarybl_15"/>
-<option name="@string/p7_librarybl_v16" overlapStyle="@style/Liq7_librarybl_16"/>
-<option name="@string/p7_librarybl_v17" overlapStyle="@style/Liq7_librarybl_17"/>
-<option name="@string/p7_librarybl_v18" overlapStyle="@style/Liq7_librarybl_18"/>
-<option name="@string/p7_librarybl_v19" overlapStyle="@style/Liq7_librarybl_19"/>
-<option name="@string/p7_librarybl_v20" overlapStyle="@style/Liq7_librarybl_20"/>
-<option name="@string/p7_librarybl_v21" overlapStyle="@style/Liq7_librarybl_21"/>
-<option name="@string/p7_librarybl_v22" overlapStyle="@style/Liq7_librarybl_22"/>
-<option name="@string/p7_librarybl_v23" overlapStyle="@style/Liq7_librarybl_23"/>
-<option name="@string/p7_librarybl_v24" overlapStyle="@style/Liq7_librarybl_24"/>
-<option name="@string/p7_librarybl_v25" overlapStyle="@style/Liq7_librarybl_25"/>
-<option name="@string/p7_librarybl_v26" overlapStyle="@style/Liq7_librarybl_26"/>
-<option name="@string/p7_librarybl_v27" overlapStyle="@style/Liq7_librarybl_27"/>
-<option name="@string/p7_librarybl_v28" overlapStyle="@style/Liq7_librarybl_28"/>
-<option name="@string/p7_librarybl_v29" overlapStyle="@style/Liq7_librarybl_29"/>
-<option name="@string/p7_librarybl_v30" overlapStyle="@style/Liq7_librarybl_30"/>
-<option name="@string/p7_librarybl_v31" overlapStyle="@style/Liq7_librarybl_31"/>
-</seekbarOptions>
-<seekbarOptions key="p7_librarybr" name="@string/p7_librarybr" defaultValue="@style/Liq7_librarybr_0" summary="%s">
-<option name="@string/p7_librarybr_v0" overlapStyle="@style/Liq7_librarybr_0"/>
-<option name="@string/p7_librarybr_v1" overlapStyle="@style/Liq7_librarybr_1"/>
-<option name="@string/p7_librarybr_v2" overlapStyle="@style/Liq7_librarybr_2"/>
-<option name="@string/p7_librarybr_v3" overlapStyle="@style/Liq7_librarybr_3"/>
-<option name="@string/p7_librarybr_v4" overlapStyle="@style/Liq7_librarybr_4"/>
-<option name="@string/p7_librarybr_v5" overlapStyle="@style/Liq7_librarybr_5"/>
-<option name="@string/p7_librarybr_v6" overlapStyle="@style/Liq7_librarybr_6"/>
-<option name="@string/p7_librarybr_v7" overlapStyle="@style/Liq7_librarybr_7"/>
-<option name="@string/p7_librarybr_v8" overlapStyle="@style/Liq7_librarybr_8"/>
-<option name="@string/p7_librarybr_v9" overlapStyle="@style/Liq7_librarybr_9"/>
-<option name="@string/p7_librarybr_v10" overlapStyle="@style/Liq7_librarybr_10"/>
-<option name="@string/p7_librarybr_v11" overlapStyle="@style/Liq7_librarybr_11"/>
-<option name="@string/p7_librarybr_v12" overlapStyle="@style/Liq7_librarybr_12"/>
-<option name="@string/p7_librarybr_v13" overlapStyle="@style/Liq7_librarybr_13"/>
-<option name="@string/p7_librarybr_v14" overlapStyle="@style/Liq7_librarybr_14"/>
-<option name="@string/p7_librarybr_v15" overlapStyle="@style/Liq7_librarybr_15"/>
-<option name="@string/p7_librarybr_v16" overlapStyle="@style/Liq7_librarybr_16"/>
-<option name="@string/p7_librarybr_v17" overlapStyle="@style/Liq7_librarybr_17"/>
-<option name="@string/p7_librarybr_v18" overlapStyle="@style/Liq7_librarybr_18"/>
-<option name="@string/p7_librarybr_v19" overlapStyle="@style/Liq7_librarybr_19"/>
-<option name="@string/p7_librarybr_v20" overlapStyle="@style/Liq7_librarybr_20"/>
-<option name="@string/p7_librarybr_v21" overlapStyle="@style/Liq7_librarybr_21"/>
-<option name="@string/p7_librarybr_v22" overlapStyle="@style/Liq7_librarybr_22"/>
-<option name="@string/p7_librarybr_v23" overlapStyle="@style/Liq7_librarybr_23"/>
-<option name="@string/p7_librarybr_v24" overlapStyle="@style/Liq7_librarybr_24"/>
-<option name="@string/p7_librarybr_v25" overlapStyle="@style/Liq7_librarybr_25"/>
-<option name="@string/p7_librarybr_v26" overlapStyle="@style/Liq7_librarybr_26"/>
-<option name="@string/p7_librarybr_v27" overlapStyle="@style/Liq7_librarybr_27"/>
-<option name="@string/p7_librarybr_v28" overlapStyle="@style/Liq7_librarybr_28"/>
-<option name="@string/p7_librarybr_v29" overlapStyle="@style/Liq7_librarybr_29"/>
-<option name="@string/p7_librarybr_v30" overlapStyle="@style/Liq7_librarybr_30"/>
-<option name="@string/p7_librarybr_v31" overlapStyle="@style/Liq7_librarybr_31"/>
-</seekbarOptions>
+<multiSwitch key="p8_menubuttons" name="@string/p8_menubuttons" defaultValue="@style/Liq8_menubuttons_3">
+<option name="@string/p8_menubuttons_v0" overlapStyle="@style/Liq8_menubuttons_0"/>
+<option name="@string/p8_menubuttons_v1" overlapStyle="@style/Liq8_menubuttons_1"/>
+<option name="@string/p8_menubuttons_v2" overlapStyle="@style/Liq8_menubuttons_2"/>
+<option name="@string/p8_menubuttons_v3" overlapStyle="@style/Liq8_menubuttons_3"/>
+</multiSwitch>
+<multiSwitch key="p8_rating" name="@string/p8_rating" defaultValue="@style/Liq8_rating_0">
+<option name="@string/p8_rating_v0" overlapStyle="@style/Liq8_rating_0"/>
+<option name="@string/p8_rating_v1" overlapStyle="@style/Liq8_rating_1"/>
+</multiSwitch>
+<multiSwitch key="p8_ratingstyle" name="@string/p8_ratingstyle" defaultValue="@style/Liq8_ratingstyle_0">
+<option name="@string/p8_ratingstyle_v0" overlapStyle="@style/Liq8_ratingstyle_0"/>
+<option name="@string/p8_ratingstyle_v1" overlapStyle="@style/Liq8_ratingstyle_1"/>
+<option name="@string/p8_ratingstyle_v2" overlapStyle="@style/Liq8_ratingstyle_2"/>
+</multiSwitch>
 </category>
-<category name="@string/p7_selectedtrack">
-<multiSwitch key="p7_selected" name="@string/p7_selected" defaultValue="@style/Liq7_selected_3">
-<option name="@string/p7_selected_v0" overlapStyle="@style/Liq7_selected_0"/>
-<option name="@string/p7_selected_v1" overlapStyle="@style/Liq7_selected_1"/>
-<option name="@string/p7_selected_v2" overlapStyle="@style/Liq7_selected_2"/>
-<option name="@string/p7_selected_v3" overlapStyle="@style/Liq7_selected_3"/>
-<option name="@string/p7_selected_v4" overlapStyle="@style/Liq7_selected_4"/>
-<option name="@string/p7_selected_v5" overlapStyle="@style/Liq7_selected_5"/>
-</multiSwitch>
-<seekbarOptions key="p7_selectedangle" name="@string/p7_selectedangle" defaultValue="@style/Liq7_selectedangle_6" summary="%s" leftLabel="0°" rightLabel="315°">
-<option name="@string/p7_selectedangle_v0" overlapStyle="@style/Liq7_selectedangle_0"/>
-<option name="@string/p7_selectedangle_v1" overlapStyle="@style/Liq7_selectedangle_1"/>
-<option name="@string/p7_selectedangle_v2" overlapStyle="@style/Liq7_selectedangle_2"/>
-<option name="@string/p7_selectedangle_v3" overlapStyle="@style/Liq7_selectedangle_3"/>
-<option name="@string/p7_selectedangle_v4" overlapStyle="@style/Liq7_selectedangle_4"/>
-<option name="@string/p7_selectedangle_v5" overlapStyle="@style/Liq7_selectedangle_5"/>
-<option name="@string/p7_selectedangle_v6" overlapStyle="@style/Liq7_selectedangle_6"/>
-<option name="@string/p7_selectedangle_v7" overlapStyle="@style/Liq7_selectedangle_7"/>
-</seekbarOptions>
-<multiSwitch key="p7_selectedstroke_r9" name="@string/p7_selectedstroke" defaultValue="@style/Liq7_selectedstroke_0">
-<option name="@string/p7_selectedstroke_v0" overlapStyle="@style/Liq7_selectedstroke_0"/>
-<option name="@string/p7_selectedstroke_v1" overlapStyle="@style/Liq7_selectedstroke_1"/>
-<option name="@string/p7_selectedstroke_v2" overlapStyle="@style/Liq7_selectedstroke_2"/>
-</multiSwitch>
-<seekbarOptions key="p7_selectedcorners" name="@string/p7_selectedcorners" defaultValue="@style/Liq7_selectedcorners_15" summary="%s" leftLabel="0 dp" rightLabel="30 dp">
-<option name="@string/p7_selectedcorners_v0" overlapStyle="@style/Liq7_selectedcorners_0"/>
-<option name="@string/p7_selectedcorners_v1" overlapStyle="@style/Liq7_selectedcorners_1"/>
-<option name="@string/p7_selectedcorners_v2" overlapStyle="@style/Liq7_selectedcorners_2"/>
-<option name="@string/p7_selectedcorners_v3" overlapStyle="@style/Liq7_selectedcorners_3"/>
-<option name="@string/p7_selectedcorners_v4" overlapStyle="@style/Liq7_selectedcorners_4"/>
-<option name="@string/p7_selectedcorners_v5" overlapStyle="@style/Liq7_selectedcorners_5"/>
-<option name="@string/p7_selectedcorners_v6" overlapStyle="@style/Liq7_selectedcorners_6"/>
-<option name="@string/p7_selectedcorners_v7" overlapStyle="@style/Liq7_selectedcorners_7"/>
-<option name="@string/p7_selectedcorners_v8" overlapStyle="@style/Liq7_selectedcorners_8"/>
-<option name="@string/p7_selectedcorners_v9" overlapStyle="@style/Liq7_selectedcorners_9"/>
-<option name="@string/p7_selectedcorners_v10" overlapStyle="@style/Liq7_selectedcorners_10"/>
-<option name="@string/p7_selectedcorners_v11" overlapStyle="@style/Liq7_selectedcorners_11"/>
-<option name="@string/p7_selectedcorners_v12" overlapStyle="@style/Liq7_selectedcorners_12"/>
-<option name="@string/p7_selectedcorners_v13" overlapStyle="@style/Liq7_selectedcorners_13"/>
-<option name="@string/p7_selectedcorners_v14" overlapStyle="@style/Liq7_selectedcorners_14"/>
-<option name="@string/p7_selectedcorners_v15" overlapStyle="@style/Liq7_selectedcorners_15"/>
-<option name="@string/p7_selectedcorners_v16" overlapStyle="@style/Liq7_selectedcorners_16"/>
-<option name="@string/p7_selectedcorners_v17" overlapStyle="@style/Liq7_selectedcorners_17"/>
-<option name="@string/p7_selectedcorners_v18" overlapStyle="@style/Liq7_selectedcorners_18"/>
-<option name="@string/p7_selectedcorners_v19" overlapStyle="@style/Liq7_selectedcorners_19"/>
-<option name="@string/p7_selectedcorners_v20" overlapStyle="@style/Liq7_selectedcorners_20"/>
-<option name="@string/p7_selectedcorners_v21" overlapStyle="@style/Liq7_selectedcorners_21"/>
-<option name="@string/p7_selectedcorners_v22" overlapStyle="@style/Liq7_selectedcorners_22"/>
-<option name="@string/p7_selectedcorners_v23" overlapStyle="@style/Liq7_selectedcorners_23"/>
-<option name="@string/p7_selectedcorners_v24" overlapStyle="@style/Liq7_selectedcorners_24"/>
-<option name="@string/p7_selectedcorners_v25" overlapStyle="@style/Liq7_selectedcorners_25"/>
-<option name="@string/p7_selectedcorners_v26" overlapStyle="@style/Liq7_selectedcorners_26"/>
-<option name="@string/p7_selectedcorners_v27" overlapStyle="@style/Liq7_selectedcorners_27"/>
-<option name="@string/p7_selectedcorners_v28" overlapStyle="@style/Liq7_selectedcorners_28"/>
-<option name="@string/p7_selectedcorners_v29" overlapStyle="@style/Liq7_selectedcorners_29"/>
-<option name="@string/p7_selectedcorners_v30" overlapStyle="@style/Liq7_selectedcorners_30"/>
-</seekbarOptions>
-</category>
-<category name="@string/p6_libui">
-<seekbarOptions key="p6_searchcorner" name="@string/cfg_searchcorner" defaultValue="@style/LiqCfg_searchcorner_12" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0dp" overlapStyle="@style/LiqCfg_searchcorner_0"/>
-<option name="2dp" overlapStyle="@style/LiqCfg_searchcorner_1"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_searchcorner_2"/>
-<option name="6dp" overlapStyle="@style/LiqCfg_searchcorner_3"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_searchcorner_4"/>
-<option name="10dp" overlapStyle="@style/LiqCfg_searchcorner_5"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_searchcorner_6"/>
-<option name="14dp" overlapStyle="@style/LiqCfg_searchcorner_7"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_searchcorner_8"/>
-<option name="18dp" overlapStyle="@style/LiqCfg_searchcorner_9"/>
-<option name="20dp" overlapStyle="@style/LiqCfg_searchcorner_10"/>
-<option name="22dp" overlapStyle="@style/LiqCfg_searchcorner_11"/>
-<option name="24dp" overlapStyle="@style/LiqCfg_searchcorner_12"/>
-<option name="26dp" overlapStyle="@style/LiqCfg_searchcorner_13"/>
-<option name="28dp" overlapStyle="@style/LiqCfg_searchcorner_14"/>
-<option name="30dp" overlapStyle="@style/LiqCfg_searchcorner_15"/>
-<option name="32dp" overlapStyle="@style/LiqCfg_searchcorner_16"/>
-</seekbarOptions>
-<seekbarOptions key="p6_popupcorner" name="@string/cfg_popupcorner" defaultValue="@style/LiqCfg_popupcorner_11" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0dp" overlapStyle="@style/LiqCfg_popupcorner_0"/>
-<option name="2dp" overlapStyle="@style/LiqCfg_popupcorner_1"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_popupcorner_2"/>
-<option name="6dp" overlapStyle="@style/LiqCfg_popupcorner_3"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_popupcorner_4"/>
-<option name="10dp" overlapStyle="@style/LiqCfg_popupcorner_5"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_popupcorner_6"/>
-<option name="14dp" overlapStyle="@style/LiqCfg_popupcorner_7"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_popupcorner_8"/>
-<option name="18dp" overlapStyle="@style/LiqCfg_popupcorner_9"/>
-<option name="20dp" overlapStyle="@style/LiqCfg_popupcorner_10"/>
-<option name="22dp" overlapStyle="@style/LiqCfg_popupcorner_11"/>
-<option name="24dp" overlapStyle="@style/LiqCfg_popupcorner_12"/>
-<option name="26dp" overlapStyle="@style/LiqCfg_popupcorner_13"/>
-<option name="28dp" overlapStyle="@style/LiqCfg_popupcorner_14"/>
-<option name="30dp" overlapStyle="@style/LiqCfg_popupcorner_15"/>
-<option name="32dp" overlapStyle="@style/LiqCfg_popupcorner_16"/>
-</seekbarOptions>
-<seekbarOptions key="p6_genericcorner" name="@string/cfg_genericcorner" defaultValue="@style/LiqCfg_genericcorner_8" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0dp" overlapStyle="@style/LiqCfg_genericcorner_0"/>
-<option name="2dp" overlapStyle="@style/LiqCfg_genericcorner_1"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_genericcorner_2"/>
-<option name="6dp" overlapStyle="@style/LiqCfg_genericcorner_3"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_genericcorner_4"/>
-<option name="10dp" overlapStyle="@style/LiqCfg_genericcorner_5"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_genericcorner_6"/>
-<option name="14dp" overlapStyle="@style/LiqCfg_genericcorner_7"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_genericcorner_8"/>
-<option name="18dp" overlapStyle="@style/LiqCfg_genericcorner_9"/>
-<option name="20dp" overlapStyle="@style/LiqCfg_genericcorner_10"/>
-<option name="22dp" overlapStyle="@style/LiqCfg_genericcorner_11"/>
-<option name="24dp" overlapStyle="@style/LiqCfg_genericcorner_12"/>
-<option name="26dp" overlapStyle="@style/LiqCfg_genericcorner_13"/>
-<option name="28dp" overlapStyle="@style/LiqCfg_genericcorner_14"/>
-</seekbarOptions>
-</category>
-</page>
-<page name="@string/p6_font" summary="@string/p6_font_desc" icon="@drawable/preview_page_text" iconTint="none">
-<category name="@string/p6_typo">
-<multiSwitch key="p8_font_r9" name="@string/p8_font" defaultValue="@style/Liq8_font_0">
-<option name="@string/p8_font_v0" overlapStyle="@style/Liq8_font_0"/>
-<option name="@string/p8_font_v1" overlapStyle="@style/Liq8_font_1"/>
-<option name="@string/p8_font_v2" overlapStyle="@style/Liq8_font_2"/>
-<option name="@string/p8_font_v3" overlapStyle="@style/Liq8_font_3"/>
-<option name="@string/p8_font_v4" overlapStyle="@style/Liq8_font_4"/>
-<option name="@string/p8_font_v5" overlapStyle="@style/Liq8_font_5"/>
-<option name="@string/p8_font_v6" overlapStyle="@style/Liq8_font_6"/>
-<option name="@string/p8_font_v7" overlapStyle="@style/Liq8_font_7"/>
-<option name="@string/p8_font_v8" overlapStyle="@style/Liq8_font_8"/>
-<option name="@string/p8_font_v9" overlapStyle="@style/Liq8_font_9"/>
-<option name="@string/p8_font_v10" overlapStyle="@style/Liq8_font_10"/>
-<option name="@string/p8_font_v11" overlapStyle="@style/Liq8_font_11"/>
-<option name="@string/p8_font_v12" overlapStyle="@style/Liq8_font_12"/>
-<option name="@string/p8_font_v13" overlapStyle="@style/Liq8_font_13"/>
-<option name="@string/p8_font_v14" overlapStyle="@style/Liq8_font_14"/>
-<option name="@string/p8_font_v15" overlapStyle="@style/Liq8_font_15"/>
-<option name="@string/p8_font_v16" overlapStyle="@style/Liq8_font_16"/>
-<option name="@string/p8_font_v17" overlapStyle="@style/Liq8_font_17"/>
-<option name="@string/p8_font_v18" overlapStyle="@style/Liq8_font_18"/>
-<option name="@string/p8_font_v19" overlapStyle="@style/Liq8_font_19"/>
-<option name="@string/p8_font_v20" overlapStyle="@style/Liq8_font_20"/>
-<option name="@string/p8_font_v21" overlapStyle="@style/Liq8_font_21"/>
-<option name="@string/p8_font_v22" overlapStyle="@style/Liq8_font_22"/>
-<option name="@string/p8_font_v23" overlapStyle="@style/Liq8_font_23"/>
-<option name="@string/p8_font_v24" overlapStyle="@style/Liq8_font_24"/>
-<option name="@string/p8_font_v25" overlapStyle="@style/Liq8_font_25"/>
-<option name="@string/p8_font_v26" overlapStyle="@style/Liq8_font_26"/>
-<option name="@string/p8_font_v27" overlapStyle="@style/Liq8_font_27"/>
-<option name="@string/p8_font_v28" overlapStyle="@style/Liq8_font_28"/>
-<option name="@string/p8_font_v29" overlapStyle="@style/Liq8_font_29"/>
-<option name="@string/p8_font_v30" overlapStyle="@style/Liq8_font_30"/>
-<option name="@string/p8_font_v31" overlapStyle="@style/Liq8_font_31"/>
-</multiSwitch>
-<seekbarOptions key="p8_fontsize_r9" name="@string/p8_fontsize" defaultValue="@style/Liq8_fontsize_5" summary="%s" leftLabel="75%" rightLabel="125%">
-<option name="@string/p8_fontsize_v0" overlapStyle="@style/Liq8_fontsize_0"/>
-<option name="@string/p8_fontsize_v1" overlapStyle="@style/Liq8_fontsize_1"/>
-<option name="@string/p8_fontsize_v2" overlapStyle="@style/Liq8_fontsize_2"/>
-<option name="@string/p8_fontsize_v3" overlapStyle="@style/Liq8_fontsize_3"/>
-<option name="@string/p8_fontsize_v4" overlapStyle="@style/Liq8_fontsize_4"/>
-<option name="@string/p8_fontsize_v5" overlapStyle="@style/Liq8_fontsize_5"/>
-<option name="@string/p8_fontsize_v6" overlapStyle="@style/Liq8_fontsize_6"/>
-<option name="@string/p8_fontsize_v7" overlapStyle="@style/Liq8_fontsize_7"/>
-<option name="@string/p8_fontsize_v8" overlapStyle="@style/Liq8_fontsize_8"/>
-<option name="@string/p8_fontsize_v9" overlapStyle="@style/Liq8_fontsize_9"/>
-<option name="@string/p8_fontsize_v10" overlapStyle="@style/Liq8_fontsize_10"/>
-</seekbarOptions>
-<multiSwitch key="p6_titleweight" name="@string/cfg_titleweight" defaultValue="@style/LiqCfg_titleweight_1">
-<option name="@string/cfg_titleweight_0" overlapStyle="@style/LiqCfg_titleweight_0"/>
-<option name="@string/cfg_titleweight_1" overlapStyle="@style/LiqCfg_titleweight_1"/>
-</multiSwitch>
-<seekbarOptions key="p6_titlesize" name="@string/cfg_titlesize" defaultValue="@style/LiqCfg_titlesize_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="75%" overlapStyle="@style/LiqCfg_titlesize_0"/>
-<option name="80%" overlapStyle="@style/LiqCfg_titlesize_1"/>
-<option name="85%" overlapStyle="@style/LiqCfg_titlesize_2"/>
-<option name="90%" overlapStyle="@style/LiqCfg_titlesize_3"/>
-<option name="95%" overlapStyle="@style/LiqCfg_titlesize_4"/>
-<option name="100%" overlapStyle="@style/LiqCfg_titlesize_5"/>
-<option name="105%" overlapStyle="@style/LiqCfg_titlesize_6"/>
-<option name="110%" overlapStyle="@style/LiqCfg_titlesize_7"/>
-<option name="115%" overlapStyle="@style/LiqCfg_titlesize_8"/>
-</seekbarOptions>
-<seekbarOptions key="p6_artistsize" name="@string/cfg_artistsize" defaultValue="@style/LiqCfg_artistsize_7" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="65%" overlapStyle="@style/LiqCfg_artistsize_0"/>
-<option name="70%" overlapStyle="@style/LiqCfg_artistsize_1"/>
-<option name="75%" overlapStyle="@style/LiqCfg_artistsize_2"/>
-<option name="80%" overlapStyle="@style/LiqCfg_artistsize_3"/>
-<option name="85%" overlapStyle="@style/LiqCfg_artistsize_4"/>
-<option name="90%" overlapStyle="@style/LiqCfg_artistsize_5"/>
-<option name="95%" overlapStyle="@style/LiqCfg_artistsize_6"/>
-<option name="100%" overlapStyle="@style/LiqCfg_artistsize_7"/>
-<option name="105%" overlapStyle="@style/LiqCfg_artistsize_8"/>
-</seekbarOptions>
-<seekbarOptions key="p6_titleopacity" name="@string/cfg_titleopacity" defaultValue="@style/LiqCfg_titleopacity_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="50%" overlapStyle="@style/LiqCfg_titleopacity_0"/>
-<option name="60%" overlapStyle="@style/LiqCfg_titleopacity_1"/>
-<option name="70%" overlapStyle="@style/LiqCfg_titleopacity_2"/>
-<option name="80%" overlapStyle="@style/LiqCfg_titleopacity_3"/>
-<option name="90%" overlapStyle="@style/LiqCfg_titleopacity_4"/>
-<option name="100%" overlapStyle="@style/LiqCfg_titleopacity_5"/>
-</seekbarOptions>
-<seekbarOptions key="p6_artistopacity" name="@string/cfg_artistopacity" defaultValue="@style/LiqCfg_artistopacity_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="30%" overlapStyle="@style/LiqCfg_artistopacity_0"/>
-<option name="40%" overlapStyle="@style/LiqCfg_artistopacity_1"/>
-<option name="50%" overlapStyle="@style/LiqCfg_artistopacity_2"/>
-<option name="60%" overlapStyle="@style/LiqCfg_artistopacity_3"/>
-<option name="70%" overlapStyle="@style/LiqCfg_artistopacity_4"/>
-<option name="80%" overlapStyle="@style/LiqCfg_artistopacity_5"/>
-<option name="90%" overlapStyle="@style/LiqCfg_artistopacity_6"/>
-<option name="100%" overlapStyle="@style/LiqCfg_artistopacity_7"/>
-</seekbarOptions>
-</category>
-<category name="@string/p6_lyrics">
-<multiSwitch key="p8_lyricsfont" name="@string/p8_lyricsfont" defaultValue="@style/Liq8_lyricsfont_0">
-<option name="@string/p8_lyricsfont_v0" overlapStyle="@style/Liq8_lyricsfont_0"/>
-<option name="@string/p8_lyricsfont_v1" overlapStyle="@style/Liq8_lyricsfont_1"/>
-<option name="@string/p8_lyricsfont_v2" overlapStyle="@style/Liq8_lyricsfont_2"/>
-<option name="@string/p8_lyricsfont_v3" overlapStyle="@style/Liq8_lyricsfont_3"/>
-<option name="@string/p8_lyricsfont_v4" overlapStyle="@style/Liq8_lyricsfont_4"/>
-<option name="@string/p8_lyricsfont_v5" overlapStyle="@style/Liq8_lyricsfont_5"/>
-<option name="@string/p8_lyricsfont_v6" overlapStyle="@style/Liq8_lyricsfont_6"/>
-<option name="@string/p8_lyricsfont_v7" overlapStyle="@style/Liq8_lyricsfont_7"/>
-<option name="@string/p8_lyricsfont_v8" overlapStyle="@style/Liq8_lyricsfont_8"/>
-<option name="@string/p8_lyricsfont_v9" overlapStyle="@style/Liq8_lyricsfont_9"/>
-<option name="@string/p8_lyricsfont_v10" overlapStyle="@style/Liq8_lyricsfont_10"/>
-<option name="@string/p8_lyricsfont_v11" overlapStyle="@style/Liq8_lyricsfont_11"/>
-<option name="@string/p8_lyricsfont_v12" overlapStyle="@style/Liq8_lyricsfont_12"/>
-<option name="@string/p8_lyricsfont_v13" overlapStyle="@style/Liq8_lyricsfont_13"/>
-<option name="@string/p8_lyricsfont_v14" overlapStyle="@style/Liq8_lyricsfont_14"/>
-<option name="@string/p8_lyricsfont_v15" overlapStyle="@style/Liq8_lyricsfont_15"/>
-<option name="@string/p8_lyricsfont_v16" overlapStyle="@style/Liq8_lyricsfont_16"/>
-<option name="@string/p8_lyricsfont_v17" overlapStyle="@style/Liq8_lyricsfont_17"/>
-<option name="@string/p8_lyricsfont_v18" overlapStyle="@style/Liq8_lyricsfont_18"/>
-<option name="@string/p8_lyricsfont_v19" overlapStyle="@style/Liq8_lyricsfont_19"/>
-<option name="@string/p8_lyricsfont_v20" overlapStyle="@style/Liq8_lyricsfont_20"/>
-<option name="@string/p8_lyricsfont_v21" overlapStyle="@style/Liq8_lyricsfont_21"/>
-<option name="@string/p8_lyricsfont_v22" overlapStyle="@style/Liq8_lyricsfont_22"/>
-<option name="@string/p8_lyricsfont_v23" overlapStyle="@style/Liq8_lyricsfont_23"/>
-<option name="@string/p8_lyricsfont_v24" overlapStyle="@style/Liq8_lyricsfont_24"/>
-<option name="@string/p8_lyricsfont_v25" overlapStyle="@style/Liq8_lyricsfont_25"/>
-<option name="@string/p8_lyricsfont_v26" overlapStyle="@style/Liq8_lyricsfont_26"/>
-<option name="@string/p8_lyricsfont_v27" overlapStyle="@style/Liq8_lyricsfont_27"/>
-<option name="@string/p8_lyricsfont_v28" overlapStyle="@style/Liq8_lyricsfont_28"/>
-<option name="@string/p8_lyricsfont_v29" overlapStyle="@style/Liq8_lyricsfont_29"/>
-<option name="@string/p8_lyricsfont_v30" overlapStyle="@style/Liq8_lyricsfont_30"/>
-<option name="@string/p8_lyricsfont_v31" overlapStyle="@style/Liq8_lyricsfont_31"/>
-<option name="@string/p8_lyricsfont_v32" overlapStyle="@style/Liq8_lyricsfont_32"/>
-</multiSwitch>
-<multiSwitch key="p7_lyricsalign" name="@string/p7_lyricsalign" defaultValue="@style/Liq7_lyricsalign_1">
-<option name="@string/p7_lyricsalign_v0" overlapStyle="@style/Liq7_lyricsalign_0"/>
-<option name="@string/p7_lyricsalign_v1" overlapStyle="@style/Liq7_lyricsalign_1"/>
-</multiSwitch>
-<multiSwitch key="p7_lyricshighlight" name="@string/p7_lyricshighlight" defaultValue="@style/Liq7_lyricshighlight_0">
-<option name="@string/p7_lyricshighlight_v0" overlapStyle="@style/Liq7_lyricshighlight_0"/>
-<option name="@string/p7_lyricshighlight_v1" overlapStyle="@style/Liq7_lyricshighlight_1"/>
-</multiSwitch>
-<seekbarOptions key="p6_lyricsprev" name="@string/p6_lyricsprev" defaultValue="@style/Liq6_lyricsprev_2" summary="%s" leftLabel="10%" rightLabel="100%">
-<option name="10%" overlapStyle="@style/Liq6_lyricsprev_0"/>
-<option name="20%" overlapStyle="@style/Liq6_lyricsprev_1"/>
-<option name="30%" overlapStyle="@style/Liq6_lyricsprev_2"/>
-<option name="40%" overlapStyle="@style/Liq6_lyricsprev_3"/>
-<option name="50%" overlapStyle="@style/Liq6_lyricsprev_4"/>
-<option name="60%" overlapStyle="@style/Liq6_lyricsprev_5"/>
-<option name="70%" overlapStyle="@style/Liq6_lyricsprev_6"/>
-<option name="80%" overlapStyle="@style/Liq6_lyricsprev_7"/>
-<option name="90%" overlapStyle="@style/Liq6_lyricsprev_8"/>
-<option name="100%" overlapStyle="@style/Liq6_lyricsprev_9"/>
-</seekbarOptions>
-<seekbarOptions key="p6_lyricsnext" name="@string/p6_lyricsnext" defaultValue="@style/Liq6_lyricsnext_4" summary="%s" leftLabel="10%" rightLabel="100%">
-<option name="10%" overlapStyle="@style/Liq6_lyricsnext_0"/>
-<option name="20%" overlapStyle="@style/Liq6_lyricsnext_1"/>
-<option name="30%" overlapStyle="@style/Liq6_lyricsnext_2"/>
-<option name="40%" overlapStyle="@style/Liq6_lyricsnext_3"/>
-<option name="50%" overlapStyle="@style/Liq6_lyricsnext_4"/>
-<option name="60%" overlapStyle="@style/Liq6_lyricsnext_5"/>
-<option name="70%" overlapStyle="@style/Liq6_lyricsnext_6"/>
-<option name="80%" overlapStyle="@style/Liq6_lyricsnext_7"/>
-<option name="90%" overlapStyle="@style/Liq6_lyricsnext_8"/>
-<option name="100%" overlapStyle="@style/Liq6_lyricsnext_9"/>
-</seekbarOptions>
-</category>
-</page>
-<page name="@string/p6_art" summary="@string/p6_art_desc" icon="@drawable/preview_page_art" iconTint="none">
+<category name="@string/p9_art">
 <seekbarOptions key="p7_artsize_r9" name="@string/p7_artsize" defaultValue="@style/Liq7_artsize_20" summary="%s" leftLabel="80%" rightLabel="100%">
 <option name="@string/p7_artsize_v0" overlapStyle="@style/Liq7_artsize_0"/>
 <option name="@string/p7_artsize_v1" overlapStyle="@style/Liq7_artsize_1"/>
@@ -766,134 +337,6 @@
 <option name="@string/p7_artcorner_v60" overlapStyle="@style/Liq7_artcorner_60"/>
 <option name="@string/p7_artcorner_v61" overlapStyle="@style/Liq7_artcorner_61"/>
 </seekbarOptions>
-<seekbarOptions key="p7_librarycorner" name="@string/p7_librarycorner" defaultValue="@style/Liq7_librarycorner_16" summary="%s" leftLabel="-1 dp" rightLabel="60 dp">
-<option name="@string/p7_librarycorner_v0" overlapStyle="@style/Liq7_librarycorner_0"/>
-<option name="@string/p7_librarycorner_v1" overlapStyle="@style/Liq7_librarycorner_1"/>
-<option name="@string/p7_librarycorner_v2" overlapStyle="@style/Liq7_librarycorner_2"/>
-<option name="@string/p7_librarycorner_v3" overlapStyle="@style/Liq7_librarycorner_3"/>
-<option name="@string/p7_librarycorner_v4" overlapStyle="@style/Liq7_librarycorner_4"/>
-<option name="@string/p7_librarycorner_v5" overlapStyle="@style/Liq7_librarycorner_5"/>
-<option name="@string/p7_librarycorner_v6" overlapStyle="@style/Liq7_librarycorner_6"/>
-<option name="@string/p7_librarycorner_v7" overlapStyle="@style/Liq7_librarycorner_7"/>
-<option name="@string/p7_librarycorner_v8" overlapStyle="@style/Liq7_librarycorner_8"/>
-<option name="@string/p7_librarycorner_v9" overlapStyle="@style/Liq7_librarycorner_9"/>
-<option name="@string/p7_librarycorner_v10" overlapStyle="@style/Liq7_librarycorner_10"/>
-<option name="@string/p7_librarycorner_v11" overlapStyle="@style/Liq7_librarycorner_11"/>
-<option name="@string/p7_librarycorner_v12" overlapStyle="@style/Liq7_librarycorner_12"/>
-<option name="@string/p7_librarycorner_v13" overlapStyle="@style/Liq7_librarycorner_13"/>
-<option name="@string/p7_librarycorner_v14" overlapStyle="@style/Liq7_librarycorner_14"/>
-<option name="@string/p7_librarycorner_v15" overlapStyle="@style/Liq7_librarycorner_15"/>
-<option name="@string/p7_librarycorner_v16" overlapStyle="@style/Liq7_librarycorner_16"/>
-<option name="@string/p7_librarycorner_v17" overlapStyle="@style/Liq7_librarycorner_17"/>
-<option name="@string/p7_librarycorner_v18" overlapStyle="@style/Liq7_librarycorner_18"/>
-<option name="@string/p7_librarycorner_v19" overlapStyle="@style/Liq7_librarycorner_19"/>
-<option name="@string/p7_librarycorner_v20" overlapStyle="@style/Liq7_librarycorner_20"/>
-<option name="@string/p7_librarycorner_v21" overlapStyle="@style/Liq7_librarycorner_21"/>
-<option name="@string/p7_librarycorner_v22" overlapStyle="@style/Liq7_librarycorner_22"/>
-<option name="@string/p7_librarycorner_v23" overlapStyle="@style/Liq7_librarycorner_23"/>
-<option name="@string/p7_librarycorner_v24" overlapStyle="@style/Liq7_librarycorner_24"/>
-<option name="@string/p7_librarycorner_v25" overlapStyle="@style/Liq7_librarycorner_25"/>
-<option name="@string/p7_librarycorner_v26" overlapStyle="@style/Liq7_librarycorner_26"/>
-<option name="@string/p7_librarycorner_v27" overlapStyle="@style/Liq7_librarycorner_27"/>
-<option name="@string/p7_librarycorner_v28" overlapStyle="@style/Liq7_librarycorner_28"/>
-<option name="@string/p7_librarycorner_v29" overlapStyle="@style/Liq7_librarycorner_29"/>
-<option name="@string/p7_librarycorner_v30" overlapStyle="@style/Liq7_librarycorner_30"/>
-<option name="@string/p7_librarycorner_v31" overlapStyle="@style/Liq7_librarycorner_31"/>
-<option name="@string/p7_librarycorner_v32" overlapStyle="@style/Liq7_librarycorner_32"/>
-<option name="@string/p7_librarycorner_v33" overlapStyle="@style/Liq7_librarycorner_33"/>
-<option name="@string/p7_librarycorner_v34" overlapStyle="@style/Liq7_librarycorner_34"/>
-<option name="@string/p7_librarycorner_v35" overlapStyle="@style/Liq7_librarycorner_35"/>
-<option name="@string/p7_librarycorner_v36" overlapStyle="@style/Liq7_librarycorner_36"/>
-<option name="@string/p7_librarycorner_v37" overlapStyle="@style/Liq7_librarycorner_37"/>
-<option name="@string/p7_librarycorner_v38" overlapStyle="@style/Liq7_librarycorner_38"/>
-<option name="@string/p7_librarycorner_v39" overlapStyle="@style/Liq7_librarycorner_39"/>
-<option name="@string/p7_librarycorner_v40" overlapStyle="@style/Liq7_librarycorner_40"/>
-<option name="@string/p7_librarycorner_v41" overlapStyle="@style/Liq7_librarycorner_41"/>
-<option name="@string/p7_librarycorner_v42" overlapStyle="@style/Liq7_librarycorner_42"/>
-<option name="@string/p7_librarycorner_v43" overlapStyle="@style/Liq7_librarycorner_43"/>
-<option name="@string/p7_librarycorner_v44" overlapStyle="@style/Liq7_librarycorner_44"/>
-<option name="@string/p7_librarycorner_v45" overlapStyle="@style/Liq7_librarycorner_45"/>
-<option name="@string/p7_librarycorner_v46" overlapStyle="@style/Liq7_librarycorner_46"/>
-<option name="@string/p7_librarycorner_v47" overlapStyle="@style/Liq7_librarycorner_47"/>
-<option name="@string/p7_librarycorner_v48" overlapStyle="@style/Liq7_librarycorner_48"/>
-<option name="@string/p7_librarycorner_v49" overlapStyle="@style/Liq7_librarycorner_49"/>
-<option name="@string/p7_librarycorner_v50" overlapStyle="@style/Liq7_librarycorner_50"/>
-<option name="@string/p7_librarycorner_v51" overlapStyle="@style/Liq7_librarycorner_51"/>
-<option name="@string/p7_librarycorner_v52" overlapStyle="@style/Liq7_librarycorner_52"/>
-<option name="@string/p7_librarycorner_v53" overlapStyle="@style/Liq7_librarycorner_53"/>
-<option name="@string/p7_librarycorner_v54" overlapStyle="@style/Liq7_librarycorner_54"/>
-<option name="@string/p7_librarycorner_v55" overlapStyle="@style/Liq7_librarycorner_55"/>
-<option name="@string/p7_librarycorner_v56" overlapStyle="@style/Liq7_librarycorner_56"/>
-<option name="@string/p7_librarycorner_v57" overlapStyle="@style/Liq7_librarycorner_57"/>
-<option name="@string/p7_librarycorner_v58" overlapStyle="@style/Liq7_librarycorner_58"/>
-<option name="@string/p7_librarycorner_v59" overlapStyle="@style/Liq7_librarycorner_59"/>
-<option name="@string/p7_librarycorner_v60" overlapStyle="@style/Liq7_librarycorner_60"/>
-<option name="@string/p7_librarycorner_v61" overlapStyle="@style/Liq7_librarycorner_61"/>
-</seekbarOptions>
-<seekbarOptions key="p7_artistcorner" name="@string/p7_artistcorner" defaultValue="@style/Liq7_artistcorner_0" summary="%s" leftLabel="-1 dp" rightLabel="60 dp">
-<option name="@string/p7_artistcorner_v0" overlapStyle="@style/Liq7_artistcorner_0"/>
-<option name="@string/p7_artistcorner_v1" overlapStyle="@style/Liq7_artistcorner_1"/>
-<option name="@string/p7_artistcorner_v2" overlapStyle="@style/Liq7_artistcorner_2"/>
-<option name="@string/p7_artistcorner_v3" overlapStyle="@style/Liq7_artistcorner_3"/>
-<option name="@string/p7_artistcorner_v4" overlapStyle="@style/Liq7_artistcorner_4"/>
-<option name="@string/p7_artistcorner_v5" overlapStyle="@style/Liq7_artistcorner_5"/>
-<option name="@string/p7_artistcorner_v6" overlapStyle="@style/Liq7_artistcorner_6"/>
-<option name="@string/p7_artistcorner_v7" overlapStyle="@style/Liq7_artistcorner_7"/>
-<option name="@string/p7_artistcorner_v8" overlapStyle="@style/Liq7_artistcorner_8"/>
-<option name="@string/p7_artistcorner_v9" overlapStyle="@style/Liq7_artistcorner_9"/>
-<option name="@string/p7_artistcorner_v10" overlapStyle="@style/Liq7_artistcorner_10"/>
-<option name="@string/p7_artistcorner_v11" overlapStyle="@style/Liq7_artistcorner_11"/>
-<option name="@string/p7_artistcorner_v12" overlapStyle="@style/Liq7_artistcorner_12"/>
-<option name="@string/p7_artistcorner_v13" overlapStyle="@style/Liq7_artistcorner_13"/>
-<option name="@string/p7_artistcorner_v14" overlapStyle="@style/Liq7_artistcorner_14"/>
-<option name="@string/p7_artistcorner_v15" overlapStyle="@style/Liq7_artistcorner_15"/>
-<option name="@string/p7_artistcorner_v16" overlapStyle="@style/Liq7_artistcorner_16"/>
-<option name="@string/p7_artistcorner_v17" overlapStyle="@style/Liq7_artistcorner_17"/>
-<option name="@string/p7_artistcorner_v18" overlapStyle="@style/Liq7_artistcorner_18"/>
-<option name="@string/p7_artistcorner_v19" overlapStyle="@style/Liq7_artistcorner_19"/>
-<option name="@string/p7_artistcorner_v20" overlapStyle="@style/Liq7_artistcorner_20"/>
-<option name="@string/p7_artistcorner_v21" overlapStyle="@style/Liq7_artistcorner_21"/>
-<option name="@string/p7_artistcorner_v22" overlapStyle="@style/Liq7_artistcorner_22"/>
-<option name="@string/p7_artistcorner_v23" overlapStyle="@style/Liq7_artistcorner_23"/>
-<option name="@string/p7_artistcorner_v24" overlapStyle="@style/Liq7_artistcorner_24"/>
-<option name="@string/p7_artistcorner_v25" overlapStyle="@style/Liq7_artistcorner_25"/>
-<option name="@string/p7_artistcorner_v26" overlapStyle="@style/Liq7_artistcorner_26"/>
-<option name="@string/p7_artistcorner_v27" overlapStyle="@style/Liq7_artistcorner_27"/>
-<option name="@string/p7_artistcorner_v28" overlapStyle="@style/Liq7_artistcorner_28"/>
-<option name="@string/p7_artistcorner_v29" overlapStyle="@style/Liq7_artistcorner_29"/>
-<option name="@string/p7_artistcorner_v30" overlapStyle="@style/Liq7_artistcorner_30"/>
-<option name="@string/p7_artistcorner_v31" overlapStyle="@style/Liq7_artistcorner_31"/>
-<option name="@string/p7_artistcorner_v32" overlapStyle="@style/Liq7_artistcorner_32"/>
-<option name="@string/p7_artistcorner_v33" overlapStyle="@style/Liq7_artistcorner_33"/>
-<option name="@string/p7_artistcorner_v34" overlapStyle="@style/Liq7_artistcorner_34"/>
-<option name="@string/p7_artistcorner_v35" overlapStyle="@style/Liq7_artistcorner_35"/>
-<option name="@string/p7_artistcorner_v36" overlapStyle="@style/Liq7_artistcorner_36"/>
-<option name="@string/p7_artistcorner_v37" overlapStyle="@style/Liq7_artistcorner_37"/>
-<option name="@string/p7_artistcorner_v38" overlapStyle="@style/Liq7_artistcorner_38"/>
-<option name="@string/p7_artistcorner_v39" overlapStyle="@style/Liq7_artistcorner_39"/>
-<option name="@string/p7_artistcorner_v40" overlapStyle="@style/Liq7_artistcorner_40"/>
-<option name="@string/p7_artistcorner_v41" overlapStyle="@style/Liq7_artistcorner_41"/>
-<option name="@string/p7_artistcorner_v42" overlapStyle="@style/Liq7_artistcorner_42"/>
-<option name="@string/p7_artistcorner_v43" overlapStyle="@style/Liq7_artistcorner_43"/>
-<option name="@string/p7_artistcorner_v44" overlapStyle="@style/Liq7_artistcorner_44"/>
-<option name="@string/p7_artistcorner_v45" overlapStyle="@style/Liq7_artistcorner_45"/>
-<option name="@string/p7_artistcorner_v46" overlapStyle="@style/Liq7_artistcorner_46"/>
-<option name="@string/p7_artistcorner_v47" overlapStyle="@style/Liq7_artistcorner_47"/>
-<option name="@string/p7_artistcorner_v48" overlapStyle="@style/Liq7_artistcorner_48"/>
-<option name="@string/p7_artistcorner_v49" overlapStyle="@style/Liq7_artistcorner_49"/>
-<option name="@string/p7_artistcorner_v50" overlapStyle="@style/Liq7_artistcorner_50"/>
-<option name="@string/p7_artistcorner_v51" overlapStyle="@style/Liq7_artistcorner_51"/>
-<option name="@string/p7_artistcorner_v52" overlapStyle="@style/Liq7_artistcorner_52"/>
-<option name="@string/p7_artistcorner_v53" overlapStyle="@style/Liq7_artistcorner_53"/>
-<option name="@string/p7_artistcorner_v54" overlapStyle="@style/Liq7_artistcorner_54"/>
-<option name="@string/p7_artistcorner_v55" overlapStyle="@style/Liq7_artistcorner_55"/>
-<option name="@string/p7_artistcorner_v56" overlapStyle="@style/Liq7_artistcorner_56"/>
-<option name="@string/p7_artistcorner_v57" overlapStyle="@style/Liq7_artistcorner_57"/>
-<option name="@string/p7_artistcorner_v58" overlapStyle="@style/Liq7_artistcorner_58"/>
-<option name="@string/p7_artistcorner_v59" overlapStyle="@style/Liq7_artistcorner_59"/>
-<option name="@string/p7_artistcorner_v60" overlapStyle="@style/Liq7_artistcorner_60"/>
-<option name="@string/p7_artistcorner_v61" overlapStyle="@style/Liq7_artistcorner_61"/>
-</seekbarOptions>
 <seekbarOptions key="p7_artshadow" name="@string/p7_artshadow" defaultValue="@style/Liq7_artshadow_4" summary="%s" leftLabel="0 dp" rightLabel="20 dp">
 <option name="@string/p7_artshadow_v0" overlapStyle="@style/Liq7_artshadow_0"/>
 <option name="@string/p7_artshadow_v1" overlapStyle="@style/Liq7_artshadow_1"/>
@@ -917,29 +360,100 @@
 <option name="@string/p7_artshadow_v19" overlapStyle="@style/Liq7_artshadow_19"/>
 <option name="@string/p7_artshadow_v20" overlapStyle="@style/Liq7_artshadow_20"/>
 </seekbarOptions>
-<seekbarOptions key="p7_libshadow" name="@string/p7_libshadow" defaultValue="@style/Liq7_libshadow_2" summary="%s" leftLabel="0 dp" rightLabel="10 dp">
-<option name="@string/p7_libshadow_v0" overlapStyle="@style/Liq7_libshadow_0"/>
-<option name="@string/p7_libshadow_v1" overlapStyle="@style/Liq7_libshadow_1"/>
-<option name="@string/p7_libshadow_v2" overlapStyle="@style/Liq7_libshadow_2"/>
-<option name="@string/p7_libshadow_v3" overlapStyle="@style/Liq7_libshadow_3"/>
-<option name="@string/p7_libshadow_v4" overlapStyle="@style/Liq7_libshadow_4"/>
-<option name="@string/p7_libshadow_v5" overlapStyle="@style/Liq7_libshadow_5"/>
-<option name="@string/p7_libshadow_v6" overlapStyle="@style/Liq7_libshadow_6"/>
-<option name="@string/p7_libshadow_v7" overlapStyle="@style/Liq7_libshadow_7"/>
-<option name="@string/p7_libshadow_v8" overlapStyle="@style/Liq7_libshadow_8"/>
-<option name="@string/p7_libshadow_v9" overlapStyle="@style/Liq7_libshadow_9"/>
-<option name="@string/p7_libshadow_v10" overlapStyle="@style/Liq7_libshadow_10"/>
+</category>
+<category name="@string/p9_labels">
+<multiSwitch key="p6_titleweight" name="@string/cfg_titleweight" defaultValue="@style/LiqCfg_titleweight_1">
+<option name="@string/cfg_titleweight_0" overlapStyle="@style/LiqCfg_titleweight_0"/>
+<option name="@string/cfg_titleweight_1" overlapStyle="@style/LiqCfg_titleweight_1"/>
+</multiSwitch>
+<seekbarOptions key="p6_titlesize" name="@string/cfg_titlesize" defaultValue="@style/LiqCfg_titlesize_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="75%" overlapStyle="@style/LiqCfg_titlesize_0"/>
+<option name="80%" overlapStyle="@style/LiqCfg_titlesize_1"/>
+<option name="85%" overlapStyle="@style/LiqCfg_titlesize_2"/>
+<option name="90%" overlapStyle="@style/LiqCfg_titlesize_3"/>
+<option name="95%" overlapStyle="@style/LiqCfg_titlesize_4"/>
+<option name="100%" overlapStyle="@style/LiqCfg_titlesize_5"/>
+<option name="105%" overlapStyle="@style/LiqCfg_titlesize_6"/>
+<option name="110%" overlapStyle="@style/LiqCfg_titlesize_7"/>
+<option name="115%" overlapStyle="@style/LiqCfg_titlesize_8"/>
 </seekbarOptions>
+<seekbarOptions key="p6_artistsize" name="@string/cfg_artistsize" defaultValue="@style/LiqCfg_artistsize_7" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="65%" overlapStyle="@style/LiqCfg_artistsize_0"/>
+<option name="70%" overlapStyle="@style/LiqCfg_artistsize_1"/>
+<option name="75%" overlapStyle="@style/LiqCfg_artistsize_2"/>
+<option name="80%" overlapStyle="@style/LiqCfg_artistsize_3"/>
+<option name="85%" overlapStyle="@style/LiqCfg_artistsize_4"/>
+<option name="90%" overlapStyle="@style/LiqCfg_artistsize_5"/>
+<option name="95%" overlapStyle="@style/LiqCfg_artistsize_6"/>
+<option name="100%" overlapStyle="@style/LiqCfg_artistsize_7"/>
+<option name="105%" overlapStyle="@style/LiqCfg_artistsize_8"/>
+</seekbarOptions>
+<seekbarOptions key="p6_titleopacity" name="@string/cfg_titleopacity" defaultValue="@style/LiqCfg_titleopacity_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="50%" overlapStyle="@style/LiqCfg_titleopacity_0"/>
+<option name="60%" overlapStyle="@style/LiqCfg_titleopacity_1"/>
+<option name="70%" overlapStyle="@style/LiqCfg_titleopacity_2"/>
+<option name="80%" overlapStyle="@style/LiqCfg_titleopacity_3"/>
+<option name="90%" overlapStyle="@style/LiqCfg_titleopacity_4"/>
+<option name="100%" overlapStyle="@style/LiqCfg_titleopacity_5"/>
+</seekbarOptions>
+<seekbarOptions key="p6_artistopacity" name="@string/cfg_artistopacity" defaultValue="@style/LiqCfg_artistopacity_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="30%" overlapStyle="@style/LiqCfg_artistopacity_0"/>
+<option name="40%" overlapStyle="@style/LiqCfg_artistopacity_1"/>
+<option name="50%" overlapStyle="@style/LiqCfg_artistopacity_2"/>
+<option name="60%" overlapStyle="@style/LiqCfg_artistopacity_3"/>
+<option name="70%" overlapStyle="@style/LiqCfg_artistopacity_4"/>
+<option name="80%" overlapStyle="@style/LiqCfg_artistopacity_5"/>
+<option name="90%" overlapStyle="@style/LiqCfg_artistopacity_6"/>
+<option name="100%" overlapStyle="@style/LiqCfg_artistopacity_7"/>
+</seekbarOptions>
+</category>
 </page>
-<page name="@string/p6_controls" icon="@drawable/preview_page_transport" iconTint="none"><category name="@string/p6_button"><multiSwitch key="p7_proicon" name="@string/p7_proicon" defaultValue="@style/Liq7_proicon_0">
-<option name="@string/p7_proicon_v0" overlapStyle="@style/Liq7_proicon_0" icon="@drawable/p7_play_solid_glyph" iconTint="none"/>
-<option name="@string/p7_proicon_v1" overlapStyle="@style/Liq7_proicon_1" icon="@drawable/p7_play_outline_glyph" iconTint="none"/>
-</multiSwitch>
-<multiSwitch key="p7_categoryicon" name="@string/p7_categoryicon" defaultValue="@style/Liq7_categoryicon_2">
-<option name="@string/p7_categoryicon_v0" overlapStyle="@style/Liq7_categoryicon_0"/>
-<option name="@string/p7_categoryicon_v1" overlapStyle="@style/Liq7_categoryicon_1"/>
-<option name="@string/p7_categoryicon_v2" overlapStyle="@style/Liq7_categoryicon_2"/>
-</multiSwitch>
+<page name="@string/p9_controls" summary="@string/p9_controls_desc" icon="@drawable/preview_page_transport" iconTint="none">
+<category name="@string/p9_progeo">
+<seekbarOptions key="p7_prosize_r9" name="@string/p7_prosize" defaultValue="@style/Liq7_prosize_7" summary="%s" leftLabel="30%" rightLabel="100%">
+<option name="@string/p7_prosize_v0" overlapStyle="@style/Liq7_prosize_0"/>
+<option name="@string/p7_prosize_v1" overlapStyle="@style/Liq7_prosize_1"/>
+<option name="@string/p7_prosize_v2" overlapStyle="@style/Liq7_prosize_2"/>
+<option name="@string/p7_prosize_v3" overlapStyle="@style/Liq7_prosize_3"/>
+<option name="@string/p7_prosize_v4" overlapStyle="@style/Liq7_prosize_4"/>
+<option name="@string/p7_prosize_v5" overlapStyle="@style/Liq7_prosize_5"/>
+<option name="@string/p7_prosize_v6" overlapStyle="@style/Liq7_prosize_6"/>
+<option name="@string/p7_prosize_v7" overlapStyle="@style/Liq7_prosize_7"/>
+</seekbarOptions>
+<seekbarOptions key="p8_buttonwidth_r9" name="@string/p8_buttonwidth" defaultValue="@style/Liq8_buttonwidth_23" summary="%s"><option name="@string/p8_buttonwidth_v0" overlapStyle="@style/Liq8_buttonwidth_0"/><option name="@string/p8_buttonwidth_v1" overlapStyle="@style/Liq8_buttonwidth_1"/><option name="@string/p8_buttonwidth_v2" overlapStyle="@style/Liq8_buttonwidth_2"/><option name="@string/p8_buttonwidth_v3" overlapStyle="@style/Liq8_buttonwidth_3"/><option name="@string/p8_buttonwidth_v4" overlapStyle="@style/Liq8_buttonwidth_4"/><option name="@string/p8_buttonwidth_v5" overlapStyle="@style/Liq8_buttonwidth_5"/><option name="@string/p8_buttonwidth_v6" overlapStyle="@style/Liq8_buttonwidth_6"/><option name="@string/p8_buttonwidth_v7" overlapStyle="@style/Liq8_buttonwidth_7"/><option name="@string/p8_buttonwidth_v8" overlapStyle="@style/Liq8_buttonwidth_8"/><option name="@string/p8_buttonwidth_v9" overlapStyle="@style/Liq8_buttonwidth_9"/><option name="@string/p8_buttonwidth_v10" overlapStyle="@style/Liq8_buttonwidth_10"/><option name="@string/p8_buttonwidth_v11" overlapStyle="@style/Liq8_buttonwidth_11"/><option name="@string/p8_buttonwidth_v12" overlapStyle="@style/Liq8_buttonwidth_12"/><option name="@string/p8_buttonwidth_v13" overlapStyle="@style/Liq8_buttonwidth_13"/><option name="@string/p8_buttonwidth_v14" overlapStyle="@style/Liq8_buttonwidth_14"/><option name="@string/p8_buttonwidth_v15" overlapStyle="@style/Liq8_buttonwidth_15"/><option name="@string/p8_buttonwidth_v16" overlapStyle="@style/Liq8_buttonwidth_16"/><option name="@string/p8_buttonwidth_v17" overlapStyle="@style/Liq8_buttonwidth_17"/><option name="@string/p8_buttonwidth_v18" overlapStyle="@style/Liq8_buttonwidth_18"/><option name="@string/p8_buttonwidth_v19" overlapStyle="@style/Liq8_buttonwidth_19"/><option name="@string/p8_buttonwidth_v20" overlapStyle="@style/Liq8_buttonwidth_20"/><option name="@string/p8_buttonwidth_v21" overlapStyle="@style/Liq8_buttonwidth_21"/><option name="@string/p8_buttonwidth_v22" overlapStyle="@style/Liq8_buttonwidth_22"/><option name="@string/p8_buttonwidth_v23" overlapStyle="@style/Liq8_buttonwidth_23"/><option name="@string/p8_buttonwidth_v24" overlapStyle="@style/Liq8_buttonwidth_24"/><option name="@string/p8_buttonwidth_v25" overlapStyle="@style/Liq8_buttonwidth_25"/></seekbarOptions>
+<seekbarOptions key="p6_buttongap" name="@string/cfg_buttongap" defaultValue="@style/LiqCfg_buttongap_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="2dp" overlapStyle="@style/LiqCfg_buttongap_0"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_buttongap_1"/>
+<option name="6dp" overlapStyle="@style/LiqCfg_buttongap_2"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_buttongap_3"/>
+<option name="10dp" overlapStyle="@style/LiqCfg_buttongap_4"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_buttongap_5"/>
+<option name="14dp" overlapStyle="@style/LiqCfg_buttongap_6"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_buttongap_7"/>
+<option name="18dp" overlapStyle="@style/LiqCfg_buttongap_8"/>
+</seekbarOptions>
+<seekbarOptions key="p6_categorygap" name="@string/cfg_categorygap" defaultValue="@style/LiqCfg_categorygap_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="1dp" overlapStyle="@style/LiqCfg_categorygap_0"/>
+<option name="3dp" overlapStyle="@style/LiqCfg_categorygap_1"/>
+<option name="5dp" overlapStyle="@style/LiqCfg_categorygap_2"/>
+<option name="7dp" overlapStyle="@style/LiqCfg_categorygap_3"/>
+<option name="9dp" overlapStyle="@style/LiqCfg_categorygap_4"/>
+<option name="11dp" overlapStyle="@style/LiqCfg_categorygap_5"/>
+<option name="13dp" overlapStyle="@style/LiqCfg_categorygap_6"/>
+</seekbarOptions>
+<seekbarOptions key="p6_rowposition" name="@string/cfg_rowposition" defaultValue="@style/LiqCfg_rowposition_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="-16dp" overlapStyle="@style/LiqCfg_rowposition_0"/>
+<option name="-12dp" overlapStyle="@style/LiqCfg_rowposition_1"/>
+<option name="-8dp" overlapStyle="@style/LiqCfg_rowposition_2"/>
+<option name="-4dp" overlapStyle="@style/LiqCfg_rowposition_3"/>
+<option name="0dp" overlapStyle="@style/LiqCfg_rowposition_4"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_rowposition_5"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_rowposition_6"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_rowposition_7"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_rowposition_8"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_prostyle">
 <multiSwitch key="p7_buttonmaterial" name="@string/p7_buttonmaterial" defaultValue="@style/Liq7_buttonmaterial_10">
 <option name="@string/p7_buttonmaterial_v0" overlapStyle="@style/Liq7_buttonmaterial_0" icon="@drawable/p7_mat_0" iconTint="none"/>
 <option name="@string/p7_buttonmaterial_v1" overlapStyle="@style/Liq7_buttonmaterial_1" icon="@drawable/p7_mat_1" iconTint="none"/>
@@ -964,17 +478,6 @@
 <option name="@string/p7_buttonangle_v7" overlapStyle="@style/Liq7_buttonangle_7"/>
 </seekbarOptions>
 <multiSwitch key="p8_playonly" name="@string/p8_playonly" defaultValue="@style/Liq8_playonly_0"><option name="@string/p8_playonly_v0" overlapStyle="@style/Liq8_playonly_0"/><option name="@string/p8_playonly_v1" overlapStyle="@style/Liq8_playonly_1"/></multiSwitch>
-<seekbarOptions key="p7_prosize_r9" name="@string/p7_prosize" defaultValue="@style/Liq7_prosize_7" summary="%s" leftLabel="30%" rightLabel="100%">
-<option name="@string/p7_prosize_v0" overlapStyle="@style/Liq7_prosize_0"/>
-<option name="@string/p7_prosize_v1" overlapStyle="@style/Liq7_prosize_1"/>
-<option name="@string/p7_prosize_v2" overlapStyle="@style/Liq7_prosize_2"/>
-<option name="@string/p7_prosize_v3" overlapStyle="@style/Liq7_prosize_3"/>
-<option name="@string/p7_prosize_v4" overlapStyle="@style/Liq7_prosize_4"/>
-<option name="@string/p7_prosize_v5" overlapStyle="@style/Liq7_prosize_5"/>
-<option name="@string/p7_prosize_v6" overlapStyle="@style/Liq7_prosize_6"/>
-<option name="@string/p7_prosize_v7" overlapStyle="@style/Liq7_prosize_7"/>
-</seekbarOptions>
-<seekbarOptions key="p8_buttonwidth_r9" name="@string/p8_buttonwidth" defaultValue="@style/Liq8_buttonwidth_23" summary="%s"><option name="@string/p8_buttonwidth_v0" overlapStyle="@style/Liq8_buttonwidth_0"/><option name="@string/p8_buttonwidth_v1" overlapStyle="@style/Liq8_buttonwidth_1"/><option name="@string/p8_buttonwidth_v2" overlapStyle="@style/Liq8_buttonwidth_2"/><option name="@string/p8_buttonwidth_v3" overlapStyle="@style/Liq8_buttonwidth_3"/><option name="@string/p8_buttonwidth_v4" overlapStyle="@style/Liq8_buttonwidth_4"/><option name="@string/p8_buttonwidth_v5" overlapStyle="@style/Liq8_buttonwidth_5"/><option name="@string/p8_buttonwidth_v6" overlapStyle="@style/Liq8_buttonwidth_6"/><option name="@string/p8_buttonwidth_v7" overlapStyle="@style/Liq8_buttonwidth_7"/><option name="@string/p8_buttonwidth_v8" overlapStyle="@style/Liq8_buttonwidth_8"/><option name="@string/p8_buttonwidth_v9" overlapStyle="@style/Liq8_buttonwidth_9"/><option name="@string/p8_buttonwidth_v10" overlapStyle="@style/Liq8_buttonwidth_10"/><option name="@string/p8_buttonwidth_v11" overlapStyle="@style/Liq8_buttonwidth_11"/><option name="@string/p8_buttonwidth_v12" overlapStyle="@style/Liq8_buttonwidth_12"/><option name="@string/p8_buttonwidth_v13" overlapStyle="@style/Liq8_buttonwidth_13"/><option name="@string/p8_buttonwidth_v14" overlapStyle="@style/Liq8_buttonwidth_14"/><option name="@string/p8_buttonwidth_v15" overlapStyle="@style/Liq8_buttonwidth_15"/><option name="@string/p8_buttonwidth_v16" overlapStyle="@style/Liq8_buttonwidth_16"/><option name="@string/p8_buttonwidth_v17" overlapStyle="@style/Liq8_buttonwidth_17"/><option name="@string/p8_buttonwidth_v18" overlapStyle="@style/Liq8_buttonwidth_18"/><option name="@string/p8_buttonwidth_v19" overlapStyle="@style/Liq8_buttonwidth_19"/><option name="@string/p8_buttonwidth_v20" overlapStyle="@style/Liq8_buttonwidth_20"/><option name="@string/p8_buttonwidth_v21" overlapStyle="@style/Liq8_buttonwidth_21"/><option name="@string/p8_buttonwidth_v22" overlapStyle="@style/Liq8_buttonwidth_22"/><option name="@string/p8_buttonwidth_v23" overlapStyle="@style/Liq8_buttonwidth_23"/><option name="@string/p8_buttonwidth_v24" overlapStyle="@style/Liq8_buttonwidth_24"/><option name="@string/p8_buttonwidth_v25" overlapStyle="@style/Liq8_buttonwidth_25"/></seekbarOptions>
 <multiSwitch key="p7_buttonshape" name="@string/p7_buttonshape" defaultValue="@style/Liq7_buttonshape_3">
 <option name="@string/p7_buttonshape_v0" overlapStyle="@style/Liq7_buttonshape_0" icon="@drawable/p7_button_shape_0" iconTint="none"/>
 <option name="@string/p7_buttonshape_v1" overlapStyle="@style/Liq7_buttonshape_1" icon="@drawable/p7_button_shape_1" iconTint="none"/>
@@ -985,6 +488,7 @@
 <option name="@string/p7_buttonshape_v6" overlapStyle="@style/Liq7_buttonshape_6" icon="@drawable/p7_button_shape_6" iconTint="none"/>
 <option name="@string/p7_buttonshape_v7" overlapStyle="@style/Liq7_buttonshape_7" icon="@drawable/p7_button_shape_7" iconTint="none"/>
 </multiSwitch>
+<msg smallLine1="@string/p9_shape_hint"/>
 <seekbarOptions key="p7_buttontl" name="@string/p7_buttontl" defaultValue="@style/Liq7_buttontl_0" summary="%s">
 <option name="@string/p7_buttontl_v0" overlapStyle="@style/Liq7_buttontl_0"/>
 <option name="@string/p7_buttontl_v1" overlapStyle="@style/Liq7_buttontl_1"/>
@@ -1258,6 +762,17 @@
 <option name="80%" overlapStyle="@style/LiqCfg_borderopacity_7"/>
 <option name="100%" overlapStyle="@style/LiqCfg_borderopacity_8"/>
 </seekbarOptions>
+</category>
+<category name="@string/p9_icons">
+<multiSwitch key="p7_proicon" name="@string/p7_proicon" defaultValue="@style/Liq7_proicon_0">
+<option name="@string/p7_proicon_v0" overlapStyle="@style/Liq7_proicon_0" icon="@drawable/p7_play_solid_glyph" iconTint="none"/>
+<option name="@string/p7_proicon_v1" overlapStyle="@style/Liq7_proicon_1" icon="@drawable/p7_play_outline_glyph" iconTint="none"/>
+</multiSwitch>
+<multiSwitch key="p7_categoryicon" name="@string/p7_categoryicon" defaultValue="@style/Liq7_categoryicon_2">
+<option name="@string/p7_categoryicon_v0" overlapStyle="@style/Liq7_categoryicon_0"/>
+<option name="@string/p7_categoryicon_v1" overlapStyle="@style/Liq7_categoryicon_1"/>
+<option name="@string/p7_categoryicon_v2" overlapStyle="@style/Liq7_categoryicon_2"/>
+</multiSwitch>
 <multiSwitch key="p6_buttonink" name="@string/cfg_buttonink" defaultValue="@style/LiqCfg_buttonink_0">
 <option name="@string/cfg_buttonink_0" overlapStyle="@style/LiqCfg_buttonink_0" icon="@drawable/preview_ink0" iconTint="none"/>
 
@@ -1267,39 +782,51 @@
 <option name="@string/cfg_buttonink_5" overlapStyle="@style/LiqCfg_buttonink_5" icon="@drawable/preview_ink5" iconTint="none"/>
 <option name="@string/cfg_buttonink_6" overlapStyle="@style/LiqCfg_buttonink_6" icon="@drawable/preview_ink6" iconTint="none"/>
 </multiSwitch>
-<seekbarOptions key="p6_buttongap" name="@string/cfg_buttongap" defaultValue="@style/LiqCfg_buttongap_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="2dp" overlapStyle="@style/LiqCfg_buttongap_0"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_buttongap_1"/>
-<option name="6dp" overlapStyle="@style/LiqCfg_buttongap_2"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_buttongap_3"/>
-<option name="10dp" overlapStyle="@style/LiqCfg_buttongap_4"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_buttongap_5"/>
-<option name="14dp" overlapStyle="@style/LiqCfg_buttongap_6"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_buttongap_7"/>
-<option name="18dp" overlapStyle="@style/LiqCfg_buttongap_8"/>
+</category>
+<category name="@string/p9_aux">
+<multiSwitch key="p8_screenbuttons" name="@string/p8_screenbuttons" defaultValue="@style/Liq8_screenbuttons_1"><option name="@string/p8_screenbuttons_v0" overlapStyle="@style/Liq8_screenbuttons_0"/><option name="@string/p8_screenbuttons_v1" overlapStyle="@style/Liq8_screenbuttons_1"/></multiSwitch>
+<radio key="p9_auxmaterial" name="@string/p9_auxmaterial" defaultValue="@style/Liq9_auxmaterial_0">
+<option name="@string/p9_auxmaterial_v0" overlapStyle="@style/Liq9_auxmaterial_0"/>
+<option name="@string/p9_auxmaterial_v1" overlapStyle="@style/Liq9_auxmaterial_1"/>
+<option name="@string/p9_auxmaterial_v2" overlapStyle="@style/Liq9_auxmaterial_2"/>
+</radio>
+<seekbarOptions key="p9_auxsize" name="@string/p9_auxsize" defaultValue="@style/Liq9_auxsize_4" summary="%s" leftLabel="16 dp" rightLabel="32 dp">
+<option name="@string/p9_auxsize_v0" overlapStyle="@style/Liq9_auxsize_0"/>
+<option name="@string/p9_auxsize_v1" overlapStyle="@style/Liq9_auxsize_1"/>
+<option name="@string/p9_auxsize_v2" overlapStyle="@style/Liq9_auxsize_2"/>
+<option name="@string/p9_auxsize_v3" overlapStyle="@style/Liq9_auxsize_3"/>
+<option name="@string/p9_auxsize_v4" overlapStyle="@style/Liq9_auxsize_4"/>
+<option name="@string/p9_auxsize_v5" overlapStyle="@style/Liq9_auxsize_5"/>
+<option name="@string/p9_auxsize_v6" overlapStyle="@style/Liq9_auxsize_6"/>
+<option name="@string/p9_auxsize_v7" overlapStyle="@style/Liq9_auxsize_7"/>
+<option name="@string/p9_auxsize_v8" overlapStyle="@style/Liq9_auxsize_8"/>
 </seekbarOptions>
-<seekbarOptions key="p6_categorygap" name="@string/cfg_categorygap" defaultValue="@style/LiqCfg_categorygap_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="1dp" overlapStyle="@style/LiqCfg_categorygap_0"/>
-<option name="3dp" overlapStyle="@style/LiqCfg_categorygap_1"/>
-<option name="5dp" overlapStyle="@style/LiqCfg_categorygap_2"/>
-<option name="7dp" overlapStyle="@style/LiqCfg_categorygap_3"/>
-<option name="9dp" overlapStyle="@style/LiqCfg_categorygap_4"/>
-<option name="11dp" overlapStyle="@style/LiqCfg_categorygap_5"/>
-<option name="13dp" overlapStyle="@style/LiqCfg_categorygap_6"/>
-</seekbarOptions>
-<seekbarOptions key="p6_rowposition" name="@string/cfg_rowposition" defaultValue="@style/LiqCfg_rowposition_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="-16dp" overlapStyle="@style/LiqCfg_rowposition_0"/>
-<option name="-12dp" overlapStyle="@style/LiqCfg_rowposition_1"/>
-<option name="-8dp" overlapStyle="@style/LiqCfg_rowposition_2"/>
-<option name="-4dp" overlapStyle="@style/LiqCfg_rowposition_3"/>
-<option name="0dp" overlapStyle="@style/LiqCfg_rowposition_4"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_rowposition_5"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_rowposition_6"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_rowposition_7"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_rowposition_8"/>
-</seekbarOptions></category>
-<category name="@string/p6_wave"><multiSwitch key="p8_seektype" name="@string/p8_seektype" defaultValue="@style/Liq8_seektype_2"><option name="@string/p8_seektype_v0" overlapStyle="@style/Liq8_seektype_0"/><option name="@string/p8_seektype_v1" overlapStyle="@style/Liq8_seektype_1"/><option name="@string/p8_seektype_v2" overlapStyle="@style/Liq8_seektype_2"/><option name="@string/p8_seektype_v3" overlapStyle="@style/Liq8_seektype_3"/><option name="@string/p8_seektype_v4" overlapStyle="@style/Liq8_seektype_4"/><option name="@string/p8_seektype_v5" overlapStyle="@style/Liq8_seektype_5"/></multiSwitch>
+<radio key="p9_auxink" name="@string/p9_auxink" defaultValue="@style/Liq9_auxink_1">
+<option name="@string/p9_auxink_v0" overlapStyle="@style/Liq9_auxink_0"/>
+<option name="@string/p9_auxink_v1" overlapStyle="@style/Liq9_auxink_1"/>
+<option name="@string/p9_auxink_v2" overlapStyle="@style/Liq9_auxink_2"/>
+</radio>
+</category>
+</page>
+<page name="@string/p9_seek" summary="@string/p9_seek_desc" icon="@drawable/preview_page_wave" iconTint="none">
+<category name="@string/p9_progress">
+<multiSwitch key="p8_seektype_rebuilt9" name="@string/p8_seektype" defaultValue="@style/Liq8_seektype_2"><option name="@string/p8_seektype_v0" overlapStyle="@style/Liq8_seektype_0"/><option name="@string/p8_seektype_v1" overlapStyle="@style/Liq8_seektype_1"/><option name="@string/p8_seektype_v2" overlapStyle="@style/Liq8_seektype_2"/><option name="@string/p8_seektype_v3" overlapStyle="@style/Liq8_seektype_3"/><option name="@string/p8_seektype_v4" overlapStyle="@style/Liq8_seektype_4"/><option name="@string/p8_seektype_v5" overlapStyle="@style/Liq8_seektype_5"/></multiSwitch>
 <multiSwitch key="p8_seektrans" name="@string/p8_seektrans" defaultValue="@style/Liq8_seektrans_0"><option name="@string/p8_seektrans_v0" overlapStyle="@style/Liq8_seektrans_0"/><option name="@string/p8_seektrans_v1" overlapStyle="@style/Liq8_seektrans_1"/></multiSwitch>
+<seekbarOptions key="p6_wavepadding" name="@string/cfg_wavepadding" defaultValue="@style/LiqCfg_wavepadding_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="8dp" overlapStyle="@style/LiqCfg_wavepadding_0"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_wavepadding_1"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_wavepadding_2"/>
+<option name="20dp" overlapStyle="@style/LiqCfg_wavepadding_3"/>
+<option name="24dp" overlapStyle="@style/LiqCfg_wavepadding_4"/>
+<option name="28dp" overlapStyle="@style/LiqCfg_wavepadding_5"/>
+<option name="32dp" overlapStyle="@style/LiqCfg_wavepadding_6"/>
+<option name="36dp" overlapStyle="@style/LiqCfg_wavepadding_7"/>
+<option name="40dp" overlapStyle="@style/LiqCfg_wavepadding_8"/>
+<option name="44dp" overlapStyle="@style/LiqCfg_wavepadding_9"/>
+<option name="48dp" overlapStyle="@style/LiqCfg_wavepadding_10"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_wave">
 <seekbarOptions key="p6_waveheight" name="@string/cfg_waveheight" defaultValue="@style/LiqCfg_waveheight_6" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="12dp" overlapStyle="@style/LiqCfg_waveheight_0"/>
 <option name="15dp" overlapStyle="@style/LiqCfg_waveheight_1"/>
@@ -1345,19 +872,6 @@
 <option name="7dp" overlapStyle="@style/LiqCfg_wavemin_6"/>
 <option name="8dp" overlapStyle="@style/LiqCfg_wavemin_7"/>
 </seekbarOptions>
-<seekbarOptions key="p6_wavepadding" name="@string/cfg_wavepadding" defaultValue="@style/LiqCfg_wavepadding_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="8dp" overlapStyle="@style/LiqCfg_wavepadding_0"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_wavepadding_1"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_wavepadding_2"/>
-<option name="20dp" overlapStyle="@style/LiqCfg_wavepadding_3"/>
-<option name="24dp" overlapStyle="@style/LiqCfg_wavepadding_4"/>
-<option name="28dp" overlapStyle="@style/LiqCfg_wavepadding_5"/>
-<option name="32dp" overlapStyle="@style/LiqCfg_wavepadding_6"/>
-<option name="36dp" overlapStyle="@style/LiqCfg_wavepadding_7"/>
-<option name="40dp" overlapStyle="@style/LiqCfg_wavepadding_8"/>
-<option name="44dp" overlapStyle="@style/LiqCfg_wavepadding_9"/>
-<option name="48dp" overlapStyle="@style/LiqCfg_wavepadding_10"/>
-</seekbarOptions>
 <seekbarOptions key="p6_waveposition" name="@string/cfg_waveposition" defaultValue="@style/LiqCfg_waveposition_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_waveposition_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_waveposition_1"/>
@@ -1369,6 +883,8 @@
 <option name="14dp" overlapStyle="@style/LiqCfg_waveposition_7"/>
 <option name="16dp" overlapStyle="@style/LiqCfg_waveposition_8"/>
 </seekbarOptions>
+</category>
+<category name="@string/p9_time">
 <seekbarOptions key="p6_timesize" name="@string/cfg_timesize" defaultValue="@style/LiqCfg_timesize_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="65%" overlapStyle="@style/LiqCfg_timesize_0"/>
 <option name="70%" overlapStyle="@style/LiqCfg_timesize_1"/>
@@ -1405,14 +921,576 @@
 <option name="32dp" overlapStyle="@style/LiqCfg_timeinset_12"/>
 <option name="34dp" overlapStyle="@style/LiqCfg_timeinset_13"/>
 <option name="36dp" overlapStyle="@style/LiqCfg_timeinset_14"/>
-</seekbarOptions></category>
-<category name="@string/p8_sleep"><multiSwitch key="p8_sleep" name="@string/p8_sleep" defaultValue="@style/Liq8_sleep_0"><option name="@string/p8_sleep_v0" overlapStyle="@style/Liq8_sleep_0"/><option name="@string/p8_sleep_v1" overlapStyle="@style/Liq8_sleep_1"/><option name="@string/p8_sleep_v2" overlapStyle="@style/Liq8_sleep_2"/></multiSwitch></category>
-<category name="@string/p8_volume"><multiSwitch key="p8_volume" name="@string/p8_volume" defaultValue="@style/Liq8_volume_0"><option name="@string/p8_volume_v0" overlapStyle="@style/Liq8_volume_0"/><option name="@string/p8_volume_v1" overlapStyle="@style/Liq8_volume_1"/></multiSwitch>
+</seekbarOptions>
+</category>
+<category name="@string/p9_volume">
+<multiSwitch key="p8_volume" name="@string/p8_volume" defaultValue="@style/Liq8_volume_0"><option name="@string/p8_volume_v0" overlapStyle="@style/Liq8_volume_0"/><option name="@string/p8_volume_v1" overlapStyle="@style/Liq8_volume_1"/></multiSwitch>
 <multiSwitch key="p8_volumestyle" name="@string/p8_volumestyle" defaultValue="@style/Liq8_volumestyle_0"><option name="@string/p8_volumestyle_v0" overlapStyle="@style/Liq8_volumestyle_0"/><option name="@string/p8_volumestyle_v1" overlapStyle="@style/Liq8_volumestyle_1"/><option name="@string/p8_volumestyle_v2" overlapStyle="@style/Liq8_volumestyle_2"/></multiSwitch>
 <seekbarOptions key="p8_volumesize" name="@string/p8_volumesize" defaultValue="@style/Liq8_volumesize_0" summary="%s"><option name="@string/p8_volumesize_v0" overlapStyle="@style/Liq8_volumesize_0"/><option name="@string/p8_volumesize_v1" overlapStyle="@style/Liq8_volumesize_1"/><option name="@string/p8_volumesize_v2" overlapStyle="@style/Liq8_volumesize_2"/><option name="@string/p8_volumesize_v3" overlapStyle="@style/Liq8_volumesize_3"/><option name="@string/p8_volumesize_v4" overlapStyle="@style/Liq8_volumesize_4"/><option name="@string/p8_volumesize_v5" overlapStyle="@style/Liq8_volumesize_5"/><option name="@string/p8_volumesize_v6" overlapStyle="@style/Liq8_volumesize_6"/><option name="@string/p8_volumesize_v7" overlapStyle="@style/Liq8_volumesize_7"/><option name="@string/p8_volumesize_v8" overlapStyle="@style/Liq8_volumesize_8"/></seekbarOptions>
-<multiSwitch key="p8_volumewidth" name="@string/p8_volumewidth" defaultValue="@style/Liq8_volumewidth_0"><option name="@string/p8_volumewidth_v0" overlapStyle="@style/Liq8_volumewidth_0"/><option name="@string/p8_volumewidth_v1" overlapStyle="@style/Liq8_volumewidth_1"/><option name="@string/p8_volumewidth_v2" overlapStyle="@style/Liq8_volumewidth_2"/><option name="@string/p8_volumewidth_v3" overlapStyle="@style/Liq8_volumewidth_3"/></multiSwitch></category>
-<category name="@string/p8_screenbuttons"><multiSwitch key="p8_screenbuttons" name="@string/p8_screenbuttons" defaultValue="@style/Liq8_screenbuttons_1"><option name="@string/p8_screenbuttons_v0" overlapStyle="@style/Liq8_screenbuttons_0"/><option name="@string/p8_screenbuttons_v1" overlapStyle="@style/Liq8_screenbuttons_1"/></multiSwitch></category></page>
-<page name="@string/p6_nav" icon="@drawable/preview_page_nav" iconTint="none"><category name="@string/p6_navpanel"><multiSwitch key="p8_navmode_r9" name="@string/p8_navmode" defaultValue="@style/Liq8_navmode_0"><option name="@string/p8_navmode_v0" overlapStyle="@style/Liq8_navmode_0"/><option name="@string/p8_navmode_v1" overlapStyle="@style/Liq8_navmode_1"/></multiSwitch>
+<multiSwitch key="p8_volumewidth" name="@string/p8_volumewidth" defaultValue="@style/Liq8_volumewidth_0"><option name="@string/p8_volumewidth_v0" overlapStyle="@style/Liq8_volumewidth_0"/><option name="@string/p8_volumewidth_v1" overlapStyle="@style/Liq8_volumewidth_1"/><option name="@string/p8_volumewidth_v2" overlapStyle="@style/Liq8_volumewidth_2"/><option name="@string/p8_volumewidth_v3" overlapStyle="@style/Liq8_volumewidth_3"/></multiSwitch>
+</category>
+<multiSwitch key="p8_sleep" name="@string/p8_sleep" defaultValue="@style/Liq8_sleep_0"><option name="@string/p8_sleep_v0" overlapStyle="@style/Liq8_sleep_0"/><option name="@string/p8_sleep_v1" overlapStyle="@style/Liq8_sleep_1"/><option name="@string/p8_sleep_v2" overlapStyle="@style/Liq8_sleep_2"/></multiSwitch>
+</page>
+<page name="@string/p9_library" summary="@string/p9_library_desc" icon="@drawable/preview_page_library" iconTint="none">
+<category name="@string/p9_libart">
+<seekbarOptions key="p7_librarycorner" name="@string/p7_librarycorner" defaultValue="@style/Liq7_librarycorner_16" summary="%s" leftLabel="-1 dp" rightLabel="60 dp">
+<option name="@string/p7_librarycorner_v0" overlapStyle="@style/Liq7_librarycorner_0"/>
+<option name="@string/p7_librarycorner_v1" overlapStyle="@style/Liq7_librarycorner_1"/>
+<option name="@string/p7_librarycorner_v2" overlapStyle="@style/Liq7_librarycorner_2"/>
+<option name="@string/p7_librarycorner_v3" overlapStyle="@style/Liq7_librarycorner_3"/>
+<option name="@string/p7_librarycorner_v4" overlapStyle="@style/Liq7_librarycorner_4"/>
+<option name="@string/p7_librarycorner_v5" overlapStyle="@style/Liq7_librarycorner_5"/>
+<option name="@string/p7_librarycorner_v6" overlapStyle="@style/Liq7_librarycorner_6"/>
+<option name="@string/p7_librarycorner_v7" overlapStyle="@style/Liq7_librarycorner_7"/>
+<option name="@string/p7_librarycorner_v8" overlapStyle="@style/Liq7_librarycorner_8"/>
+<option name="@string/p7_librarycorner_v9" overlapStyle="@style/Liq7_librarycorner_9"/>
+<option name="@string/p7_librarycorner_v10" overlapStyle="@style/Liq7_librarycorner_10"/>
+<option name="@string/p7_librarycorner_v11" overlapStyle="@style/Liq7_librarycorner_11"/>
+<option name="@string/p7_librarycorner_v12" overlapStyle="@style/Liq7_librarycorner_12"/>
+<option name="@string/p7_librarycorner_v13" overlapStyle="@style/Liq7_librarycorner_13"/>
+<option name="@string/p7_librarycorner_v14" overlapStyle="@style/Liq7_librarycorner_14"/>
+<option name="@string/p7_librarycorner_v15" overlapStyle="@style/Liq7_librarycorner_15"/>
+<option name="@string/p7_librarycorner_v16" overlapStyle="@style/Liq7_librarycorner_16"/>
+<option name="@string/p7_librarycorner_v17" overlapStyle="@style/Liq7_librarycorner_17"/>
+<option name="@string/p7_librarycorner_v18" overlapStyle="@style/Liq7_librarycorner_18"/>
+<option name="@string/p7_librarycorner_v19" overlapStyle="@style/Liq7_librarycorner_19"/>
+<option name="@string/p7_librarycorner_v20" overlapStyle="@style/Liq7_librarycorner_20"/>
+<option name="@string/p7_librarycorner_v21" overlapStyle="@style/Liq7_librarycorner_21"/>
+<option name="@string/p7_librarycorner_v22" overlapStyle="@style/Liq7_librarycorner_22"/>
+<option name="@string/p7_librarycorner_v23" overlapStyle="@style/Liq7_librarycorner_23"/>
+<option name="@string/p7_librarycorner_v24" overlapStyle="@style/Liq7_librarycorner_24"/>
+<option name="@string/p7_librarycorner_v25" overlapStyle="@style/Liq7_librarycorner_25"/>
+<option name="@string/p7_librarycorner_v26" overlapStyle="@style/Liq7_librarycorner_26"/>
+<option name="@string/p7_librarycorner_v27" overlapStyle="@style/Liq7_librarycorner_27"/>
+<option name="@string/p7_librarycorner_v28" overlapStyle="@style/Liq7_librarycorner_28"/>
+<option name="@string/p7_librarycorner_v29" overlapStyle="@style/Liq7_librarycorner_29"/>
+<option name="@string/p7_librarycorner_v30" overlapStyle="@style/Liq7_librarycorner_30"/>
+<option name="@string/p7_librarycorner_v31" overlapStyle="@style/Liq7_librarycorner_31"/>
+<option name="@string/p7_librarycorner_v32" overlapStyle="@style/Liq7_librarycorner_32"/>
+<option name="@string/p7_librarycorner_v33" overlapStyle="@style/Liq7_librarycorner_33"/>
+<option name="@string/p7_librarycorner_v34" overlapStyle="@style/Liq7_librarycorner_34"/>
+<option name="@string/p7_librarycorner_v35" overlapStyle="@style/Liq7_librarycorner_35"/>
+<option name="@string/p7_librarycorner_v36" overlapStyle="@style/Liq7_librarycorner_36"/>
+<option name="@string/p7_librarycorner_v37" overlapStyle="@style/Liq7_librarycorner_37"/>
+<option name="@string/p7_librarycorner_v38" overlapStyle="@style/Liq7_librarycorner_38"/>
+<option name="@string/p7_librarycorner_v39" overlapStyle="@style/Liq7_librarycorner_39"/>
+<option name="@string/p7_librarycorner_v40" overlapStyle="@style/Liq7_librarycorner_40"/>
+<option name="@string/p7_librarycorner_v41" overlapStyle="@style/Liq7_librarycorner_41"/>
+<option name="@string/p7_librarycorner_v42" overlapStyle="@style/Liq7_librarycorner_42"/>
+<option name="@string/p7_librarycorner_v43" overlapStyle="@style/Liq7_librarycorner_43"/>
+<option name="@string/p7_librarycorner_v44" overlapStyle="@style/Liq7_librarycorner_44"/>
+<option name="@string/p7_librarycorner_v45" overlapStyle="@style/Liq7_librarycorner_45"/>
+<option name="@string/p7_librarycorner_v46" overlapStyle="@style/Liq7_librarycorner_46"/>
+<option name="@string/p7_librarycorner_v47" overlapStyle="@style/Liq7_librarycorner_47"/>
+<option name="@string/p7_librarycorner_v48" overlapStyle="@style/Liq7_librarycorner_48"/>
+<option name="@string/p7_librarycorner_v49" overlapStyle="@style/Liq7_librarycorner_49"/>
+<option name="@string/p7_librarycorner_v50" overlapStyle="@style/Liq7_librarycorner_50"/>
+<option name="@string/p7_librarycorner_v51" overlapStyle="@style/Liq7_librarycorner_51"/>
+<option name="@string/p7_librarycorner_v52" overlapStyle="@style/Liq7_librarycorner_52"/>
+<option name="@string/p7_librarycorner_v53" overlapStyle="@style/Liq7_librarycorner_53"/>
+<option name="@string/p7_librarycorner_v54" overlapStyle="@style/Liq7_librarycorner_54"/>
+<option name="@string/p7_librarycorner_v55" overlapStyle="@style/Liq7_librarycorner_55"/>
+<option name="@string/p7_librarycorner_v56" overlapStyle="@style/Liq7_librarycorner_56"/>
+<option name="@string/p7_librarycorner_v57" overlapStyle="@style/Liq7_librarycorner_57"/>
+<option name="@string/p7_librarycorner_v58" overlapStyle="@style/Liq7_librarycorner_58"/>
+<option name="@string/p7_librarycorner_v59" overlapStyle="@style/Liq7_librarycorner_59"/>
+<option name="@string/p7_librarycorner_v60" overlapStyle="@style/Liq7_librarycorner_60"/>
+<option name="@string/p7_librarycorner_v61" overlapStyle="@style/Liq7_librarycorner_61"/>
+</seekbarOptions>
+<seekbarOptions key="p7_artistcorner" name="@string/p7_artistcorner" defaultValue="@style/Liq7_artistcorner_0" summary="%s" leftLabel="-1 dp" rightLabel="60 dp">
+<option name="@string/p7_artistcorner_v0" overlapStyle="@style/Liq7_artistcorner_0"/>
+<option name="@string/p7_artistcorner_v1" overlapStyle="@style/Liq7_artistcorner_1"/>
+<option name="@string/p7_artistcorner_v2" overlapStyle="@style/Liq7_artistcorner_2"/>
+<option name="@string/p7_artistcorner_v3" overlapStyle="@style/Liq7_artistcorner_3"/>
+<option name="@string/p7_artistcorner_v4" overlapStyle="@style/Liq7_artistcorner_4"/>
+<option name="@string/p7_artistcorner_v5" overlapStyle="@style/Liq7_artistcorner_5"/>
+<option name="@string/p7_artistcorner_v6" overlapStyle="@style/Liq7_artistcorner_6"/>
+<option name="@string/p7_artistcorner_v7" overlapStyle="@style/Liq7_artistcorner_7"/>
+<option name="@string/p7_artistcorner_v8" overlapStyle="@style/Liq7_artistcorner_8"/>
+<option name="@string/p7_artistcorner_v9" overlapStyle="@style/Liq7_artistcorner_9"/>
+<option name="@string/p7_artistcorner_v10" overlapStyle="@style/Liq7_artistcorner_10"/>
+<option name="@string/p7_artistcorner_v11" overlapStyle="@style/Liq7_artistcorner_11"/>
+<option name="@string/p7_artistcorner_v12" overlapStyle="@style/Liq7_artistcorner_12"/>
+<option name="@string/p7_artistcorner_v13" overlapStyle="@style/Liq7_artistcorner_13"/>
+<option name="@string/p7_artistcorner_v14" overlapStyle="@style/Liq7_artistcorner_14"/>
+<option name="@string/p7_artistcorner_v15" overlapStyle="@style/Liq7_artistcorner_15"/>
+<option name="@string/p7_artistcorner_v16" overlapStyle="@style/Liq7_artistcorner_16"/>
+<option name="@string/p7_artistcorner_v17" overlapStyle="@style/Liq7_artistcorner_17"/>
+<option name="@string/p7_artistcorner_v18" overlapStyle="@style/Liq7_artistcorner_18"/>
+<option name="@string/p7_artistcorner_v19" overlapStyle="@style/Liq7_artistcorner_19"/>
+<option name="@string/p7_artistcorner_v20" overlapStyle="@style/Liq7_artistcorner_20"/>
+<option name="@string/p7_artistcorner_v21" overlapStyle="@style/Liq7_artistcorner_21"/>
+<option name="@string/p7_artistcorner_v22" overlapStyle="@style/Liq7_artistcorner_22"/>
+<option name="@string/p7_artistcorner_v23" overlapStyle="@style/Liq7_artistcorner_23"/>
+<option name="@string/p7_artistcorner_v24" overlapStyle="@style/Liq7_artistcorner_24"/>
+<option name="@string/p7_artistcorner_v25" overlapStyle="@style/Liq7_artistcorner_25"/>
+<option name="@string/p7_artistcorner_v26" overlapStyle="@style/Liq7_artistcorner_26"/>
+<option name="@string/p7_artistcorner_v27" overlapStyle="@style/Liq7_artistcorner_27"/>
+<option name="@string/p7_artistcorner_v28" overlapStyle="@style/Liq7_artistcorner_28"/>
+<option name="@string/p7_artistcorner_v29" overlapStyle="@style/Liq7_artistcorner_29"/>
+<option name="@string/p7_artistcorner_v30" overlapStyle="@style/Liq7_artistcorner_30"/>
+<option name="@string/p7_artistcorner_v31" overlapStyle="@style/Liq7_artistcorner_31"/>
+<option name="@string/p7_artistcorner_v32" overlapStyle="@style/Liq7_artistcorner_32"/>
+<option name="@string/p7_artistcorner_v33" overlapStyle="@style/Liq7_artistcorner_33"/>
+<option name="@string/p7_artistcorner_v34" overlapStyle="@style/Liq7_artistcorner_34"/>
+<option name="@string/p7_artistcorner_v35" overlapStyle="@style/Liq7_artistcorner_35"/>
+<option name="@string/p7_artistcorner_v36" overlapStyle="@style/Liq7_artistcorner_36"/>
+<option name="@string/p7_artistcorner_v37" overlapStyle="@style/Liq7_artistcorner_37"/>
+<option name="@string/p7_artistcorner_v38" overlapStyle="@style/Liq7_artistcorner_38"/>
+<option name="@string/p7_artistcorner_v39" overlapStyle="@style/Liq7_artistcorner_39"/>
+<option name="@string/p7_artistcorner_v40" overlapStyle="@style/Liq7_artistcorner_40"/>
+<option name="@string/p7_artistcorner_v41" overlapStyle="@style/Liq7_artistcorner_41"/>
+<option name="@string/p7_artistcorner_v42" overlapStyle="@style/Liq7_artistcorner_42"/>
+<option name="@string/p7_artistcorner_v43" overlapStyle="@style/Liq7_artistcorner_43"/>
+<option name="@string/p7_artistcorner_v44" overlapStyle="@style/Liq7_artistcorner_44"/>
+<option name="@string/p7_artistcorner_v45" overlapStyle="@style/Liq7_artistcorner_45"/>
+<option name="@string/p7_artistcorner_v46" overlapStyle="@style/Liq7_artistcorner_46"/>
+<option name="@string/p7_artistcorner_v47" overlapStyle="@style/Liq7_artistcorner_47"/>
+<option name="@string/p7_artistcorner_v48" overlapStyle="@style/Liq7_artistcorner_48"/>
+<option name="@string/p7_artistcorner_v49" overlapStyle="@style/Liq7_artistcorner_49"/>
+<option name="@string/p7_artistcorner_v50" overlapStyle="@style/Liq7_artistcorner_50"/>
+<option name="@string/p7_artistcorner_v51" overlapStyle="@style/Liq7_artistcorner_51"/>
+<option name="@string/p7_artistcorner_v52" overlapStyle="@style/Liq7_artistcorner_52"/>
+<option name="@string/p7_artistcorner_v53" overlapStyle="@style/Liq7_artistcorner_53"/>
+<option name="@string/p7_artistcorner_v54" overlapStyle="@style/Liq7_artistcorner_54"/>
+<option name="@string/p7_artistcorner_v55" overlapStyle="@style/Liq7_artistcorner_55"/>
+<option name="@string/p7_artistcorner_v56" overlapStyle="@style/Liq7_artistcorner_56"/>
+<option name="@string/p7_artistcorner_v57" overlapStyle="@style/Liq7_artistcorner_57"/>
+<option name="@string/p7_artistcorner_v58" overlapStyle="@style/Liq7_artistcorner_58"/>
+<option name="@string/p7_artistcorner_v59" overlapStyle="@style/Liq7_artistcorner_59"/>
+<option name="@string/p7_artistcorner_v60" overlapStyle="@style/Liq7_artistcorner_60"/>
+<option name="@string/p7_artistcorner_v61" overlapStyle="@style/Liq7_artistcorner_61"/>
+</seekbarOptions>
+<seekbarOptions key="p7_libshadow" name="@string/p7_libshadow" defaultValue="@style/Liq7_libshadow_2" summary="%s" leftLabel="0 dp" rightLabel="10 dp">
+<option name="@string/p7_libshadow_v0" overlapStyle="@style/Liq7_libshadow_0"/>
+<option name="@string/p7_libshadow_v1" overlapStyle="@style/Liq7_libshadow_1"/>
+<option name="@string/p7_libshadow_v2" overlapStyle="@style/Liq7_libshadow_2"/>
+<option name="@string/p7_libshadow_v3" overlapStyle="@style/Liq7_libshadow_3"/>
+<option name="@string/p7_libshadow_v4" overlapStyle="@style/Liq7_libshadow_4"/>
+<option name="@string/p7_libshadow_v5" overlapStyle="@style/Liq7_libshadow_5"/>
+<option name="@string/p7_libshadow_v6" overlapStyle="@style/Liq7_libshadow_6"/>
+<option name="@string/p7_libshadow_v7" overlapStyle="@style/Liq7_libshadow_7"/>
+<option name="@string/p7_libshadow_v8" overlapStyle="@style/Liq7_libshadow_8"/>
+<option name="@string/p7_libshadow_v9" overlapStyle="@style/Liq7_libshadow_9"/>
+<option name="@string/p7_libshadow_v10" overlapStyle="@style/Liq7_libshadow_10"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_libshape">
+<multiSwitch key="p8_libmaterial" name="@string/p8_libmaterial" defaultValue="@style/Liq8_libmaterial_4">
+<option name="@string/p8_libmaterial_v0" overlapStyle="@style/Liq8_libmaterial_0" icon="@drawable/p8_libmat_0" iconTint="none"/>
+<option name="@string/p8_libmaterial_v1" overlapStyle="@style/Liq8_libmaterial_1" icon="@drawable/p8_libmat_1" iconTint="none"/>
+<option name="@string/p8_libmaterial_v2" overlapStyle="@style/Liq8_libmaterial_2" icon="@drawable/p8_libmat_2" iconTint="none"/>
+<option name="@string/p8_libmaterial_v3" overlapStyle="@style/Liq8_libmaterial_3" icon="@drawable/p8_libmat_3" iconTint="none"/>
+<option name="@string/p8_libmaterial_v4" overlapStyle="@style/Liq8_libmaterial_4" icon="@drawable/p8_libmat_4" iconTint="none"/>
+<option name="@string/p8_libmaterial_v5" overlapStyle="@style/Liq8_libmaterial_5" icon="@drawable/p8_libmat_5" iconTint="none"/>
+<option name="@string/p8_libmaterial_v6" overlapStyle="@style/Liq8_libmaterial_6" icon="@drawable/p8_libmat_6" iconTint="none"/>
+<option name="@string/p8_libmaterial_v7" overlapStyle="@style/Liq8_libmaterial_7" icon="@drawable/p8_libmat_7" iconTint="none"/>
+<option name="@string/p8_libmaterial_v8" overlapStyle="@style/Liq8_libmaterial_8" icon="@drawable/p8_libmat_8" iconTint="none"/>
+<option name="@string/p8_libmaterial_v9" overlapStyle="@style/Liq8_libmaterial_9" icon="@drawable/p8_libmat_9" iconTint="none"/>
+<option name="@string/p8_libmaterial_v10" overlapStyle="@style/Liq8_libmaterial_10" icon="@drawable/p8_libmat_10" iconTint="none"/>
+<option name="@string/p8_libmaterial_v11" overlapStyle="@style/Liq8_libmaterial_11" icon="@drawable/p8_libmat_11" iconTint="none"/>
+<option name="@string/p8_libmaterial_v12" overlapStyle="@style/Liq8_libmaterial_12" icon="@drawable/p8_libmat_12" iconTint="none"/>
+<option name="@string/p8_libmaterial_v13" overlapStyle="@style/Liq8_libmaterial_13" icon="@drawable/p8_libmat_13" iconTint="none"/>
+<option name="@string/p8_libmaterial_v14" overlapStyle="@style/Liq8_libmaterial_14" icon="@drawable/p8_libmat_14" iconTint="none"/>
+<option name="@string/p8_libmaterial_v15" overlapStyle="@style/Liq8_libmaterial_15" icon="@drawable/p8_libmat_15" iconTint="none"/>
+</multiSwitch>
+<seekbarOptions key="p7_libangle" name="@string/p7_libangle" defaultValue="@style/Liq7_libangle_6" summary="%s" leftLabel="0°" rightLabel="315°">
+<option name="@string/p7_libangle_v0" overlapStyle="@style/Liq7_libangle_0"/>
+<option name="@string/p7_libangle_v1" overlapStyle="@style/Liq7_libangle_1"/>
+<option name="@string/p7_libangle_v2" overlapStyle="@style/Liq7_libangle_2"/>
+<option name="@string/p7_libangle_v3" overlapStyle="@style/Liq7_libangle_3"/>
+<option name="@string/p7_libangle_v4" overlapStyle="@style/Liq7_libangle_4"/>
+<option name="@string/p7_libangle_v5" overlapStyle="@style/Liq7_libangle_5"/>
+<option name="@string/p7_libangle_v6" overlapStyle="@style/Liq7_libangle_6"/>
+<option name="@string/p7_libangle_v7" overlapStyle="@style/Liq7_libangle_7"/>
+</seekbarOptions>
+<multiSwitch key="p7_libraryshape" name="@string/p7_libraryshape" defaultValue="@style/Liq7_libraryshape_1">
+<option name="@string/p7_libraryshape_v0" overlapStyle="@style/Liq7_libraryshape_0" icon="@drawable/p7_library_shape_0" iconTint="none"/>
+<option name="@string/p7_libraryshape_v1" overlapStyle="@style/Liq7_libraryshape_1" icon="@drawable/p7_library_shape_1" iconTint="none"/>
+<option name="@string/p7_libraryshape_v2" overlapStyle="@style/Liq7_libraryshape_2" icon="@drawable/p7_library_shape_2" iconTint="none"/>
+<option name="@string/p7_libraryshape_v3" overlapStyle="@style/Liq7_libraryshape_3" icon="@drawable/p7_library_shape_3" iconTint="none"/>
+<option name="@string/p7_libraryshape_v4" overlapStyle="@style/Liq7_libraryshape_4" icon="@drawable/p7_library_shape_4" iconTint="none"/>
+<option name="@string/p7_libraryshape_v5" overlapStyle="@style/Liq7_libraryshape_5" icon="@drawable/p7_library_shape_5" iconTint="none"/>
+<option name="@string/p7_libraryshape_v6" overlapStyle="@style/Liq7_libraryshape_6" icon="@drawable/p7_library_shape_6" iconTint="none"/>
+<option name="@string/p7_libraryshape_v7" overlapStyle="@style/Liq7_libraryshape_7" icon="@drawable/p7_library_shape_7" iconTint="none"/>
+</multiSwitch>
+<seekbarOptions key="p7_librarytl" name="@string/p7_librarytl" defaultValue="@style/Liq7_librarytl_0" summary="%s">
+<option name="@string/p7_librarytl_v0" overlapStyle="@style/Liq7_librarytl_0"/>
+<option name="@string/p7_librarytl_v1" overlapStyle="@style/Liq7_librarytl_1"/>
+<option name="@string/p7_librarytl_v2" overlapStyle="@style/Liq7_librarytl_2"/>
+<option name="@string/p7_librarytl_v3" overlapStyle="@style/Liq7_librarytl_3"/>
+<option name="@string/p7_librarytl_v4" overlapStyle="@style/Liq7_librarytl_4"/>
+<option name="@string/p7_librarytl_v5" overlapStyle="@style/Liq7_librarytl_5"/>
+<option name="@string/p7_librarytl_v6" overlapStyle="@style/Liq7_librarytl_6"/>
+<option name="@string/p7_librarytl_v7" overlapStyle="@style/Liq7_librarytl_7"/>
+<option name="@string/p7_librarytl_v8" overlapStyle="@style/Liq7_librarytl_8"/>
+<option name="@string/p7_librarytl_v9" overlapStyle="@style/Liq7_librarytl_9"/>
+<option name="@string/p7_librarytl_v10" overlapStyle="@style/Liq7_librarytl_10"/>
+<option name="@string/p7_librarytl_v11" overlapStyle="@style/Liq7_librarytl_11"/>
+<option name="@string/p7_librarytl_v12" overlapStyle="@style/Liq7_librarytl_12"/>
+<option name="@string/p7_librarytl_v13" overlapStyle="@style/Liq7_librarytl_13"/>
+<option name="@string/p7_librarytl_v14" overlapStyle="@style/Liq7_librarytl_14"/>
+<option name="@string/p7_librarytl_v15" overlapStyle="@style/Liq7_librarytl_15"/>
+<option name="@string/p7_librarytl_v16" overlapStyle="@style/Liq7_librarytl_16"/>
+<option name="@string/p7_librarytl_v17" overlapStyle="@style/Liq7_librarytl_17"/>
+<option name="@string/p7_librarytl_v18" overlapStyle="@style/Liq7_librarytl_18"/>
+<option name="@string/p7_librarytl_v19" overlapStyle="@style/Liq7_librarytl_19"/>
+<option name="@string/p7_librarytl_v20" overlapStyle="@style/Liq7_librarytl_20"/>
+<option name="@string/p7_librarytl_v21" overlapStyle="@style/Liq7_librarytl_21"/>
+<option name="@string/p7_librarytl_v22" overlapStyle="@style/Liq7_librarytl_22"/>
+<option name="@string/p7_librarytl_v23" overlapStyle="@style/Liq7_librarytl_23"/>
+<option name="@string/p7_librarytl_v24" overlapStyle="@style/Liq7_librarytl_24"/>
+<option name="@string/p7_librarytl_v25" overlapStyle="@style/Liq7_librarytl_25"/>
+<option name="@string/p7_librarytl_v26" overlapStyle="@style/Liq7_librarytl_26"/>
+<option name="@string/p7_librarytl_v27" overlapStyle="@style/Liq7_librarytl_27"/>
+<option name="@string/p7_librarytl_v28" overlapStyle="@style/Liq7_librarytl_28"/>
+<option name="@string/p7_librarytl_v29" overlapStyle="@style/Liq7_librarytl_29"/>
+<option name="@string/p7_librarytl_v30" overlapStyle="@style/Liq7_librarytl_30"/>
+<option name="@string/p7_librarytl_v31" overlapStyle="@style/Liq7_librarytl_31"/>
+</seekbarOptions>
+<seekbarOptions key="p7_librarytr" name="@string/p7_librarytr" defaultValue="@style/Liq7_librarytr_0" summary="%s">
+<option name="@string/p7_librarytr_v0" overlapStyle="@style/Liq7_librarytr_0"/>
+<option name="@string/p7_librarytr_v1" overlapStyle="@style/Liq7_librarytr_1"/>
+<option name="@string/p7_librarytr_v2" overlapStyle="@style/Liq7_librarytr_2"/>
+<option name="@string/p7_librarytr_v3" overlapStyle="@style/Liq7_librarytr_3"/>
+<option name="@string/p7_librarytr_v4" overlapStyle="@style/Liq7_librarytr_4"/>
+<option name="@string/p7_librarytr_v5" overlapStyle="@style/Liq7_librarytr_5"/>
+<option name="@string/p7_librarytr_v6" overlapStyle="@style/Liq7_librarytr_6"/>
+<option name="@string/p7_librarytr_v7" overlapStyle="@style/Liq7_librarytr_7"/>
+<option name="@string/p7_librarytr_v8" overlapStyle="@style/Liq7_librarytr_8"/>
+<option name="@string/p7_librarytr_v9" overlapStyle="@style/Liq7_librarytr_9"/>
+<option name="@string/p7_librarytr_v10" overlapStyle="@style/Liq7_librarytr_10"/>
+<option name="@string/p7_librarytr_v11" overlapStyle="@style/Liq7_librarytr_11"/>
+<option name="@string/p7_librarytr_v12" overlapStyle="@style/Liq7_librarytr_12"/>
+<option name="@string/p7_librarytr_v13" overlapStyle="@style/Liq7_librarytr_13"/>
+<option name="@string/p7_librarytr_v14" overlapStyle="@style/Liq7_librarytr_14"/>
+<option name="@string/p7_librarytr_v15" overlapStyle="@style/Liq7_librarytr_15"/>
+<option name="@string/p7_librarytr_v16" overlapStyle="@style/Liq7_librarytr_16"/>
+<option name="@string/p7_librarytr_v17" overlapStyle="@style/Liq7_librarytr_17"/>
+<option name="@string/p7_librarytr_v18" overlapStyle="@style/Liq7_librarytr_18"/>
+<option name="@string/p7_librarytr_v19" overlapStyle="@style/Liq7_librarytr_19"/>
+<option name="@string/p7_librarytr_v20" overlapStyle="@style/Liq7_librarytr_20"/>
+<option name="@string/p7_librarytr_v21" overlapStyle="@style/Liq7_librarytr_21"/>
+<option name="@string/p7_librarytr_v22" overlapStyle="@style/Liq7_librarytr_22"/>
+<option name="@string/p7_librarytr_v23" overlapStyle="@style/Liq7_librarytr_23"/>
+<option name="@string/p7_librarytr_v24" overlapStyle="@style/Liq7_librarytr_24"/>
+<option name="@string/p7_librarytr_v25" overlapStyle="@style/Liq7_librarytr_25"/>
+<option name="@string/p7_librarytr_v26" overlapStyle="@style/Liq7_librarytr_26"/>
+<option name="@string/p7_librarytr_v27" overlapStyle="@style/Liq7_librarytr_27"/>
+<option name="@string/p7_librarytr_v28" overlapStyle="@style/Liq7_librarytr_28"/>
+<option name="@string/p7_librarytr_v29" overlapStyle="@style/Liq7_librarytr_29"/>
+<option name="@string/p7_librarytr_v30" overlapStyle="@style/Liq7_librarytr_30"/>
+<option name="@string/p7_librarytr_v31" overlapStyle="@style/Liq7_librarytr_31"/>
+</seekbarOptions>
+<seekbarOptions key="p7_librarybl" name="@string/p7_librarybl" defaultValue="@style/Liq7_librarybl_0" summary="%s">
+<option name="@string/p7_librarybl_v0" overlapStyle="@style/Liq7_librarybl_0"/>
+<option name="@string/p7_librarybl_v1" overlapStyle="@style/Liq7_librarybl_1"/>
+<option name="@string/p7_librarybl_v2" overlapStyle="@style/Liq7_librarybl_2"/>
+<option name="@string/p7_librarybl_v3" overlapStyle="@style/Liq7_librarybl_3"/>
+<option name="@string/p7_librarybl_v4" overlapStyle="@style/Liq7_librarybl_4"/>
+<option name="@string/p7_librarybl_v5" overlapStyle="@style/Liq7_librarybl_5"/>
+<option name="@string/p7_librarybl_v6" overlapStyle="@style/Liq7_librarybl_6"/>
+<option name="@string/p7_librarybl_v7" overlapStyle="@style/Liq7_librarybl_7"/>
+<option name="@string/p7_librarybl_v8" overlapStyle="@style/Liq7_librarybl_8"/>
+<option name="@string/p7_librarybl_v9" overlapStyle="@style/Liq7_librarybl_9"/>
+<option name="@string/p7_librarybl_v10" overlapStyle="@style/Liq7_librarybl_10"/>
+<option name="@string/p7_librarybl_v11" overlapStyle="@style/Liq7_librarybl_11"/>
+<option name="@string/p7_librarybl_v12" overlapStyle="@style/Liq7_librarybl_12"/>
+<option name="@string/p7_librarybl_v13" overlapStyle="@style/Liq7_librarybl_13"/>
+<option name="@string/p7_librarybl_v14" overlapStyle="@style/Liq7_librarybl_14"/>
+<option name="@string/p7_librarybl_v15" overlapStyle="@style/Liq7_librarybl_15"/>
+<option name="@string/p7_librarybl_v16" overlapStyle="@style/Liq7_librarybl_16"/>
+<option name="@string/p7_librarybl_v17" overlapStyle="@style/Liq7_librarybl_17"/>
+<option name="@string/p7_librarybl_v18" overlapStyle="@style/Liq7_librarybl_18"/>
+<option name="@string/p7_librarybl_v19" overlapStyle="@style/Liq7_librarybl_19"/>
+<option name="@string/p7_librarybl_v20" overlapStyle="@style/Liq7_librarybl_20"/>
+<option name="@string/p7_librarybl_v21" overlapStyle="@style/Liq7_librarybl_21"/>
+<option name="@string/p7_librarybl_v22" overlapStyle="@style/Liq7_librarybl_22"/>
+<option name="@string/p7_librarybl_v23" overlapStyle="@style/Liq7_librarybl_23"/>
+<option name="@string/p7_librarybl_v24" overlapStyle="@style/Liq7_librarybl_24"/>
+<option name="@string/p7_librarybl_v25" overlapStyle="@style/Liq7_librarybl_25"/>
+<option name="@string/p7_librarybl_v26" overlapStyle="@style/Liq7_librarybl_26"/>
+<option name="@string/p7_librarybl_v27" overlapStyle="@style/Liq7_librarybl_27"/>
+<option name="@string/p7_librarybl_v28" overlapStyle="@style/Liq7_librarybl_28"/>
+<option name="@string/p7_librarybl_v29" overlapStyle="@style/Liq7_librarybl_29"/>
+<option name="@string/p7_librarybl_v30" overlapStyle="@style/Liq7_librarybl_30"/>
+<option name="@string/p7_librarybl_v31" overlapStyle="@style/Liq7_librarybl_31"/>
+</seekbarOptions>
+<seekbarOptions key="p7_librarybr" name="@string/p7_librarybr" defaultValue="@style/Liq7_librarybr_0" summary="%s">
+<option name="@string/p7_librarybr_v0" overlapStyle="@style/Liq7_librarybr_0"/>
+<option name="@string/p7_librarybr_v1" overlapStyle="@style/Liq7_librarybr_1"/>
+<option name="@string/p7_librarybr_v2" overlapStyle="@style/Liq7_librarybr_2"/>
+<option name="@string/p7_librarybr_v3" overlapStyle="@style/Liq7_librarybr_3"/>
+<option name="@string/p7_librarybr_v4" overlapStyle="@style/Liq7_librarybr_4"/>
+<option name="@string/p7_librarybr_v5" overlapStyle="@style/Liq7_librarybr_5"/>
+<option name="@string/p7_librarybr_v6" overlapStyle="@style/Liq7_librarybr_6"/>
+<option name="@string/p7_librarybr_v7" overlapStyle="@style/Liq7_librarybr_7"/>
+<option name="@string/p7_librarybr_v8" overlapStyle="@style/Liq7_librarybr_8"/>
+<option name="@string/p7_librarybr_v9" overlapStyle="@style/Liq7_librarybr_9"/>
+<option name="@string/p7_librarybr_v10" overlapStyle="@style/Liq7_librarybr_10"/>
+<option name="@string/p7_librarybr_v11" overlapStyle="@style/Liq7_librarybr_11"/>
+<option name="@string/p7_librarybr_v12" overlapStyle="@style/Liq7_librarybr_12"/>
+<option name="@string/p7_librarybr_v13" overlapStyle="@style/Liq7_librarybr_13"/>
+<option name="@string/p7_librarybr_v14" overlapStyle="@style/Liq7_librarybr_14"/>
+<option name="@string/p7_librarybr_v15" overlapStyle="@style/Liq7_librarybr_15"/>
+<option name="@string/p7_librarybr_v16" overlapStyle="@style/Liq7_librarybr_16"/>
+<option name="@string/p7_librarybr_v17" overlapStyle="@style/Liq7_librarybr_17"/>
+<option name="@string/p7_librarybr_v18" overlapStyle="@style/Liq7_librarybr_18"/>
+<option name="@string/p7_librarybr_v19" overlapStyle="@style/Liq7_librarybr_19"/>
+<option name="@string/p7_librarybr_v20" overlapStyle="@style/Liq7_librarybr_20"/>
+<option name="@string/p7_librarybr_v21" overlapStyle="@style/Liq7_librarybr_21"/>
+<option name="@string/p7_librarybr_v22" overlapStyle="@style/Liq7_librarybr_22"/>
+<option name="@string/p7_librarybr_v23" overlapStyle="@style/Liq7_librarybr_23"/>
+<option name="@string/p7_librarybr_v24" overlapStyle="@style/Liq7_librarybr_24"/>
+<option name="@string/p7_librarybr_v25" overlapStyle="@style/Liq7_librarybr_25"/>
+<option name="@string/p7_librarybr_v26" overlapStyle="@style/Liq7_librarybr_26"/>
+<option name="@string/p7_librarybr_v27" overlapStyle="@style/Liq7_librarybr_27"/>
+<option name="@string/p7_librarybr_v28" overlapStyle="@style/Liq7_librarybr_28"/>
+<option name="@string/p7_librarybr_v29" overlapStyle="@style/Liq7_librarybr_29"/>
+<option name="@string/p7_librarybr_v30" overlapStyle="@style/Liq7_librarybr_30"/>
+<option name="@string/p7_librarybr_v31" overlapStyle="@style/Liq7_librarybr_31"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_select">
+<multiSwitch key="p7_selected" name="@string/p7_selected" defaultValue="@style/Liq7_selected_3">
+<option name="@string/p7_selected_v0" overlapStyle="@style/Liq7_selected_0"/>
+<option name="@string/p7_selected_v1" overlapStyle="@style/Liq7_selected_1"/>
+<option name="@string/p7_selected_v2" overlapStyle="@style/Liq7_selected_2"/>
+<option name="@string/p7_selected_v3" overlapStyle="@style/Liq7_selected_3"/>
+<option name="@string/p7_selected_v4" overlapStyle="@style/Liq7_selected_4"/>
+<option name="@string/p7_selected_v5" overlapStyle="@style/Liq7_selected_5"/>
+</multiSwitch>
+<seekbarOptions key="p7_selectedangle" name="@string/p7_selectedangle" defaultValue="@style/Liq7_selectedangle_6" summary="%s" leftLabel="0°" rightLabel="315°">
+<option name="@string/p7_selectedangle_v0" overlapStyle="@style/Liq7_selectedangle_0"/>
+<option name="@string/p7_selectedangle_v1" overlapStyle="@style/Liq7_selectedangle_1"/>
+<option name="@string/p7_selectedangle_v2" overlapStyle="@style/Liq7_selectedangle_2"/>
+<option name="@string/p7_selectedangle_v3" overlapStyle="@style/Liq7_selectedangle_3"/>
+<option name="@string/p7_selectedangle_v4" overlapStyle="@style/Liq7_selectedangle_4"/>
+<option name="@string/p7_selectedangle_v5" overlapStyle="@style/Liq7_selectedangle_5"/>
+<option name="@string/p7_selectedangle_v6" overlapStyle="@style/Liq7_selectedangle_6"/>
+<option name="@string/p7_selectedangle_v7" overlapStyle="@style/Liq7_selectedangle_7"/>
+</seekbarOptions>
+<multiSwitch key="p7_selectedstroke_r9" name="@string/p7_selectedstroke" defaultValue="@style/Liq7_selectedstroke_0">
+<option name="@string/p7_selectedstroke_v0" overlapStyle="@style/Liq7_selectedstroke_0"/>
+<option name="@string/p7_selectedstroke_v1" overlapStyle="@style/Liq7_selectedstroke_1"/>
+<option name="@string/p7_selectedstroke_v2" overlapStyle="@style/Liq7_selectedstroke_2"/>
+</multiSwitch>
+<seekbarOptions key="p7_selectedcorners" name="@string/p7_selectedcorners" defaultValue="@style/Liq7_selectedcorners_15" summary="%s" leftLabel="0 dp" rightLabel="30 dp">
+<option name="@string/p7_selectedcorners_v0" overlapStyle="@style/Liq7_selectedcorners_0"/>
+<option name="@string/p7_selectedcorners_v1" overlapStyle="@style/Liq7_selectedcorners_1"/>
+<option name="@string/p7_selectedcorners_v2" overlapStyle="@style/Liq7_selectedcorners_2"/>
+<option name="@string/p7_selectedcorners_v3" overlapStyle="@style/Liq7_selectedcorners_3"/>
+<option name="@string/p7_selectedcorners_v4" overlapStyle="@style/Liq7_selectedcorners_4"/>
+<option name="@string/p7_selectedcorners_v5" overlapStyle="@style/Liq7_selectedcorners_5"/>
+<option name="@string/p7_selectedcorners_v6" overlapStyle="@style/Liq7_selectedcorners_6"/>
+<option name="@string/p7_selectedcorners_v7" overlapStyle="@style/Liq7_selectedcorners_7"/>
+<option name="@string/p7_selectedcorners_v8" overlapStyle="@style/Liq7_selectedcorners_8"/>
+<option name="@string/p7_selectedcorners_v9" overlapStyle="@style/Liq7_selectedcorners_9"/>
+<option name="@string/p7_selectedcorners_v10" overlapStyle="@style/Liq7_selectedcorners_10"/>
+<option name="@string/p7_selectedcorners_v11" overlapStyle="@style/Liq7_selectedcorners_11"/>
+<option name="@string/p7_selectedcorners_v12" overlapStyle="@style/Liq7_selectedcorners_12"/>
+<option name="@string/p7_selectedcorners_v13" overlapStyle="@style/Liq7_selectedcorners_13"/>
+<option name="@string/p7_selectedcorners_v14" overlapStyle="@style/Liq7_selectedcorners_14"/>
+<option name="@string/p7_selectedcorners_v15" overlapStyle="@style/Liq7_selectedcorners_15"/>
+<option name="@string/p7_selectedcorners_v16" overlapStyle="@style/Liq7_selectedcorners_16"/>
+<option name="@string/p7_selectedcorners_v17" overlapStyle="@style/Liq7_selectedcorners_17"/>
+<option name="@string/p7_selectedcorners_v18" overlapStyle="@style/Liq7_selectedcorners_18"/>
+<option name="@string/p7_selectedcorners_v19" overlapStyle="@style/Liq7_selectedcorners_19"/>
+<option name="@string/p7_selectedcorners_v20" overlapStyle="@style/Liq7_selectedcorners_20"/>
+<option name="@string/p7_selectedcorners_v21" overlapStyle="@style/Liq7_selectedcorners_21"/>
+<option name="@string/p7_selectedcorners_v22" overlapStyle="@style/Liq7_selectedcorners_22"/>
+<option name="@string/p7_selectedcorners_v23" overlapStyle="@style/Liq7_selectedcorners_23"/>
+<option name="@string/p7_selectedcorners_v24" overlapStyle="@style/Liq7_selectedcorners_24"/>
+<option name="@string/p7_selectedcorners_v25" overlapStyle="@style/Liq7_selectedcorners_25"/>
+<option name="@string/p7_selectedcorners_v26" overlapStyle="@style/Liq7_selectedcorners_26"/>
+<option name="@string/p7_selectedcorners_v27" overlapStyle="@style/Liq7_selectedcorners_27"/>
+<option name="@string/p7_selectedcorners_v28" overlapStyle="@style/Liq7_selectedcorners_28"/>
+<option name="@string/p7_selectedcorners_v29" overlapStyle="@style/Liq7_selectedcorners_29"/>
+<option name="@string/p7_selectedcorners_v30" overlapStyle="@style/Liq7_selectedcorners_30"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_windows">
+<seekbarOptions key="p6_searchcorner" name="@string/cfg_searchcorner" defaultValue="@style/LiqCfg_searchcorner_12" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="0dp" overlapStyle="@style/LiqCfg_searchcorner_0"/>
+<option name="2dp" overlapStyle="@style/LiqCfg_searchcorner_1"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_searchcorner_2"/>
+<option name="6dp" overlapStyle="@style/LiqCfg_searchcorner_3"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_searchcorner_4"/>
+<option name="10dp" overlapStyle="@style/LiqCfg_searchcorner_5"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_searchcorner_6"/>
+<option name="14dp" overlapStyle="@style/LiqCfg_searchcorner_7"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_searchcorner_8"/>
+<option name="18dp" overlapStyle="@style/LiqCfg_searchcorner_9"/>
+<option name="20dp" overlapStyle="@style/LiqCfg_searchcorner_10"/>
+<option name="22dp" overlapStyle="@style/LiqCfg_searchcorner_11"/>
+<option name="24dp" overlapStyle="@style/LiqCfg_searchcorner_12"/>
+<option name="26dp" overlapStyle="@style/LiqCfg_searchcorner_13"/>
+<option name="28dp" overlapStyle="@style/LiqCfg_searchcorner_14"/>
+<option name="30dp" overlapStyle="@style/LiqCfg_searchcorner_15"/>
+<option name="32dp" overlapStyle="@style/LiqCfg_searchcorner_16"/>
+</seekbarOptions>
+<seekbarOptions key="p6_popupcorner" name="@string/cfg_popupcorner" defaultValue="@style/LiqCfg_popupcorner_11" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="0dp" overlapStyle="@style/LiqCfg_popupcorner_0"/>
+<option name="2dp" overlapStyle="@style/LiqCfg_popupcorner_1"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_popupcorner_2"/>
+<option name="6dp" overlapStyle="@style/LiqCfg_popupcorner_3"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_popupcorner_4"/>
+<option name="10dp" overlapStyle="@style/LiqCfg_popupcorner_5"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_popupcorner_6"/>
+<option name="14dp" overlapStyle="@style/LiqCfg_popupcorner_7"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_popupcorner_8"/>
+<option name="18dp" overlapStyle="@style/LiqCfg_popupcorner_9"/>
+<option name="20dp" overlapStyle="@style/LiqCfg_popupcorner_10"/>
+<option name="22dp" overlapStyle="@style/LiqCfg_popupcorner_11"/>
+<option name="24dp" overlapStyle="@style/LiqCfg_popupcorner_12"/>
+<option name="26dp" overlapStyle="@style/LiqCfg_popupcorner_13"/>
+<option name="28dp" overlapStyle="@style/LiqCfg_popupcorner_14"/>
+<option name="30dp" overlapStyle="@style/LiqCfg_popupcorner_15"/>
+<option name="32dp" overlapStyle="@style/LiqCfg_popupcorner_16"/>
+</seekbarOptions>
+<seekbarOptions key="p6_genericcorner" name="@string/cfg_genericcorner" defaultValue="@style/LiqCfg_genericcorner_8" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="0dp" overlapStyle="@style/LiqCfg_genericcorner_0"/>
+<option name="2dp" overlapStyle="@style/LiqCfg_genericcorner_1"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_genericcorner_2"/>
+<option name="6dp" overlapStyle="@style/LiqCfg_genericcorner_3"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_genericcorner_4"/>
+<option name="10dp" overlapStyle="@style/LiqCfg_genericcorner_5"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_genericcorner_6"/>
+<option name="14dp" overlapStyle="@style/LiqCfg_genericcorner_7"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_genericcorner_8"/>
+<option name="18dp" overlapStyle="@style/LiqCfg_genericcorner_9"/>
+<option name="20dp" overlapStyle="@style/LiqCfg_genericcorner_10"/>
+<option name="22dp" overlapStyle="@style/LiqCfg_genericcorner_11"/>
+<option name="24dp" overlapStyle="@style/LiqCfg_genericcorner_12"/>
+<option name="26dp" overlapStyle="@style/LiqCfg_genericcorner_13"/>
+<option name="28dp" overlapStyle="@style/LiqCfg_genericcorner_14"/>
+</seekbarOptions>
+</category>
+</page>
+<page name="@string/p9_fonts" summary="@string/p9_fonts_desc" icon="@drawable/preview_page_text" iconTint="none">
+<category name="@string/p9_font">
+<popup allowMulti="false" summary="%s" key="p8_font_r9" name="@string/p8_font" defaultValue="@style/Liq8_font_0">
+<option name="@string/p8_font_v0" overlapStyle="@style/Liq8_font_0"/>
+<option name="@string/p8_font_v1" overlapStyle="@style/Liq8_font_1"/>
+<option name="@string/p8_font_v2" overlapStyle="@style/Liq8_font_2"/>
+<option name="@string/p8_font_v3" overlapStyle="@style/Liq8_font_3"/>
+<option name="@string/p8_font_v4" overlapStyle="@style/Liq8_font_4"/>
+<option name="@string/p8_font_v5" overlapStyle="@style/Liq8_font_5"/>
+<option name="@string/p8_font_v6" overlapStyle="@style/Liq8_font_6"/>
+<option name="@string/p8_font_v7" overlapStyle="@style/Liq8_font_7"/>
+<option name="@string/p8_font_v8" overlapStyle="@style/Liq8_font_8"/>
+<option name="@string/p8_font_v9" overlapStyle="@style/Liq8_font_9"/>
+<option name="@string/p8_font_v10" overlapStyle="@style/Liq8_font_10"/>
+<option name="@string/p8_font_v11" overlapStyle="@style/Liq8_font_11"/>
+<option name="@string/p8_font_v12" overlapStyle="@style/Liq8_font_12"/>
+<option name="@string/p8_font_v13" overlapStyle="@style/Liq8_font_13"/>
+<option name="@string/p8_font_v14" overlapStyle="@style/Liq8_font_14"/>
+<option name="@string/p8_font_v15" overlapStyle="@style/Liq8_font_15"/>
+<option name="@string/p8_font_v16" overlapStyle="@style/Liq8_font_16"/>
+<option name="@string/p8_font_v17" overlapStyle="@style/Liq8_font_17"/>
+<option name="@string/p8_font_v18" overlapStyle="@style/Liq8_font_18"/>
+<option name="@string/p8_font_v19" overlapStyle="@style/Liq8_font_19"/>
+<option name="@string/p8_font_v20" overlapStyle="@style/Liq8_font_20"/>
+<option name="@string/p8_font_v21" overlapStyle="@style/Liq8_font_21"/>
+<option name="@string/p8_font_v22" overlapStyle="@style/Liq8_font_22"/>
+<option name="@string/p8_font_v23" overlapStyle="@style/Liq8_font_23"/>
+<option name="@string/p8_font_v24" overlapStyle="@style/Liq8_font_24"/>
+<option name="@string/p8_font_v25" overlapStyle="@style/Liq8_font_25"/>
+<option name="@string/p8_font_v26" overlapStyle="@style/Liq8_font_26"/>
+<option name="@string/p8_font_v27" overlapStyle="@style/Liq8_font_27"/>
+<option name="@string/p8_font_v28" overlapStyle="@style/Liq8_font_28"/>
+<option name="@string/p8_font_v29" overlapStyle="@style/Liq8_font_29"/>
+<option name="@string/p8_font_v30" overlapStyle="@style/Liq8_font_30"/>
+<option name="@string/p8_font_v31" overlapStyle="@style/Liq8_font_31"/>
+</popup>
+<seekbarOptions key="p8_fontsize_r9" name="@string/p8_fontsize" defaultValue="@style/Liq8_fontsize_5" summary="%s" leftLabel="75%" rightLabel="125%">
+<option name="@string/p8_fontsize_v0" overlapStyle="@style/Liq8_fontsize_0"/>
+<option name="@string/p8_fontsize_v1" overlapStyle="@style/Liq8_fontsize_1"/>
+<option name="@string/p8_fontsize_v2" overlapStyle="@style/Liq8_fontsize_2"/>
+<option name="@string/p8_fontsize_v3" overlapStyle="@style/Liq8_fontsize_3"/>
+<option name="@string/p8_fontsize_v4" overlapStyle="@style/Liq8_fontsize_4"/>
+<option name="@string/p8_fontsize_v5" overlapStyle="@style/Liq8_fontsize_5"/>
+<option name="@string/p8_fontsize_v6" overlapStyle="@style/Liq8_fontsize_6"/>
+<option name="@string/p8_fontsize_v7" overlapStyle="@style/Liq8_fontsize_7"/>
+<option name="@string/p8_fontsize_v8" overlapStyle="@style/Liq8_fontsize_8"/>
+<option name="@string/p8_fontsize_v9" overlapStyle="@style/Liq8_fontsize_9"/>
+<option name="@string/p8_fontsize_v10" overlapStyle="@style/Liq8_fontsize_10"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_lyrics">
+<popup allowMulti="false" summary="%s" key="p8_lyricsfont" name="@string/p8_lyricsfont" defaultValue="@style/Liq8_lyricsfont_0">
+<option name="@string/p8_lyricsfont_v0" overlapStyle="@style/Liq8_lyricsfont_0"/>
+<option name="@string/p8_lyricsfont_v1" overlapStyle="@style/Liq8_lyricsfont_1"/>
+<option name="@string/p8_lyricsfont_v2" overlapStyle="@style/Liq8_lyricsfont_2"/>
+<option name="@string/p8_lyricsfont_v3" overlapStyle="@style/Liq8_lyricsfont_3"/>
+<option name="@string/p8_lyricsfont_v4" overlapStyle="@style/Liq8_lyricsfont_4"/>
+<option name="@string/p8_lyricsfont_v5" overlapStyle="@style/Liq8_lyricsfont_5"/>
+<option name="@string/p8_lyricsfont_v6" overlapStyle="@style/Liq8_lyricsfont_6"/>
+<option name="@string/p8_lyricsfont_v7" overlapStyle="@style/Liq8_lyricsfont_7"/>
+<option name="@string/p8_lyricsfont_v8" overlapStyle="@style/Liq8_lyricsfont_8"/>
+<option name="@string/p8_lyricsfont_v9" overlapStyle="@style/Liq8_lyricsfont_9"/>
+<option name="@string/p8_lyricsfont_v10" overlapStyle="@style/Liq8_lyricsfont_10"/>
+<option name="@string/p8_lyricsfont_v11" overlapStyle="@style/Liq8_lyricsfont_11"/>
+<option name="@string/p8_lyricsfont_v12" overlapStyle="@style/Liq8_lyricsfont_12"/>
+<option name="@string/p8_lyricsfont_v13" overlapStyle="@style/Liq8_lyricsfont_13"/>
+<option name="@string/p8_lyricsfont_v14" overlapStyle="@style/Liq8_lyricsfont_14"/>
+<option name="@string/p8_lyricsfont_v15" overlapStyle="@style/Liq8_lyricsfont_15"/>
+<option name="@string/p8_lyricsfont_v16" overlapStyle="@style/Liq8_lyricsfont_16"/>
+<option name="@string/p8_lyricsfont_v17" overlapStyle="@style/Liq8_lyricsfont_17"/>
+<option name="@string/p8_lyricsfont_v18" overlapStyle="@style/Liq8_lyricsfont_18"/>
+<option name="@string/p8_lyricsfont_v19" overlapStyle="@style/Liq8_lyricsfont_19"/>
+<option name="@string/p8_lyricsfont_v20" overlapStyle="@style/Liq8_lyricsfont_20"/>
+<option name="@string/p8_lyricsfont_v21" overlapStyle="@style/Liq8_lyricsfont_21"/>
+<option name="@string/p8_lyricsfont_v22" overlapStyle="@style/Liq8_lyricsfont_22"/>
+<option name="@string/p8_lyricsfont_v23" overlapStyle="@style/Liq8_lyricsfont_23"/>
+<option name="@string/p8_lyricsfont_v24" overlapStyle="@style/Liq8_lyricsfont_24"/>
+<option name="@string/p8_lyricsfont_v25" overlapStyle="@style/Liq8_lyricsfont_25"/>
+<option name="@string/p8_lyricsfont_v26" overlapStyle="@style/Liq8_lyricsfont_26"/>
+<option name="@string/p8_lyricsfont_v27" overlapStyle="@style/Liq8_lyricsfont_27"/>
+<option name="@string/p8_lyricsfont_v28" overlapStyle="@style/Liq8_lyricsfont_28"/>
+<option name="@string/p8_lyricsfont_v29" overlapStyle="@style/Liq8_lyricsfont_29"/>
+<option name="@string/p8_lyricsfont_v30" overlapStyle="@style/Liq8_lyricsfont_30"/>
+<option name="@string/p8_lyricsfont_v31" overlapStyle="@style/Liq8_lyricsfont_31"/>
+<option name="@string/p8_lyricsfont_v32" overlapStyle="@style/Liq8_lyricsfont_32"/>
+</popup>
+<multiSwitch key="p7_lyricsalign" name="@string/p7_lyricsalign" defaultValue="@style/Liq7_lyricsalign_1">
+<option name="@string/p7_lyricsalign_v0" overlapStyle="@style/Liq7_lyricsalign_0"/>
+<option name="@string/p7_lyricsalign_v1" overlapStyle="@style/Liq7_lyricsalign_1"/>
+</multiSwitch>
+<multiSwitch key="p7_lyricshighlight" name="@string/p7_lyricshighlight" defaultValue="@style/Liq7_lyricshighlight_0">
+<option name="@string/p7_lyricshighlight_v0" overlapStyle="@style/Liq7_lyricshighlight_0"/>
+<option name="@string/p7_lyricshighlight_v1" overlapStyle="@style/Liq7_lyricshighlight_1"/>
+</multiSwitch>
+<seekbarOptions key="p6_lyricsprev" name="@string/p6_lyricsprev" defaultValue="@style/Liq6_lyricsprev_2" summary="%s" leftLabel="10%" rightLabel="100%">
+<option name="10%" overlapStyle="@style/Liq6_lyricsprev_0"/>
+<option name="20%" overlapStyle="@style/Liq6_lyricsprev_1"/>
+<option name="30%" overlapStyle="@style/Liq6_lyricsprev_2"/>
+<option name="40%" overlapStyle="@style/Liq6_lyricsprev_3"/>
+<option name="50%" overlapStyle="@style/Liq6_lyricsprev_4"/>
+<option name="60%" overlapStyle="@style/Liq6_lyricsprev_5"/>
+<option name="70%" overlapStyle="@style/Liq6_lyricsprev_6"/>
+<option name="80%" overlapStyle="@style/Liq6_lyricsprev_7"/>
+<option name="90%" overlapStyle="@style/Liq6_lyricsprev_8"/>
+<option name="100%" overlapStyle="@style/Liq6_lyricsprev_9"/>
+</seekbarOptions>
+<seekbarOptions key="p6_lyricsnext" name="@string/p6_lyricsnext" defaultValue="@style/Liq6_lyricsnext_4" summary="%s" leftLabel="10%" rightLabel="100%">
+<option name="10%" overlapStyle="@style/Liq6_lyricsnext_0"/>
+<option name="20%" overlapStyle="@style/Liq6_lyricsnext_1"/>
+<option name="30%" overlapStyle="@style/Liq6_lyricsnext_2"/>
+<option name="40%" overlapStyle="@style/Liq6_lyricsnext_3"/>
+<option name="50%" overlapStyle="@style/Liq6_lyricsnext_4"/>
+<option name="60%" overlapStyle="@style/Liq6_lyricsnext_5"/>
+<option name="70%" overlapStyle="@style/Liq6_lyricsnext_6"/>
+<option name="80%" overlapStyle="@style/Liq6_lyricsnext_7"/>
+<option name="90%" overlapStyle="@style/Liq6_lyricsnext_8"/>
+<option name="100%" overlapStyle="@style/Liq6_lyricsnext_9"/>
+</seekbarOptions>
+</category>
+</page>
+<page name="@string/p9_nav" summary="@string/p9_nav_desc" icon="@drawable/preview_page_nav" iconTint="none">
+<category name="@string/p9_panel">
+<multiSwitch key="p8_navmode_r9" name="@string/p8_navmode" defaultValue="@style/Liq8_navmode_0"><option name="@string/p8_navmode_v0" overlapStyle="@style/Liq8_navmode_0"/><option name="@string/p8_navmode_v1" overlapStyle="@style/Liq8_navmode_1"/></multiSwitch>
+<seekbarOptions key="p8_navwidth" name="@string/p8_navwidth" defaultValue="@style/Liq8_navwidth_20" summary="%s"><option name="@string/p8_navwidth_v0" overlapStyle="@style/Liq8_navwidth_0"/><option name="@string/p8_navwidth_v1" overlapStyle="@style/Liq8_navwidth_1"/><option name="@string/p8_navwidth_v2" overlapStyle="@style/Liq8_navwidth_2"/><option name="@string/p8_navwidth_v3" overlapStyle="@style/Liq8_navwidth_3"/><option name="@string/p8_navwidth_v4" overlapStyle="@style/Liq8_navwidth_4"/><option name="@string/p8_navwidth_v5" overlapStyle="@style/Liq8_navwidth_5"/><option name="@string/p8_navwidth_v6" overlapStyle="@style/Liq8_navwidth_6"/><option name="@string/p8_navwidth_v7" overlapStyle="@style/Liq8_navwidth_7"/><option name="@string/p8_navwidth_v8" overlapStyle="@style/Liq8_navwidth_8"/><option name="@string/p8_navwidth_v9" overlapStyle="@style/Liq8_navwidth_9"/><option name="@string/p8_navwidth_v10" overlapStyle="@style/Liq8_navwidth_10"/><option name="@string/p8_navwidth_v11" overlapStyle="@style/Liq8_navwidth_11"/><option name="@string/p8_navwidth_v12" overlapStyle="@style/Liq8_navwidth_12"/><option name="@string/p8_navwidth_v13" overlapStyle="@style/Liq8_navwidth_13"/><option name="@string/p8_navwidth_v14" overlapStyle="@style/Liq8_navwidth_14"/><option name="@string/p8_navwidth_v15" overlapStyle="@style/Liq8_navwidth_15"/><option name="@string/p8_navwidth_v16" overlapStyle="@style/Liq8_navwidth_16"/><option name="@string/p8_navwidth_v17" overlapStyle="@style/Liq8_navwidth_17"/><option name="@string/p8_navwidth_v18" overlapStyle="@style/Liq8_navwidth_18"/><option name="@string/p8_navwidth_v19" overlapStyle="@style/Liq8_navwidth_19"/><option name="@string/p8_navwidth_v20" overlapStyle="@style/Liq8_navwidth_20"/></seekbarOptions>
 <multiSwitch key="p7_navmaterial_r9" name="@string/p7_navmaterial" defaultValue="@style/Liq7_navmaterial_1">
 <option name="@string/p7_navmaterial_v0" overlapStyle="@style/Liq7_navmaterial_0"/>
 <option name="@string/p7_navmaterial_v1" overlapStyle="@style/Liq7_navmaterial_1"/>
@@ -1431,8 +1509,6 @@
 <option name="@string/p7_navangle_v7" overlapStyle="@style/Liq7_navangle_7"/>
 </seekbarOptions>
 <multiSwitch key="p8_navfullcorners" name="@string/p8_navfullcorners" defaultValue="@style/Liq8_navfullcorners_1"><option name="@string/p8_navfullcorners_v0" overlapStyle="@style/Liq8_navfullcorners_0"/><option name="@string/p8_navfullcorners_v1" overlapStyle="@style/Liq8_navfullcorners_1"/></multiSwitch>
-<multiSwitch key="p8_navtrans" name="@string/p8_navtrans" defaultValue="@style/Liq8_navtrans_0"><option name="@string/p8_navtrans_v0" overlapStyle="@style/Liq8_navtrans_0"/><option name="@string/p8_navtrans_v1" overlapStyle="@style/Liq8_navtrans_1"/></multiSwitch>
-<seekbarOptions key="p8_navwidth" name="@string/p8_navwidth" defaultValue="@style/Liq8_navwidth_20" summary="%s"><option name="@string/p8_navwidth_v0" overlapStyle="@style/Liq8_navwidth_0"/><option name="@string/p8_navwidth_v1" overlapStyle="@style/Liq8_navwidth_1"/><option name="@string/p8_navwidth_v2" overlapStyle="@style/Liq8_navwidth_2"/><option name="@string/p8_navwidth_v3" overlapStyle="@style/Liq8_navwidth_3"/><option name="@string/p8_navwidth_v4" overlapStyle="@style/Liq8_navwidth_4"/><option name="@string/p8_navwidth_v5" overlapStyle="@style/Liq8_navwidth_5"/><option name="@string/p8_navwidth_v6" overlapStyle="@style/Liq8_navwidth_6"/><option name="@string/p8_navwidth_v7" overlapStyle="@style/Liq8_navwidth_7"/><option name="@string/p8_navwidth_v8" overlapStyle="@style/Liq8_navwidth_8"/><option name="@string/p8_navwidth_v9" overlapStyle="@style/Liq8_navwidth_9"/><option name="@string/p8_navwidth_v10" overlapStyle="@style/Liq8_navwidth_10"/><option name="@string/p8_navwidth_v11" overlapStyle="@style/Liq8_navwidth_11"/><option name="@string/p8_navwidth_v12" overlapStyle="@style/Liq8_navwidth_12"/><option name="@string/p8_navwidth_v13" overlapStyle="@style/Liq8_navwidth_13"/><option name="@string/p8_navwidth_v14" overlapStyle="@style/Liq8_navwidth_14"/><option name="@string/p8_navwidth_v15" overlapStyle="@style/Liq8_navwidth_15"/><option name="@string/p8_navwidth_v16" overlapStyle="@style/Liq8_navwidth_16"/><option name="@string/p8_navwidth_v17" overlapStyle="@style/Liq8_navwidth_17"/><option name="@string/p8_navwidth_v18" overlapStyle="@style/Liq8_navwidth_18"/><option name="@string/p8_navwidth_v19" overlapStyle="@style/Liq8_navwidth_19"/><option name="@string/p8_navwidth_v20" overlapStyle="@style/Liq8_navwidth_20"/></seekbarOptions>
 <seekbarOptions key="p7_navcorners" name="@string/p7_navcorners" defaultValue="@style/Liq7_navcorners_15" summary="%s" leftLabel="0 dp" rightLabel="30 dp">
 <option name="@string/p7_navcorners_v0" overlapStyle="@style/Liq7_navcorners_0"/>
 <option name="@string/p7_navcorners_v1" overlapStyle="@style/Liq7_navcorners_1"/>
@@ -1466,6 +1542,21 @@
 <option name="@string/p7_navcorners_v29" overlapStyle="@style/Liq7_navcorners_29"/>
 <option name="@string/p7_navcorners_v30" overlapStyle="@style/Liq7_navcorners_30"/>
 </seekbarOptions>
+<multiSwitch key="p8_navtrans" name="@string/p8_navtrans" defaultValue="@style/Liq8_navtrans_0"><option name="@string/p8_navtrans_v0" overlapStyle="@style/Liq8_navtrans_0"/><option name="@string/p8_navtrans_v1" overlapStyle="@style/Liq8_navtrans_1"/></multiSwitch>
+<seekbarOptions key="p6_navbottom" name="@string/cfg_navbottom" defaultValue="@style/LiqCfg_navbottom_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
+<option name="0dp" overlapStyle="@style/LiqCfg_navbottom_0"/>
+<option name="2dp" overlapStyle="@style/LiqCfg_navbottom_1"/>
+<option name="4dp" overlapStyle="@style/LiqCfg_navbottom_2"/>
+<option name="6dp" overlapStyle="@style/LiqCfg_navbottom_3"/>
+<option name="8dp" overlapStyle="@style/LiqCfg_navbottom_4"/>
+<option name="10dp" overlapStyle="@style/LiqCfg_navbottom_5"/>
+<option name="12dp" overlapStyle="@style/LiqCfg_navbottom_6"/>
+<option name="14dp" overlapStyle="@style/LiqCfg_navbottom_7"/>
+<option name="16dp" overlapStyle="@style/LiqCfg_navbottom_8"/>
+<option name="18dp" overlapStyle="@style/LiqCfg_navbottom_9"/>
+</seekbarOptions>
+</category>
+<category name="@string/p9_navicons">
 <multiSwitch key="p6_navcolor_r9" name="@string/cfg_navcolor" defaultValue="@style/LiqCfg_navcolor_0">
 <option name="@string/cfg_navcolor_0" overlapStyle="@style/LiqCfg_navcolor_0" icon="@drawable/preview_nav0" iconTint="none"/>
 <option name="@string/cfg_navcolor_1" overlapStyle="@style/LiqCfg_navcolor_1" icon="@drawable/preview_nav1" iconTint="none"/>
@@ -1485,21 +1576,11 @@
 <option name="30dp" overlapStyle="@style/LiqCfg_navsize_7"/>
 <option name="32dp" overlapStyle="@style/LiqCfg_navsize_8"/>
 </seekbarOptions>
-<seekbarOptions key="p6_navbottom" name="@string/cfg_navbottom" defaultValue="@style/LiqCfg_navbottom_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0dp" overlapStyle="@style/LiqCfg_navbottom_0"/>
-<option name="2dp" overlapStyle="@style/LiqCfg_navbottom_1"/>
-<option name="4dp" overlapStyle="@style/LiqCfg_navbottom_2"/>
-<option name="6dp" overlapStyle="@style/LiqCfg_navbottom_3"/>
-<option name="8dp" overlapStyle="@style/LiqCfg_navbottom_4"/>
-<option name="10dp" overlapStyle="@style/LiqCfg_navbottom_5"/>
-<option name="12dp" overlapStyle="@style/LiqCfg_navbottom_6"/>
-<option name="14dp" overlapStyle="@style/LiqCfg_navbottom_7"/>
-<option name="16dp" overlapStyle="@style/LiqCfg_navbottom_8"/>
-<option name="18dp" overlapStyle="@style/LiqCfg_navbottom_9"/>
-</seekbarOptions></category>
 <multiSwitch key="p8_navlogo_r9" name="@string/p8_navlogo" defaultValue="@style/Liq8_navlogo_0"><option name="@string/p8_navlogo_v0" overlapStyle="@style/Liq8_navlogo_0"/><option name="@string/p8_navlogo_v1" overlapStyle="@style/Liq8_navlogo_1"/><option name="@string/p8_navlogo_v2" overlapStyle="@style/Liq8_navlogo_2"/></multiSwitch>
-<category name="@string/p7_navseekbar"><multiSwitch key="p8_navseek" name="@string/p8_navseek" defaultValue="@style/Liq8_navseek_0"><option name="@string/p8_navseek_v0" overlapStyle="@style/Liq8_navseek_0"/><option name="@string/p8_navseek_v1" overlapStyle="@style/Liq8_navseek_1"/><option name="@string/p8_navseek_v2" overlapStyle="@style/Liq8_navseek_2"/><option name="@string/p8_navseek_v3" overlapStyle="@style/Liq8_navseek_3"/></multiSwitch></category>
-<category name="@string/p6_mini"><multiSwitch key="p7_miniplay" name="@string/p7_miniplay" defaultValue="@style/Liq7_miniplay_1">
+<multiSwitch key="p8_navseek" name="@string/p8_navseek" defaultValue="@style/Liq8_navseek_0"><option name="@string/p8_navseek_v0" overlapStyle="@style/Liq8_navseek_0"/><option name="@string/p8_navseek_v1" overlapStyle="@style/Liq8_navseek_1"/><option name="@string/p8_navseek_v2" overlapStyle="@style/Liq8_navseek_2"/><option name="@string/p8_navseek_v3" overlapStyle="@style/Liq8_navseek_3"/></multiSwitch>
+</category>
+<category name="@string/p9_miniplayer">
+<multiSwitch key="p7_miniplay" name="@string/p7_miniplay" defaultValue="@style/Liq7_miniplay_1">
 <option name="@string/p7_miniplay_v0" overlapStyle="@style/Liq7_miniplay_0"/>
 <option name="@string/p7_miniplay_v1" overlapStyle="@style/Liq7_miniplay_1"/>
 </multiSwitch>
@@ -1519,8 +1600,12 @@
 <option name="20dp" overlapStyle="@style/LiqCfg_minicorner_10"/>
 <option name="22dp" overlapStyle="@style/LiqCfg_minicorner_11"/>
 <option name="24dp" overlapStyle="@style/LiqCfg_minicorner_12"/>
-</seekbarOptions></category></page>
-<page name="@string/p6_eq" icon="@drawable/preview_page_wave" iconTint="none"><category name="@string/p7_eqlinear"><multiSwitch key="p7_eqlinear" name="@string/p7_eqlinear" defaultValue="@style/Liq7_eqlinear_0">
+</seekbarOptions>
+</category>
+</page>
+<page name="@string/p9_eq" summary="@string/p9_eq_desc" icon="@drawable/preview_page_wave" iconTint="none">
+<category name="@string/p9_eqlinear">
+<multiSwitch key="p7_eqlinear" name="@string/p7_eqlinear" defaultValue="@style/Liq7_eqlinear_0">
 <option name="@string/p7_eqlinear_v0" overlapStyle="@style/Liq7_eqlinear_0"/>
 <option name="@string/p7_eqlinear_v1" overlapStyle="@style/Liq7_eqlinear_1"/>
 <option name="@string/p7_eqlinear_v2" overlapStyle="@style/Liq7_eqlinear_2"/>
@@ -1566,18 +1651,23 @@
 <option name="16 dp" overlapStyle="@style/Liq6_eqcorner_8"/>
 <option name="18 dp" overlapStyle="@style/Liq6_eqcorner_9"/>
 <option name="20 dp" overlapStyle="@style/Liq6_eqcorner_10"/>
-</seekbarOptions></category>
-<category name="@string/p8_eqparam"><multiSwitch key="p8_parameq" name="@string/p8_parameq" defaultValue="@style/Liq8_parameq_1"><option name="@string/p8_parameq_v0" overlapStyle="@style/Liq8_parameq_0"/><option name="@string/p8_parameq_v1" overlapStyle="@style/Liq8_parameq_1"/></multiSwitch></category>
-<category name="@string/p7_eqround"><multiSwitch key="p8_knobbg" name="@string/p8_knobbg" defaultValue="@style/Liq8_knobbg_1"><option name="@string/p8_knobbg_v0" overlapStyle="@style/Liq8_knobbg_0"/><option name="@string/p8_knobbg_v1" overlapStyle="@style/Liq8_knobbg_1"/><option name="@string/p8_knobbg_v2" overlapStyle="@style/Liq8_knobbg_2"/></multiSwitch>
+</seekbarOptions>
+</category>
+<multiSwitch key="p8_parameq" name="@string/p8_parameq" defaultValue="@style/Liq8_parameq_1"><option name="@string/p8_parameq_v0" overlapStyle="@style/Liq8_parameq_0"/><option name="@string/p8_parameq_v1" overlapStyle="@style/Liq8_parameq_1"/></multiSwitch>
+<category name="@string/p9_eqknob">
+<multiSwitch key="p8_knobbg" name="@string/p8_knobbg" defaultValue="@style/Liq8_knobbg_1"><option name="@string/p8_knobbg_v0" overlapStyle="@style/Liq8_knobbg_0"/><option name="@string/p8_knobbg_v1" overlapStyle="@style/Liq8_knobbg_1"/><option name="@string/p8_knobbg_v2" overlapStyle="@style/Liq8_knobbg_2"/></multiSwitch>
 <multiSwitch key="p8_knobstroke" name="@string/p8_knobstroke" defaultValue="@style/Liq8_knobstroke_0"><option name="@string/p8_knobstroke_v0" overlapStyle="@style/Liq8_knobstroke_0"/><option name="@string/p8_knobstroke_v1" overlapStyle="@style/Liq8_knobstroke_1"/></multiSwitch>
 <seekbarOptions key="p8_knobstrokesize" name="@string/p8_knobstrokesize" defaultValue="@style/Liq8_knobstrokesize_1" summary="%s"><option name="@string/p8_knobstrokesize_v0" overlapStyle="@style/Liq8_knobstrokesize_0"/><option name="@string/p8_knobstrokesize_v1" overlapStyle="@style/Liq8_knobstrokesize_1"/><option name="@string/p8_knobstrokesize_v2" overlapStyle="@style/Liq8_knobstrokesize_2"/><option name="@string/p8_knobstrokesize_v3" overlapStyle="@style/Liq8_knobstrokesize_3"/><option name="@string/p8_knobstrokesize_v4" overlapStyle="@style/Liq8_knobstrokesize_4"/><option name="@string/p8_knobstrokesize_v5" overlapStyle="@style/Liq8_knobstrokesize_5"/><option name="@string/p8_knobstrokesize_v6" overlapStyle="@style/Liq8_knobstrokesize_6"/><option name="@string/p8_knobstrokesize_v7" overlapStyle="@style/Liq8_knobstrokesize_7"/><option name="@string/p8_knobstrokesize_v8" overlapStyle="@style/Liq8_knobstrokesize_8"/><option name="@string/p8_knobstrokesize_v9" overlapStyle="@style/Liq8_knobstrokesize_9"/></seekbarOptions>
 <multiSwitch key="p7_knobhighlight" name="@string/p7_knobhighlight" defaultValue="@style/Liq7_knobhighlight_0">
 <option name="@string/p7_knobhighlight_v0" overlapStyle="@style/Liq7_knobhighlight_0"/>
 <option name="@string/p7_knobhighlight_v1" overlapStyle="@style/Liq7_knobhighlight_1"/>
 <option name="@string/p7_knobhighlight_v2" overlapStyle="@style/Liq7_knobhighlight_2"/>
-</multiSwitch></category>
-<category name="@string/p8_eqspectrum"><multiSwitch key="p8_spectrum" name="@string/p8_spectrum" defaultValue="@style/Liq8_spectrum_0"><option name="@string/p8_spectrum_v0" overlapStyle="@style/Liq8_spectrum_0" icon="@drawable/p8_spec_0" iconTint="none"/><option name="@string/p8_spectrum_v1" overlapStyle="@style/Liq8_spectrum_1" icon="@drawable/p8_spec_1" iconTint="none"/><option name="@string/p8_spectrum_v2" overlapStyle="@style/Liq8_spectrum_2" icon="@drawable/p8_spec_2" iconTint="none"/><option name="@string/p8_spectrum_v3" overlapStyle="@style/Liq8_spectrum_3" icon="@drawable/p8_spec_3" iconTint="none"/><option name="@string/p8_spectrum_v4" overlapStyle="@style/Liq8_spectrum_4" icon="@drawable/p8_spec_4" iconTint="none"/><option name="@string/p8_spectrum_v5" overlapStyle="@style/Liq8_spectrum_5" icon="@drawable/p8_spec_5" iconTint="none"/><option name="@string/p8_spectrum_v6" overlapStyle="@style/Liq8_spectrum_6" icon="@drawable/p8_spec_6" iconTint="none"/><option name="@string/p8_spectrum_v7" overlapStyle="@style/Liq8_spectrum_7" icon="@drawable/p8_spec_7" iconTint="none"/><option name="@string/p8_spectrum_v8" overlapStyle="@style/Liq8_spectrum_8" icon="@drawable/p8_spec_8" iconTint="none"/><option name="@string/p8_spectrum_v9" overlapStyle="@style/Liq8_spectrum_9" icon="@drawable/p8_spec_9" iconTint="none"/><option name="@string/p8_spectrum_v10" overlapStyle="@style/Liq8_spectrum_10" icon="@drawable/p8_spec_10" iconTint="none"/><option name="@string/p8_spectrum_v11" overlapStyle="@style/Liq8_spectrum_11" icon="@drawable/p8_spec_11" iconTint="none"/></multiSwitch></category></page>
-<page name="@string/p6_other" icon="@drawable/preview_page_background" iconTint="none"><multiSwitch key="p7_flat" name="@string/p7_flat" defaultValue="@style/Liq7_flat_0">
+</multiSwitch>
+</category>
+<multiSwitch key="p8_spectrum" name="@string/p8_spectrum" defaultValue="@style/Liq8_spectrum_0"><option name="@string/p8_spectrum_v0" overlapStyle="@style/Liq8_spectrum_0" icon="@drawable/p8_spec_0" iconTint="none"/><option name="@string/p8_spectrum_v1" overlapStyle="@style/Liq8_spectrum_1" icon="@drawable/p8_spec_1" iconTint="none"/><option name="@string/p8_spectrum_v2" overlapStyle="@style/Liq8_spectrum_2" icon="@drawable/p8_spec_2" iconTint="none"/><option name="@string/p8_spectrum_v3" overlapStyle="@style/Liq8_spectrum_3" icon="@drawable/p8_spec_3" iconTint="none"/><option name="@string/p8_spectrum_v4" overlapStyle="@style/Liq8_spectrum_4" icon="@drawable/p8_spec_4" iconTint="none"/><option name="@string/p8_spectrum_v5" overlapStyle="@style/Liq8_spectrum_5" icon="@drawable/p8_spec_5" iconTint="none"/><option name="@string/p8_spectrum_v6" overlapStyle="@style/Liq8_spectrum_6" icon="@drawable/p8_spec_6" iconTint="none"/><option name="@string/p8_spectrum_v7" overlapStyle="@style/Liq8_spectrum_7" icon="@drawable/p8_spec_7" iconTint="none"/><option name="@string/p8_spectrum_v8" overlapStyle="@style/Liq8_spectrum_8" icon="@drawable/p8_spec_8" iconTint="none"/><option name="@string/p8_spectrum_v9" overlapStyle="@style/Liq8_spectrum_9" icon="@drawable/p8_spec_9" iconTint="none"/><option name="@string/p8_spectrum_v10" overlapStyle="@style/Liq8_spectrum_10" icon="@drawable/p8_spec_10" iconTint="none"/><option name="@string/p8_spectrum_v11" overlapStyle="@style/Liq8_spectrum_11" icon="@drawable/p8_spec_11" iconTint="none"/></multiSwitch>
+</page>
+<page name="@string/p9_other" summary="@string/p9_other_desc" icon="@drawable/preview_page_background" iconTint="none">
+<multiSwitch key="p7_flat" name="@string/p7_flat" defaultValue="@style/Liq7_flat_0">
 <option name="@string/p7_flat_v0" overlapStyle="@style/Liq7_flat_0"/>
 <option name="@string/p7_flat_v1" overlapStyle="@style/Liq7_flat_1"/>
 </multiSwitch>
@@ -1588,4 +1678,5 @@
 <multiSwitch key="p6_sysnav" name="@string/p6_sysnav" defaultValue="@style/Liq6_sysnav_0">
 <option name="@string/p6_sysnav_label_0" overlapStyle="@style/Liq6_sysnav_0"/>
 <option name="@string/p6_sysnav_label_1" overlapStyle="@style/Liq6_sysnav_1"/>
-</multiSwitch></page></skin></skins>
+</multiSwitch>
+</page></skin></skins>
