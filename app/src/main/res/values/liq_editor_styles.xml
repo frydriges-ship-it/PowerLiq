@@ -1170,11 +1170,15 @@
 <item name="liq_line_ink">#FFFFFFFF</item>
 </style>
 <style name="LiqTitleText" parent="com.maxmpz.audioplayer:style/ItemTrackTitle_Text">
-<item name="android:fontFamily">?attr/liq_font</item>
 <item name="android:textStyle">?attr/liq_title_weight</item>
+
+<item name="android:fontFamily">?attr/liq_font</item>
+<item name="android:textSize">?attr/liq_title_text_size</item>
 </style>
 <style name="LiqLineText" parent="com.maxmpz.audioplayer:style/ItemTrackLine2_Text">
+
 <item name="android:fontFamily">?attr/liq_font</item>
+<item name="android:textSize">?attr/liq_line_text_size</item>
 </style>
 <style name="LiqCfg_font_0" parent="">
 <item name="liq_font">sans-serif</item>
@@ -1959,9 +1963,14 @@
 <item name="com.maxmpz.audioplayer:aaMaxYRotation">?attr/liq_art_rotation_y</item>
 <item name="com.maxmpz.audioplayer:aaMaxZRotation">?attr/liq_art_rotation_z</item>
 <item name="com.maxmpz.audioplayer:aaMaxScale">?attr/liq_art_transition_scale</item>
+
+<item name="com.maxmpz.audioplayer:aaMaxXRotation">?attr/liq_art_x</item>
+<item name="com.maxmpz.audioplayer:aaPosAnimTime">?attr/liq_art_pos_time</item>
 </style>
 <style name="Liq6ListWidget" parent="com.maxmpz.audioplayer:style/Alt_TopListWidget">
-<item name="com.maxmpz.audioplayer:listSubstyle">@style/Liq6List</item>
+
+<item name="com.maxmpz.audioplayer:listSubstyle">?attr/liq_layout_liststyle</item>
+<item name="com.maxmpz.audioplayer:listMilkMode">?attr/liq_library_blur_mode</item>
 </style>
 <style name="Liq6_aux_0" parent="">
 <item name="liq_aux_background">#00000000</item>
@@ -2652,96 +2661,144 @@
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0101114</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50101114</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF212224</item>
+
+<item name="liq_bg_base">#FF101114</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF101114</item>
 </style>
 <style name="Liq7_background_1" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF000000</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0000000</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50000000</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF121212</item>
+
+<item name="liq_bg_base">#FF000000</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF000000</item>
 </style>
 <style name="Liq7_background_2" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF17191F</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F017191F</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#5017191F</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF27292F</item>
+
+<item name="liq_bg_base">#FF17191F</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF17191F</item>
 </style>
 <style name="Liq7_background_3" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF25272D</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F025272D</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#5025272D</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF34363C</item>
+
+<item name="liq_bg_base">#FF25272D</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF25272D</item>
 </style>
 <style name="Liq7_background_4" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF121C2A</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0121C2A</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50121C2A</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF232C39</item>
+
+<item name="liq_bg_base">#FF121C2A</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF121C2A</item>
 </style>
 <style name="Liq7_background_5" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF1C2535</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F01C2535</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#501C2535</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF2C3443</item>
+
+<item name="liq_bg_base">#FF1C2535</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF1C2535</item>
 </style>
 <style name="Liq7_background_6" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF222A28</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0222A28</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50222A28</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF313937</item>
+
+<item name="liq_bg_base">#FF222A28</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF222A28</item>
 </style>
 <style name="Liq7_background_7" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF172820</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0172820</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50172820</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF273730</item>
+
+<item name="liq_bg_base">#FF172820</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF172820</item>
 </style>
 <style name="Liq7_background_8" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF2C231D</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F02C231D</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#502C231D</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF3B322D</item>
+
+<item name="liq_bg_base">#FF2C231D</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF2C231D</item>
 </style>
 <style name="Liq7_background_9" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF2B1D24</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F02B1D24</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#502B1D24</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF3A2D33</item>
+
+<item name="liq_bg_base">#FF2B1D24</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF2B1D24</item>
 </style>
 <style name="Liq7_background_10" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF201D32</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0201D32</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50201D32</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF302D40</item>
+
+<item name="liq_bg_base">#FF201D32</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF201D32</item>
 </style>
 <style name="Liq7_background_11" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF25213B</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F025213B</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#5025213B</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF343149</item>
+
+<item name="liq_bg_base">#FF25213B</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF25213B</item>
 </style>
 <style name="Liq7_background_12" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF352529</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F0352529</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#50352529</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF433438</item>
+
+<item name="liq_bg_base">#FF352529</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF352529</item>
 </style>
 <style name="Liq7_background_13" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF1B2932</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F01B2932</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#501B2932</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF2B3840</item>
+
+<item name="liq_bg_base">#FF1B2932</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF1B2932</item>
 </style>
 <style name="Liq7_background_14" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF2D3038</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F02D3038</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#502D3038</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF3C3E46</item>
+
+<item name="liq_bg_base">#FF2D3038</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF2D3038</item>
 </style>
 <style name="Liq7_background_15" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF3B3431</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#F03B3431</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#503B3431</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">#FF49423F</item>
+
+<item name="liq_bg_base">#FF3B3431</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">#FF3B3431</item>
 </style>
 <style name="Liq7_dynamicaccent_0" parent="">
 
@@ -2785,16 +2842,25 @@
 <item name="com.maxmpz.audioplayer:colorBgPrimary">@android:color/system_neutral1_900</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">@android:color/system_neutral1_900</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">@android:color/system_neutral1_900</item>
+
+<item name="liq_bg_base">@android:color/system_neutral1_900</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">@android:color/system_neutral1_900</item>
 </style>
 <style name="Liq7_dynamicbg_2" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">@android:color/system_neutral2_900</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">@android:color/system_neutral2_900</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">@android:color/system_neutral2_900</item>
+
+<item name="liq_bg_base">@android:color/system_neutral2_900</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">@android:color/system_neutral2_900</item>
 </style>
 <style name="Liq7_dynamicbg_3" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">@android:color/system_neutral1_800</item>
 <item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">@android:color/system_neutral1_800</item>
 <item name="com.maxmpz.audioplayer:colorBgLight">@android:color/system_neutral1_800</item>
+
+<item name="liq_bg_base">@android:color/system_neutral1_800</item>
+<item name="com.maxmpz.audioplayer:colorAABgColor">@android:color/system_neutral1_800</item>
 </style>
 <style name="Liq7_artsize_0" parent="">
 <item name="liq_art_scale">0.7800</item>
@@ -6069,6 +6135,8 @@
 </style>
 <style name="Liq7LyricsText" parent="com.maxmpz.audioplayer:style/ItemLyricsTitle_Text">
 <item name="android:fontFamily">?attr/liq_lyrics_font</item>
+
+<item name="android:textSize">?attr/liq_lyrics_text_size</item>
 </style>
 <style name="Liq7LyricsLeft" parent="com.maxmpz.audioplayer:style/ItemLyricsTitle">
 <item name="android:gravity">left</item>
@@ -6624,5 +6692,734 @@
 <item name="com.maxmpz.audioplayer:bottom_toolbar_buttons_elevation">0dp</item>
 <item name="com.maxmpz.audioplayer:bar_elevation">0dp</item>
 <item name="com.maxmpz.audioplayer:toast_elevation">0dp</item>
+</style>
+<style name="Liq8MilkHidden" parent="com.maxmpz.audioplayer:style/TopMilk">
+<item name="android:visibility">gone</item>
+</style>
+<style name="Liq8MilkVisible" parent="com.maxmpz.audioplayer:style/TopMilk">
+<item name="com.maxmpz.audioplayer:aaBgColor">?attr/liq_bg_base</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">?attr/liq_blur_intensity</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">?attr/liq_blur_saturation</item>
+</style>
+<style name="Liq8_backgroundmode_0" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkVisible</item>
+<item name="android:windowBackground">@android:color/transparent</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_1" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">?attr/liq_bg_base</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_2" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">@drawable/p8_bg_linear</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_3" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">@drawable/p8_bg_radial</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_4" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">@drawable/p8_bg_dual</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_5" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">@drawable/p8_bg_multi</item>
+<item name="android:windowShowWallpaper">false</item>
+</style>
+<style name="Liq8_backgroundmode_6" parent="">
+<item name="com.maxmpz.audioplayer:TopMilk">@style/Liq8MilkHidden</item>
+<item name="android:windowBackground">?attr/liq_bg_trans</item>
+<item name="android:windowShowWallpaper">true</item>
+</style>
+<style name="Liq8_gradientstrength_0" parent="">
+<item name="liq_bg_dim">#e6000000</item>
+</style>
+<style name="Liq8_gradientstrength_1" parent="">
+<item name="liq_bg_dim">#cc000000</item>
+</style>
+<style name="Liq8_gradientstrength_2" parent="">
+<item name="liq_bg_dim">#b3000000</item>
+</style>
+<style name="Liq8_gradientstrength_3" parent="">
+<item name="liq_bg_dim">#99000000</item>
+</style>
+<style name="Liq8_gradientstrength_4" parent="">
+<item name="liq_bg_dim">#80000000</item>
+</style>
+<style name="Liq8_gradientstrength_5" parent="">
+<item name="liq_bg_dim">#66000000</item>
+</style>
+<style name="Liq8_gradientstrength_6" parent="">
+<item name="liq_bg_dim">#4d000000</item>
+</style>
+<style name="Liq8_gradientangle_0" parent="">
+<item name="liq_bg_angle">180</item>
+</style>
+<style name="Liq8_gradientangle_1" parent="">
+<item name="liq_bg_angle">225</item>
+</style>
+<style name="Liq8_gradientangle_2" parent="">
+<item name="liq_bg_angle">270</item>
+</style>
+<style name="Liq8_gradientangle_3" parent="">
+<item name="liq_bg_angle">315</item>
+</style>
+<style name="Liq8_gradientangle_4" parent="">
+<item name="liq_bg_angle">0</item>
+</style>
+<style name="Liq8_gradientangle_5" parent="">
+<item name="liq_bg_angle">45</item>
+</style>
+<style name="Liq8_gradientangle_6" parent="">
+<item name="liq_bg_angle">90</item>
+</style>
+<style name="Liq8_gradientangle_7" parent="">
+<item name="liq_bg_angle">135</item>
+</style>
+<style name="Liq8_gradientangle_8" parent="">
+<item name="liq_bg_angle">180</item>
+</style>
+<style name="Liq8_wallpaperopacity_0" parent="">
+<item name="liq_bg_trans">#00000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_1" parent="">
+<item name="liq_bg_trans">#1a000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_2" parent="">
+<item name="liq_bg_trans">#33000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_3" parent="">
+<item name="liq_bg_trans">#4d000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_4" parent="">
+<item name="liq_bg_trans">#66000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_5" parent="">
+<item name="liq_bg_trans">#7f000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_6" parent="">
+<item name="liq_bg_trans">#99000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_7" parent="">
+<item name="liq_bg_trans">#b3000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_8" parent="">
+<item name="liq_bg_trans">#cc000000</item>
+</style>
+<style name="Liq8_wallpaperopacity_9" parent="">
+<item name="liq_bg_trans">#e5000000</item>
+</style>
+<style name="Liq8_libraryblur_0" parent="">
+<item name="liq_library_blur_mode">5</item>
+</style>
+<style name="Liq8_libraryblur_1" parent="">
+<item name="liq_library_blur_mode">7</item>
+</style>
+<style name="Liq8_blurintensity_0" parent="">
+<item name="liq_blur_intensity">0</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0</item>
+</style>
+<style name="Liq8_blurintensity_1" parent="">
+<item name="liq_blur_intensity">0.25</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.25</item>
+</style>
+<style name="Liq8_blurintensity_2" parent="">
+<item name="liq_blur_intensity">0.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.5</item>
+</style>
+<style name="Liq8_blurintensity_3" parent="">
+<item name="liq_blur_intensity">0.75</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.75</item>
+</style>
+<style name="Liq8_blurintensity_4" parent="">
+<item name="liq_blur_intensity">1</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1</item>
+</style>
+<style name="Liq8_blurintensity_5" parent="">
+<item name="liq_blur_intensity">1.25</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1.25</item>
+</style>
+<style name="Liq8_blurintensity_6" parent="">
+<item name="liq_blur_intensity">1.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">1.5</item>
+</style>
+<style name="Liq8_blurintensity_7" parent="">
+<item name="liq_blur_intensity">2</item>
+<item name="com.maxmpz.audioplayer:aaBlurIntensity">2</item>
+</style>
+<style name="Liq8_blursaturation_0" parent="">
+<item name="liq_blur_saturation">0</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0</item>
+</style>
+<style name="Liq8_blursaturation_1" parent="">
+<item name="liq_blur_saturation">0.25</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0.25</item>
+</style>
+<style name="Liq8_blursaturation_2" parent="">
+<item name="liq_blur_saturation">0.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0.5</item>
+</style>
+<style name="Liq8_blursaturation_3" parent="">
+<item name="liq_blur_saturation">0.75</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">0.75</item>
+</style>
+<style name="Liq8_blursaturation_4" parent="">
+<item name="liq_blur_saturation">1</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1</item>
+</style>
+<style name="Liq8_blursaturation_5" parent="">
+<item name="liq_blur_saturation">1.25</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.25</item>
+</style>
+<style name="Liq8_blursaturation_6" parent="">
+<item name="liq_blur_saturation">1.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
+</style>
+<style name="Liq8_blursaturation_7" parent="">
+<item name="liq_blur_saturation">1.75</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.75</item>
+</style>
+<style name="Liq8_blursaturation_8" parent="">
+<item name="liq_blur_saturation">2</item>
+<item name="com.maxmpz.audioplayer:aaBlurSaturation">2</item>
+</style>
+<style name="Liq8_bluroverlay_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">0</item>
+</style>
+<style name="Liq8_bluroverlay_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurPinLight">.9</item>
+</style>
+<style name="Liq8_bluropacity_0" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.4</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.4</item>
+</style>
+<style name="Liq8_bluropacity_1" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.5</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.5</item>
+</style>
+<style name="Liq8_bluropacity_2" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.6</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.6</item>
+</style>
+<style name="Liq8_bluropacity_3" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.7</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.7</item>
+</style>
+<style name="Liq8_bluropacity_4" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.8</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.8</item>
+</style>
+<style name="Liq8_bluropacity_5" parent="">
+<item name="com.maxmpz.audioplayer:aaBlurDarken">0.9</item>
+<item name="com.maxmpz.audioplayer:aaBlurLighten">0.9</item>
+</style>
+<style name="Liq8List2" parent="com.maxmpz.audioplayer:style/Alt2_ListSubstyle">
+<item name="com.maxmpz.audioplayer:aaMaxXRotation">?attr/liq_art_x</item>
+<item name="com.maxmpz.audioplayer:aaMaxYRotation">?attr/liq_art_rotation_y</item>
+<item name="com.maxmpz.audioplayer:aaMaxZRotation">?attr/liq_art_rotation_z</item>
+<item name="com.maxmpz.audioplayer:aaMaxScale">?attr/liq_art_transition_scale</item>
+<item name="com.maxmpz.audioplayer:aaPosAnimTime">?attr/liq_art_pos_time</item>
+</style>
+<style name="Liq8_arttransition_0" parent="">
+<item name="liq_art_x">0</item>
+<item name="liq_art_rotation_y">-2</item>
+<item name="liq_art_rotation_z">0</item>
+<item name="liq_art_transition_scale">1</item>
+<item name="liq_art_pos_time">550</item>
+</style>
+<style name="Liq8_arttransition_1" parent="">
+<item name="liq_art_x">0</item>
+<item name="liq_art_rotation_y">0</item>
+<item name="liq_art_rotation_z">0</item>
+<item name="liq_art_transition_scale">.97</item>
+<item name="liq_art_pos_time">350</item>
+</style>
+<style name="Liq8_arttransition_2" parent="">
+<item name="liq_art_x">0</item>
+<item name="liq_art_rotation_y">-12</item>
+<item name="liq_art_rotation_z">-6</item>
+<item name="liq_art_transition_scale">.92</item>
+<item name="liq_art_pos_time">500</item>
+</style>
+<style name="Liq8_arttransition_3" parent="">
+<item name="liq_art_x">-8</item>
+<item name="liq_art_rotation_y">-20</item>
+<item name="liq_art_rotation_z">0</item>
+<item name="liq_art_transition_scale">.95</item>
+<item name="liq_art_pos_time">500</item>
+</style>
+<style name="Liq8_arttransition_4" parent="">
+<item name="liq_art_x">0</item>
+<item name="liq_art_rotation_y">-48</item>
+<item name="liq_art_rotation_z">0</item>
+<item name="liq_art_transition_scale">.90</item>
+<item name="liq_art_pos_time">600</item>
+</style>
+<style name="Liq8_arttransition_5" parent="">
+<item name="liq_art_x">8</item>
+<item name="liq_art_rotation_y">-10</item>
+<item name="liq_art_rotation_z">7</item>
+<item name="liq_art_transition_scale">.92</item>
+<item name="liq_art_pos_time">650</item>
+</style>
+<style name="Liq8AltArt" parent="com.maxmpz.audioplayer:style/Alt2_ItemTrackAAImage_scene_aa">
+<item name="com.maxmpz.audioplayer:scale">?attr/liq_art_scale</item>
+</style>
+<style name="Liq8AltTitle" parent="com.maxmpz.audioplayer:style/Alt2_ItemTrackTitle_scene_aa">
+<item name="com.maxmpz.audioplayer:scale">?attr/liq_title_scale</item>
+<item name="com.maxmpz.audioplayer:layout_compensateScale">?attr/liq_title_scale</item>
+<item name="android:textColor">?attr/liq_title_ink</item>
+<item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+</style>
+<style name="Liq8AltLine" parent="com.maxmpz.audioplayer:style/Alt2_ItemTrackLine2_scene_aa">
+<item name="com.maxmpz.audioplayer:scale">?attr/liq_line_scale</item>
+<item name="com.maxmpz.audioplayer:layout_compensateScale">?attr/liq_line_scale</item>
+<item name="android:textColor">?attr/liq_line_ink</item>
+<item name="com.maxmpz.audioplayer:lineBackground">#00000000</item>
+</style>
+<style name="Liq8AltMenu" parent="com.maxmpz.audioplayer:style/Alt2_ItemTrackMenu_scene_aa">
+<item name="android:background">?attr/liq_menu_bg</item>
+<item name="android:visibility">?attr/liq_menu_vis</item>
+</style>
+<style name="Liq8AltLyrics" parent="com.maxmpz.audioplayer:style/Alt2_ItemTrackLyrics_scene_aa">
+<item name="android:background">?attr/liq_menu_bg</item>
+<item name="android:visibility">?attr/liq_lyrics_vis</item>
+</style>
+<style name="Liq8_layout_0" parent="">
+<item name="liq_layout_liststyle">@style/Liq6List</item>
+<item name="com.maxmpz.audioplayer:TopAABounds">@com.maxmpz.audioplayer:style/Alt_TopAABounds</item>
+<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/LiqRefArt</item>
+<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/RefItemTrackTitle_scene_aa</item>
+<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/RefItemTrackLine2_scene_aa</item>
+<item name="liq_menu_scene">@style/RefItemTrackMenu_scene_aa</item>
+<item name="liq_lyrics_scene">@style/RefItemTrackLyrics_scene_aa</item>
+</style>
+<style name="Liq8_layout_1" parent="">
+<item name="liq_layout_liststyle">@style/Liq8List2</item>
+<item name="com.maxmpz.audioplayer:TopAABounds">@com.maxmpz.audioplayer:style/Alt2_TopAABounds</item>
+<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Liq8AltArt</item>
+<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Liq8AltTitle</item>
+<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Liq8AltLine</item>
+<item name="liq_menu_scene">@style/Liq8AltMenu</item>
+<item name="liq_lyrics_scene">@style/Liq8AltLyrics</item>
+</style>
+<style name="Liq8_menubuttons_0" parent="">
+<item name="liq_menu_vis">2</item>
+<item name="liq_lyrics_vis">2</item>
+</style>
+<style name="Liq8_menubuttons_1" parent="">
+<item name="liq_menu_vis">0</item>
+<item name="liq_lyrics_vis">2</item>
+</style>
+<style name="Liq8_menubuttons_2" parent="">
+<item name="liq_menu_vis">2</item>
+<item name="liq_lyrics_vis">0</item>
+</style>
+<style name="Liq8_menubuttons_3" parent="">
+<item name="liq_menu_vis">0</item>
+<item name="liq_lyrics_vis">0</item>
+</style>
+<style name="Liq8_rating_0" parent="">
+<item name="liq_like_vis">2</item>
+</style>
+<style name="Liq8_rating_1" parent="">
+<item name="liq_like_vis">0</item>
+</style>
+<style name="Liq8_ratingstyle_0" parent="">
+<item name="liq_rating_start">#22FFFFFF</item>
+<item name="liq_rating_end">#0AFFFFFF</item>
+<item name="com.maxmpz.audioplayer:alt_ratingbar_bg">@drawable/p8_rating</item>
+<item name="com.maxmpz.audioplayer:colorRating">#FFF5F5F5</item>
+</style>
+<style name="Liq8_ratingstyle_1" parent="">
+<item name="liq_rating_start">?attr/liq_accent_start</item>
+<item name="liq_rating_end">?attr/liq_accent_end</item>
+<item name="com.maxmpz.audioplayer:alt_ratingbar_bg">@drawable/p8_rating</item>
+<item name="com.maxmpz.audioplayer:colorRating">#FF17191E</item>
+</style>
+<style name="Liq8_ratingstyle_2" parent="">
+<item name="liq_rating_start">#18FFFFFF</item>
+<item name="liq_rating_end">#18FFFFFF</item>
+<item name="com.maxmpz.audioplayer:alt_ratingbar_bg">@drawable/p8_rating</item>
+<item name="com.maxmpz.audioplayer:colorRating">#FFF5F5F5</item>
+</style>
+<style name="Liq8MetaHidden" parent="RefTopMetaInfoLayout">
+<item name="android:visibility">gone</item>
+</style>
+<style name="Liq8Stars" parent="com.maxmpz.audioplayer:style/ItemRatingBar_scene_aa">
+<item name="android:visibility">visible</item>
+<item name="com.maxmpz.audioplayer:lineBackground">@drawable/p8_rating</item>
+<item name="com.maxmpz.audioplayer:drawableTint">?com.maxmpz.audioplayer:attr/colorRating</item>
+</style>
+<style name="Liq8_element_0" parent="">
+<item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/RefTopMetaInfoLayout</item>
+<item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@com.maxmpz.audioplayer:style/ItemRatingBar_scene_aa_menu</item>
+</style>
+<style name="Liq8_element_1" parent="">
+<item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Liq8MetaHidden</item>
+<item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@style/Liq8Stars</item>
+</style>
+<style name="Liq8_libmaterial_0" parent="">
+<item name="liq_lib_fill1">#26FFFFFF</item>
+<item name="liq_lib_fill2">#0DFFFFFF</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_1" parent="">
+<item name="liq_lib_fill1">?attr/liq_accent_start</item>
+<item name="liq_lib_fill2">?attr/liq_accent_end</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_2" parent="">
+<item name="liq_lib_fill1">#88AAC8EF</item>
+<item name="liq_lib_fill2">#508870BD</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_3" parent="">
+<item name="liq_lib_fill1">#5584BFA5</item>
+<item name="liq_lib_fill2">#145CB2A6</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_4" parent="">
+<item name="liq_lib_fill1">#20FFFFFF</item>
+<item name="liq_lib_fill2">#00000000</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_5" parent="">
+<item name="liq_lib_fill1">#FF30343B</item>
+<item name="liq_lib_fill2">#FF171A20</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_6" parent="">
+<item name="liq_lib_fill1">#00000000</item>
+<item name="liq_lib_fill2">#00000000</item>
+<item name="liq_lib_stroke">#80FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_7" parent="">
+<item name="liq_lib_fill1">#38FFFFFF</item>
+<item name="liq_lib_fill2">#16FFFFFF</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_8" parent="">
+<item name="liq_lib_fill1">#FF272A31</item>
+<item name="liq_lib_fill2">#FF15171C</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_9" parent="">
+<item name="liq_lib_fill1">#FFDFE2E9</item>
+<item name="liq_lib_fill2">#FFABB2BF</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_10" parent="">
+<item name="liq_lib_fill1">#FF354566</item>
+<item name="liq_lib_fill2">#FF191D2D</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_11" parent="">
+<item name="liq_lib_fill1">#FFC7DDF8</item>
+<item name="liq_lib_fill2">#FFC2B3DD</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_12" parent="">
+<item name="liq_lib_fill1">#FF3A344E</item>
+<item name="liq_lib_fill2">#FF18283C</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_13" parent="">
+<item name="liq_lib_fill1">#FFD2C8F6</item>
+<item name="liq_lib_fill2">#FFC0E5F2</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_14" parent="">
+<item name="liq_lib_fill1">#FF223C36</item>
+<item name="liq_lib_fill2">#FF111F22</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_libmaterial_15" parent="">
+<item name="liq_lib_fill1">#FFD7E9DE</item>
+<item name="liq_lib_fill2">#FFB9D2D3</item>
+<item name="liq_lib_stroke">#28FFFFFF</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+</style>
+<style name="Liq8_font_0" parent="">
+<item name="liq_font">sans-serif</item>
+</style>
+<style name="Liq8_font_1" parent="">
+<item name="liq_font">sans-serif-thin</item>
+</style>
+<style name="Liq8_font_2" parent="">
+<item name="liq_font">sans-serif-light</item>
+</style>
+<style name="Liq8_font_3" parent="">
+<item name="liq_font">sans-serif-medium</item>
+</style>
+<style name="Liq8_font_4" parent="">
+<item name="liq_font">sans-serif-condensed</item>
+</style>
+<style name="Liq8_font_5" parent="">
+<item name="liq_font">sans-serif-condensed-light</item>
+</style>
+<style name="Liq8_font_6" parent="">
+<item name="liq_font">sans-serif-black</item>
+</style>
+<style name="Liq8_font_7" parent="">
+<item name="liq_font">serif</item>
+</style>
+<style name="Liq8_font_8" parent="">
+<item name="liq_font">monospace</item>
+</style>
+<style name="Liq8_font_9" parent="">
+<item name="liq_font">casual</item>
+</style>
+<style name="Liq8_font_10" parent="">
+<item name="liq_font">cursive</item>
+</style>
+<style name="Liq8_font_11" parent="">
+<item name="liq_font">@font/p8_inter</item>
+</style>
+<style name="Liq8_font_12" parent="">
+<item name="liq_font">@font/p8_manrope</item>
+</style>
+<style name="Liq8_font_13" parent="">
+<item name="liq_font">@font/p8_nunito</item>
+</style>
+<style name="Liq8_font_14" parent="">
+<item name="liq_font">@font/p8_montserrat</item>
+</style>
+<style name="Liq8_font_15" parent="">
+<item name="liq_font">@font/p8_raleway</item>
+</style>
+<style name="Liq8_font_16" parent="">
+<item name="liq_font">@font/p8_rubik</item>
+</style>
+<style name="Liq8_font_17" parent="">
+<item name="liq_font">@font/p8_oswald</item>
+</style>
+<style name="Liq8_font_18" parent="">
+<item name="liq_font">@font/p8_urbanist</item>
+</style>
+<style name="Liq8_font_19" parent="">
+<item name="liq_font">@font/p8_poppins</item>
+</style>
+<style name="Liq8_font_20" parent="">
+<item name="liq_font">@font/p8_outfit</item>
+</style>
+<style name="Liq8_font_21" parent="">
+<item name="liq_font">@font/p8_jost</item>
+</style>
+<style name="Liq8_font_22" parent="">
+<item name="liq_font">@font/p8_barlow</item>
+</style>
+<style name="Liq8_font_23" parent="">
+<item name="liq_font">@font/p8_cabin</item>
+</style>
+<style name="Liq8_font_24" parent="">
+<item name="liq_font">@font/p8_quicksand</item>
+</style>
+<style name="Liq8_font_25" parent="">
+<item name="liq_font">@font/p8_karla</item>
+</style>
+<style name="Liq8_font_26" parent="">
+<item name="liq_font">@font/p8_worksans</item>
+</style>
+<style name="Liq8_font_27" parent="">
+<item name="liq_font">@font/p8_spacegrotesk</item>
+</style>
+<style name="Liq8_font_28" parent="">
+<item name="liq_font">@font/p8_dmsans</item>
+</style>
+<style name="Liq8_font_29" parent="">
+<item name="liq_font">@font/p8_lexend</item>
+</style>
+<style name="Liq8_font_30" parent="">
+<item name="liq_font">@font/p8_comfortaa</item>
+</style>
+<style name="Liq8_font_31" parent="">
+<item name="liq_font">@font/p8_merriweather</item>
+</style>
+<style name="Liq8_lyricsfont_0" parent="">
+<item name="liq_lyrics_font">?attr/liq_font</item>
+</style>
+<style name="Liq8_lyricsfont_1" parent="">
+<item name="liq_lyrics_font">sans-serif</item>
+</style>
+<style name="Liq8_lyricsfont_2" parent="">
+<item name="liq_lyrics_font">sans-serif-thin</item>
+</style>
+<style name="Liq8_lyricsfont_3" parent="">
+<item name="liq_lyrics_font">sans-serif-light</item>
+</style>
+<style name="Liq8_lyricsfont_4" parent="">
+<item name="liq_lyrics_font">sans-serif-medium</item>
+</style>
+<style name="Liq8_lyricsfont_5" parent="">
+<item name="liq_lyrics_font">sans-serif-condensed</item>
+</style>
+<style name="Liq8_lyricsfont_6" parent="">
+<item name="liq_lyrics_font">sans-serif-condensed-light</item>
+</style>
+<style name="Liq8_lyricsfont_7" parent="">
+<item name="liq_lyrics_font">sans-serif-black</item>
+</style>
+<style name="Liq8_lyricsfont_8" parent="">
+<item name="liq_lyrics_font">serif</item>
+</style>
+<style name="Liq8_lyricsfont_9" parent="">
+<item name="liq_lyrics_font">monospace</item>
+</style>
+<style name="Liq8_lyricsfont_10" parent="">
+<item name="liq_lyrics_font">casual</item>
+</style>
+<style name="Liq8_lyricsfont_11" parent="">
+<item name="liq_lyrics_font">cursive</item>
+</style>
+<style name="Liq8_lyricsfont_12" parent="">
+<item name="liq_lyrics_font">@font/p8_inter</item>
+</style>
+<style name="Liq8_lyricsfont_13" parent="">
+<item name="liq_lyrics_font">@font/p8_manrope</item>
+</style>
+<style name="Liq8_lyricsfont_14" parent="">
+<item name="liq_lyrics_font">@font/p8_nunito</item>
+</style>
+<style name="Liq8_lyricsfont_15" parent="">
+<item name="liq_lyrics_font">@font/p8_montserrat</item>
+</style>
+<style name="Liq8_lyricsfont_16" parent="">
+<item name="liq_lyrics_font">@font/p8_raleway</item>
+</style>
+<style name="Liq8_lyricsfont_17" parent="">
+<item name="liq_lyrics_font">@font/p8_rubik</item>
+</style>
+<style name="Liq8_lyricsfont_18" parent="">
+<item name="liq_lyrics_font">@font/p8_oswald</item>
+</style>
+<style name="Liq8_lyricsfont_19" parent="">
+<item name="liq_lyrics_font">@font/p8_urbanist</item>
+</style>
+<style name="Liq8_lyricsfont_20" parent="">
+<item name="liq_lyrics_font">@font/p8_poppins</item>
+</style>
+<style name="Liq8_lyricsfont_21" parent="">
+<item name="liq_lyrics_font">@font/p8_outfit</item>
+</style>
+<style name="Liq8_lyricsfont_22" parent="">
+<item name="liq_lyrics_font">@font/p8_jost</item>
+</style>
+<style name="Liq8_lyricsfont_23" parent="">
+<item name="liq_lyrics_font">@font/p8_barlow</item>
+</style>
+<style name="Liq8_lyricsfont_24" parent="">
+<item name="liq_lyrics_font">@font/p8_cabin</item>
+</style>
+<style name="Liq8_lyricsfont_25" parent="">
+<item name="liq_lyrics_font">@font/p8_quicksand</item>
+</style>
+<style name="Liq8_lyricsfont_26" parent="">
+<item name="liq_lyrics_font">@font/p8_karla</item>
+</style>
+<style name="Liq8_lyricsfont_27" parent="">
+<item name="liq_lyrics_font">@font/p8_worksans</item>
+</style>
+<style name="Liq8_lyricsfont_28" parent="">
+<item name="liq_lyrics_font">@font/p8_spacegrotesk</item>
+</style>
+<style name="Liq8_lyricsfont_29" parent="">
+<item name="liq_lyrics_font">@font/p8_dmsans</item>
+</style>
+<style name="Liq8_lyricsfont_30" parent="">
+<item name="liq_lyrics_font">@font/p8_lexend</item>
+</style>
+<style name="Liq8_lyricsfont_31" parent="">
+<item name="liq_lyrics_font">@font/p8_comfortaa</item>
+</style>
+<style name="Liq8_lyricsfont_32" parent="">
+<item name="liq_lyrics_font">@font/p8_merriweather</item>
+</style>
+<style name="Liq8_fontsize_0" parent="">
+<item name="liq_title_text_size">13.5sp</item>
+<item name="liq_line_text_size">10.5sp</item>
+<item name="liq_lyrics_text_size">16.5sp</item>
+</style>
+<style name="Liq8_fontsize_1" parent="">
+<item name="liq_title_text_size">14.4sp</item>
+<item name="liq_line_text_size">11.2sp</item>
+<item name="liq_lyrics_text_size">17.6sp</item>
+</style>
+<style name="Liq8_fontsize_2" parent="">
+<item name="liq_title_text_size">15.3sp</item>
+<item name="liq_line_text_size">11.9sp</item>
+<item name="liq_lyrics_text_size">18.7sp</item>
+</style>
+<style name="Liq8_fontsize_3" parent="">
+<item name="liq_title_text_size">16.2sp</item>
+<item name="liq_line_text_size">12.6sp</item>
+<item name="liq_lyrics_text_size">19.8sp</item>
+</style>
+<style name="Liq8_fontsize_4" parent="">
+<item name="liq_title_text_size">17.1sp</item>
+<item name="liq_line_text_size">13.3sp</item>
+<item name="liq_lyrics_text_size">20.9sp</item>
+</style>
+<style name="Liq8_fontsize_5" parent="">
+<item name="liq_title_text_size">18.0sp</item>
+<item name="liq_line_text_size">14.0sp</item>
+<item name="liq_lyrics_text_size">22.0sp</item>
+</style>
+<style name="Liq8_fontsize_6" parent="">
+<item name="liq_title_text_size">18.9sp</item>
+<item name="liq_line_text_size">14.7sp</item>
+<item name="liq_lyrics_text_size">23.1sp</item>
+</style>
+<style name="Liq8_fontsize_7" parent="">
+<item name="liq_title_text_size">19.8sp</item>
+<item name="liq_line_text_size">15.4sp</item>
+<item name="liq_lyrics_text_size">24.2sp</item>
+</style>
+<style name="Liq8_fontsize_8" parent="">
+<item name="liq_title_text_size">20.7sp</item>
+<item name="liq_line_text_size">16.1sp</item>
+<item name="liq_lyrics_text_size">25.3sp</item>
+</style>
+<style name="Liq8_fontsize_9" parent="">
+<item name="liq_title_text_size">21.6sp</item>
+<item name="liq_line_text_size">16.8sp</item>
+<item name="liq_lyrics_text_size">26.4sp</item>
+</style>
+<style name="Liq8_fontsize_10" parent="">
+<item name="liq_title_text_size">22.5sp</item>
+<item name="liq_line_text_size">17.5sp</item>
+<item name="liq_lyrics_text_size">27.5sp</item>
+</style>
+<style name="Liq8ItemMiniplayerTitle_Text" parent="com.maxmpz.audioplayer:style/ItemMiniplayerTitle_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
+</style>
+<style name="Liq8ItemMiniplayerLine2_Text" parent="com.maxmpz.audioplayer:style/ItemMiniplayerLine2_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
+</style>
+<style name="Liq8ItemGenericTitle_Text" parent="com.maxmpz.audioplayer:style/ItemGenericTitle_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
+</style>
+<style name="Liq8ItemGenericLine2_Text" parent="com.maxmpz.audioplayer:style/ItemGenericLine2_Text">
+<item name="android:fontFamily">?attr/liq_font</item>
 </style>
 </resources>

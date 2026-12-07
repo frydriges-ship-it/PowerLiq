@@ -3,25 +3,28 @@
 <skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" forceGlobalOptions="false" allowNewPadding="true">
 <page name="@string/p6_personal" summary="@string/p6_personal_desc" icon="@drawable/preview_page_background" iconTint="none">
 <category name="@string/p7_playerscreen">
-<multiSwitch key="p7_menubuttons" name="@string/p7_menubuttons" defaultValue="@style/Liq7_menubuttons_3">
-<option name="@string/p7_menubuttons_v0" overlapStyle="@style/Liq7_menubuttons_0"/>
-<option name="@string/p7_menubuttons_v1" overlapStyle="@style/Liq7_menubuttons_1"/>
-<option name="@string/p7_menubuttons_v2" overlapStyle="@style/Liq7_menubuttons_2"/>
-<option name="@string/p7_menubuttons_v3" overlapStyle="@style/Liq7_menubuttons_3"/>
+<multiSwitch key="p8_layout" name="@string/p8_layout" defaultValue="@style/Liq8_layout_0">
+<option name="@string/p8_layout_v0" overlapStyle="@style/Liq8_layout_0"/>
+<option name="@string/p8_layout_v1" overlapStyle="@style/Liq8_layout_1"/>
 </multiSwitch>
-<multiSwitch key="p7_rating" name="@string/p7_rating" defaultValue="@style/Liq7_rating_0">
-<option name="@string/p7_rating_v0" overlapStyle="@style/Liq7_rating_0"/>
-<option name="@string/p7_rating_v1" overlapStyle="@style/Liq7_rating_1"/>
+<multiSwitch key="p8_element" name="@string/p8_element" defaultValue="@style/Liq8_element_0">
+<option name="@string/p8_element_v0" overlapStyle="@style/Liq8_element_0"/>
+<option name="@string/p8_element_v1" overlapStyle="@style/Liq8_element_1"/>
 </multiSwitch>
-<multiSwitch key="p6_aux" name="@string/p6_aux" defaultValue="@style/Liq6_aux_0">
-<option name="@string/p6_aux_label_0" overlapStyle="@style/Liq6_aux_0"/>
-<option name="@string/p6_aux_label_1" overlapStyle="@style/Liq6_aux_1"/>
-<option name="@string/p6_aux_label_2" overlapStyle="@style/Liq6_aux_2"/>
+<multiSwitch key="p8_menubuttons" name="@string/p8_menubuttons" defaultValue="@style/Liq8_menubuttons_3">
+<option name="@string/p8_menubuttons_v0" overlapStyle="@style/Liq8_menubuttons_0"/>
+<option name="@string/p8_menubuttons_v1" overlapStyle="@style/Liq8_menubuttons_1"/>
+<option name="@string/p8_menubuttons_v2" overlapStyle="@style/Liq8_menubuttons_2"/>
+<option name="@string/p8_menubuttons_v3" overlapStyle="@style/Liq8_menubuttons_3"/>
 </multiSwitch>
-<multiSwitch key="p6_menubg" name="@string/cfg_menubg" defaultValue="@style/LiqCfg_menubg_0">
-<option name="@string/cfg_menubg_0" overlapStyle="@style/LiqCfg_menubg_0"/>
-<option name="@string/cfg_menubg_1" overlapStyle="@style/LiqCfg_menubg_1"/>
-<option name="@string/cfg_menubg_2" overlapStyle="@style/LiqCfg_menubg_2"/>
+<multiSwitch key="p8_rating" name="@string/p8_rating" defaultValue="@style/Liq8_rating_0">
+<option name="@string/p8_rating_v0" overlapStyle="@style/Liq8_rating_0"/>
+<option name="@string/p8_rating_v1" overlapStyle="@style/Liq8_rating_1"/>
+</multiSwitch>
+<multiSwitch key="p8_ratingstyle" name="@string/p8_ratingstyle" defaultValue="@style/Liq8_ratingstyle_0">
+<option name="@string/p8_ratingstyle_v0" overlapStyle="@style/Liq8_ratingstyle_0"/>
+<option name="@string/p8_ratingstyle_v1" overlapStyle="@style/Liq8_ratingstyle_1"/>
+<option name="@string/p8_ratingstyle_v2" overlapStyle="@style/Liq8_ratingstyle_2"/>
 </multiSwitch>
 </category>
 <category name="@string/p6_app">
@@ -127,48 +130,110 @@
 <option name="@string/p7_dynamicbg_v3" overlapStyle="@style/Liq7_dynamicbg_3"/>
 </multiSwitch>
 </category>
+<category name="@string/p8_gradient">
+<multiSwitch key="p8_backgroundmode" name="@string/p8_backgroundmode" defaultValue="@style/Liq8_backgroundmode_0">
+<option name="@string/p8_backgroundmode_v0" overlapStyle="@style/Liq8_backgroundmode_0"/>
+<option name="@string/p8_backgroundmode_v1" overlapStyle="@style/Liq8_backgroundmode_1"/>
+<option name="@string/p8_backgroundmode_v2" overlapStyle="@style/Liq8_backgroundmode_2" icon="@drawable/p8_bg_preview_linear" iconTint="none"/>
+<option name="@string/p8_backgroundmode_v3" overlapStyle="@style/Liq8_backgroundmode_3" icon="@drawable/p8_bg_preview_radial" iconTint="none"/>
+<option name="@string/p8_backgroundmode_v4" overlapStyle="@style/Liq8_backgroundmode_4" icon="@drawable/p8_bg_preview_dual" iconTint="none"/>
+<option name="@string/p8_backgroundmode_v5" overlapStyle="@style/Liq8_backgroundmode_5" icon="@drawable/p8_bg_preview_multi" iconTint="none"/>
+<option name="@string/p8_backgroundmode_v6" overlapStyle="@style/Liq8_backgroundmode_6"/>
+</multiSwitch>
+<seekbarOptions key="p8_gradientstrength" name="@string/p8_gradientstrength" defaultValue="@style/Liq8_gradientstrength_4" summary="%s" leftLabel="10%" rightLabel="70%">
+<option name="@string/p8_gradientstrength_v0" overlapStyle="@style/Liq8_gradientstrength_0"/>
+<option name="@string/p8_gradientstrength_v1" overlapStyle="@style/Liq8_gradientstrength_1"/>
+<option name="@string/p8_gradientstrength_v2" overlapStyle="@style/Liq8_gradientstrength_2"/>
+<option name="@string/p8_gradientstrength_v3" overlapStyle="@style/Liq8_gradientstrength_3"/>
+<option name="@string/p8_gradientstrength_v4" overlapStyle="@style/Liq8_gradientstrength_4"/>
+<option name="@string/p8_gradientstrength_v5" overlapStyle="@style/Liq8_gradientstrength_5"/>
+<option name="@string/p8_gradientstrength_v6" overlapStyle="@style/Liq8_gradientstrength_6"/>
+</seekbarOptions>
+<seekbarOptions key="p8_gradientangle" name="@string/p8_gradientangle" defaultValue="@style/Liq8_gradientangle_6" summary="%s" leftLabel="-180°" rightLabel="180°">
+<option name="@string/p8_gradientangle_v0" overlapStyle="@style/Liq8_gradientangle_0"/>
+<option name="@string/p8_gradientangle_v1" overlapStyle="@style/Liq8_gradientangle_1"/>
+<option name="@string/p8_gradientangle_v2" overlapStyle="@style/Liq8_gradientangle_2"/>
+<option name="@string/p8_gradientangle_v3" overlapStyle="@style/Liq8_gradientangle_3"/>
+<option name="@string/p8_gradientangle_v4" overlapStyle="@style/Liq8_gradientangle_4"/>
+<option name="@string/p8_gradientangle_v5" overlapStyle="@style/Liq8_gradientangle_5"/>
+<option name="@string/p8_gradientangle_v6" overlapStyle="@style/Liq8_gradientangle_6"/>
+<option name="@string/p8_gradientangle_v7" overlapStyle="@style/Liq8_gradientangle_7"/>
+<option name="@string/p8_gradientangle_v8" overlapStyle="@style/Liq8_gradientangle_8"/>
+</seekbarOptions>
+</category>
 <category name="@string/p6_blur">
-<seekbarOptions key="p6_blurintensity" name="@string/cfg_blurintensity" defaultValue="@style/LiqCfg_blurintensity_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0.5" overlapStyle="@style/LiqCfg_blurintensity_0"/>
-<option name="0.75" overlapStyle="@style/LiqCfg_blurintensity_1"/>
-<option name="1" overlapStyle="@style/LiqCfg_blurintensity_2"/>
-<option name="1.25" overlapStyle="@style/LiqCfg_blurintensity_3"/>
-<option name="1.5" overlapStyle="@style/LiqCfg_blurintensity_4"/>
-<option name="1.75" overlapStyle="@style/LiqCfg_blurintensity_5"/>
-<option name="2" overlapStyle="@style/LiqCfg_blurintensity_6"/>
-<option name="2.5" overlapStyle="@style/LiqCfg_blurintensity_7"/>
+<multiSwitch key="p8_libraryblur" name="@string/p8_libraryblur" defaultValue="@style/Liq8_libraryblur_0">
+<option name="@string/p8_libraryblur_v0" overlapStyle="@style/Liq8_libraryblur_0"/>
+<option name="@string/p8_libraryblur_v1" overlapStyle="@style/Liq8_libraryblur_1"/>
+</multiSwitch>
+<multiSwitch key="p8_bluroverlay" name="@string/p8_bluroverlay" defaultValue="@style/Liq8_bluroverlay_1">
+<option name="@string/p8_bluroverlay_v0" overlapStyle="@style/Liq8_bluroverlay_0"/>
+<option name="@string/p8_bluroverlay_v1" overlapStyle="@style/Liq8_bluroverlay_1"/>
+</multiSwitch>
+<seekbarOptions key="p8_bluropacity" name="@string/p8_bluropacity" defaultValue="@style/Liq8_bluropacity_2" summary="%s" leftLabel="40%" rightLabel="90%">
+<option name="@string/p8_bluropacity_v0" overlapStyle="@style/Liq8_bluropacity_0"/>
+<option name="@string/p8_bluropacity_v1" overlapStyle="@style/Liq8_bluropacity_1"/>
+<option name="@string/p8_bluropacity_v2" overlapStyle="@style/Liq8_bluropacity_2"/>
+<option name="@string/p8_bluropacity_v3" overlapStyle="@style/Liq8_bluropacity_3"/>
+<option name="@string/p8_bluropacity_v4" overlapStyle="@style/Liq8_bluropacity_4"/>
+<option name="@string/p8_bluropacity_v5" overlapStyle="@style/Liq8_bluropacity_5"/>
 </seekbarOptions>
-<seekbarOptions key="p6_blursaturation" name="@string/cfg_blursaturation" defaultValue="@style/LiqCfg_blursaturation_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0" overlapStyle="@style/LiqCfg_blursaturation_0"/>
-<option name="0.5" overlapStyle="@style/LiqCfg_blursaturation_1"/>
-<option name="1" overlapStyle="@style/LiqCfg_blursaturation_2"/>
-<option name="1.25" overlapStyle="@style/LiqCfg_blursaturation_3"/>
-<option name="1.5" overlapStyle="@style/LiqCfg_blursaturation_4"/>
-<option name="2" overlapStyle="@style/LiqCfg_blursaturation_5"/>
-<option name="2.25" overlapStyle="@style/LiqCfg_blursaturation_6"/>
-<option name="2.5" overlapStyle="@style/LiqCfg_blursaturation_7"/>
+<seekbarOptions key="p8_blurintensity" name="@string/p8_blurintensity" defaultValue="@style/Liq8_blurintensity_4" summary="%s" leftLabel="0%" rightLabel="200%">
+<option name="@string/p8_blurintensity_v0" overlapStyle="@style/Liq8_blurintensity_0"/>
+<option name="@string/p8_blurintensity_v1" overlapStyle="@style/Liq8_blurintensity_1"/>
+<option name="@string/p8_blurintensity_v2" overlapStyle="@style/Liq8_blurintensity_2"/>
+<option name="@string/p8_blurintensity_v3" overlapStyle="@style/Liq8_blurintensity_3"/>
+<option name="@string/p8_blurintensity_v4" overlapStyle="@style/Liq8_blurintensity_4"/>
+<option name="@string/p8_blurintensity_v5" overlapStyle="@style/Liq8_blurintensity_5"/>
+<option name="@string/p8_blurintensity_v6" overlapStyle="@style/Liq8_blurintensity_6"/>
+<option name="@string/p8_blurintensity_v7" overlapStyle="@style/Liq8_blurintensity_7"/>
 </seekbarOptions>
-<seekbarOptions key="p6_blurdarken" name="@string/cfg_blurdarken" defaultValue="@style/LiqCfg_blurdarken_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
-<option name="0.25" overlapStyle="@style/LiqCfg_blurdarken_0"/>
-<option name="0.4" overlapStyle="@style/LiqCfg_blurdarken_1"/>
-<option name="0.55" overlapStyle="@style/LiqCfg_blurdarken_2"/>
-<option name="0.7" overlapStyle="@style/LiqCfg_blurdarken_3"/>
-<option name="0.85" overlapStyle="@style/LiqCfg_blurdarken_4"/>
-<option name="1" overlapStyle="@style/LiqCfg_blurdarken_5"/>
+<seekbarOptions key="p8_blursaturation" name="@string/p8_blursaturation" defaultValue="@style/Liq8_blursaturation_6" summary="%s" leftLabel="0%" rightLabel="200%">
+<option name="@string/p8_blursaturation_v0" overlapStyle="@style/Liq8_blursaturation_0"/>
+<option name="@string/p8_blursaturation_v1" overlapStyle="@style/Liq8_blursaturation_1"/>
+<option name="@string/p8_blursaturation_v2" overlapStyle="@style/Liq8_blursaturation_2"/>
+<option name="@string/p8_blursaturation_v3" overlapStyle="@style/Liq8_blursaturation_3"/>
+<option name="@string/p8_blursaturation_v4" overlapStyle="@style/Liq8_blursaturation_4"/>
+<option name="@string/p8_blursaturation_v5" overlapStyle="@style/Liq8_blursaturation_5"/>
+<option name="@string/p8_blursaturation_v6" overlapStyle="@style/Liq8_blursaturation_6"/>
+<option name="@string/p8_blursaturation_v7" overlapStyle="@style/Liq8_blursaturation_7"/>
+<option name="@string/p8_blursaturation_v8" overlapStyle="@style/Liq8_blursaturation_8"/>
+</seekbarOptions>
+</category>
+<category name="@string/p8_transparent">
+<seekbarOptions key="p8_wallpaperopacity" name="@string/p8_wallpaperopacity" defaultValue="@style/Liq8_wallpaperopacity_0" summary="%s" leftLabel="0%" rightLabel="90%">
+<option name="@string/p8_wallpaperopacity_v0" overlapStyle="@style/Liq8_wallpaperopacity_0"/>
+<option name="@string/p8_wallpaperopacity_v1" overlapStyle="@style/Liq8_wallpaperopacity_1"/>
+<option name="@string/p8_wallpaperopacity_v2" overlapStyle="@style/Liq8_wallpaperopacity_2"/>
+<option name="@string/p8_wallpaperopacity_v3" overlapStyle="@style/Liq8_wallpaperopacity_3"/>
+<option name="@string/p8_wallpaperopacity_v4" overlapStyle="@style/Liq8_wallpaperopacity_4"/>
+<option name="@string/p8_wallpaperopacity_v5" overlapStyle="@style/Liq8_wallpaperopacity_5"/>
+<option name="@string/p8_wallpaperopacity_v6" overlapStyle="@style/Liq8_wallpaperopacity_6"/>
+<option name="@string/p8_wallpaperopacity_v7" overlapStyle="@style/Liq8_wallpaperopacity_7"/>
+<option name="@string/p8_wallpaperopacity_v8" overlapStyle="@style/Liq8_wallpaperopacity_8"/>
+<option name="@string/p8_wallpaperopacity_v9" overlapStyle="@style/Liq8_wallpaperopacity_9"/>
 </seekbarOptions>
 </category>
 </page>
 <page name="@string/p6_library" summary="@string/p6_library_desc" icon="@drawable/preview_page_library" iconTint="none">
 <category name="@string/p7_libstyle">
-<multiSwitch key="p7_libmaterial" name="@string/p7_libmaterial" defaultValue="@style/Liq7_libmaterial_0">
-<option name="@string/p7_libmaterial_v0" overlapStyle="@style/Liq7_libmaterial_0" icon="@drawable/p7_libmat_0" iconTint="none"/>
-<option name="@string/p7_libmaterial_v1" overlapStyle="@style/Liq7_libmaterial_1" icon="@drawable/p7_libmat_1" iconTint="none"/>
-<option name="@string/p7_libmaterial_v2" overlapStyle="@style/Liq7_libmaterial_2" icon="@drawable/p7_libmat_2" iconTint="none"/>
-<option name="@string/p7_libmaterial_v3" overlapStyle="@style/Liq7_libmaterial_3" icon="@drawable/p7_libmat_3" iconTint="none"/>
-<option name="@string/p7_libmaterial_v4" overlapStyle="@style/Liq7_libmaterial_4" icon="@drawable/p7_libmat_4" iconTint="none"/>
-<option name="@string/p7_libmaterial_v5" overlapStyle="@style/Liq7_libmaterial_5" icon="@drawable/p7_libmat_5" iconTint="none"/>
-<option name="@string/p7_libmaterial_v6" overlapStyle="@style/Liq7_libmaterial_6" icon="@drawable/p7_libmat_6" iconTint="none"/>
-<option name="@string/p7_libmaterial_v7" overlapStyle="@style/Liq7_libmaterial_7" icon="@drawable/p7_libmat_7" iconTint="none"/>
+<multiSwitch key="p8_libmaterial" name="@string/p8_libmaterial" defaultValue="@style/Liq8_libmaterial_4">
+<option name="@string/p8_libmaterial_v0" overlapStyle="@style/Liq8_libmaterial_0" icon="@drawable/p8_libmat_0" iconTint="none"/>
+<option name="@string/p8_libmaterial_v1" overlapStyle="@style/Liq8_libmaterial_1" icon="@drawable/p8_libmat_1" iconTint="none"/>
+<option name="@string/p8_libmaterial_v2" overlapStyle="@style/Liq8_libmaterial_2" icon="@drawable/p8_libmat_2" iconTint="none"/>
+<option name="@string/p8_libmaterial_v3" overlapStyle="@style/Liq8_libmaterial_3" icon="@drawable/p8_libmat_3" iconTint="none"/>
+<option name="@string/p8_libmaterial_v4" overlapStyle="@style/Liq8_libmaterial_4" icon="@drawable/p8_libmat_4" iconTint="none"/>
+<option name="@string/p8_libmaterial_v5" overlapStyle="@style/Liq8_libmaterial_5" icon="@drawable/p8_libmat_5" iconTint="none"/>
+<option name="@string/p8_libmaterial_v6" overlapStyle="@style/Liq8_libmaterial_6" icon="@drawable/p8_libmat_6" iconTint="none"/>
+<option name="@string/p8_libmaterial_v7" overlapStyle="@style/Liq8_libmaterial_7" icon="@drawable/p8_libmat_7" iconTint="none"/>
+<option name="@string/p8_libmaterial_v8" overlapStyle="@style/Liq8_libmaterial_8" icon="@drawable/p8_libmat_8" iconTint="none"/>
+<option name="@string/p8_libmaterial_v9" overlapStyle="@style/Liq8_libmaterial_9" icon="@drawable/p8_libmat_9" iconTint="none"/>
+<option name="@string/p8_libmaterial_v10" overlapStyle="@style/Liq8_libmaterial_10" icon="@drawable/p8_libmat_10" iconTint="none"/>
+<option name="@string/p8_libmaterial_v11" overlapStyle="@style/Liq8_libmaterial_11" icon="@drawable/p8_libmat_11" iconTint="none"/>
+<option name="@string/p8_libmaterial_v12" overlapStyle="@style/Liq8_libmaterial_12" icon="@drawable/p8_libmat_12" iconTint="none"/>
+<option name="@string/p8_libmaterial_v13" overlapStyle="@style/Liq8_libmaterial_13" icon="@drawable/p8_libmat_13" iconTint="none"/>
+<option name="@string/p8_libmaterial_v14" overlapStyle="@style/Liq8_libmaterial_14" icon="@drawable/p8_libmat_14" iconTint="none"/>
+<option name="@string/p8_libmaterial_v15" overlapStyle="@style/Liq8_libmaterial_15" icon="@drawable/p8_libmat_15" iconTint="none"/>
 </multiSwitch>
 <seekbarOptions key="p7_libangle" name="@string/p7_libangle" defaultValue="@style/Liq7_libangle_6" summary="%s" leftLabel="0°" rightLabel="315°">
 <option name="@string/p7_libangle_v0" overlapStyle="@style/Liq7_libangle_0"/>
@@ -445,19 +510,53 @@
 </page>
 <page name="@string/p6_font" summary="@string/p6_font_desc" icon="@drawable/preview_page_text" iconTint="none">
 <category name="@string/p6_typo">
-<multiSwitch key="p7_font" name="@string/p7_font" defaultValue="@style/Liq7_font_0">
-<option name="@string/p7_font_v0" overlapStyle="@style/Liq7_font_0"/>
-<option name="@string/p7_font_v1" overlapStyle="@style/Liq7_font_1"/>
-<option name="@string/p7_font_v2" overlapStyle="@style/Liq7_font_2"/>
-<option name="@string/p7_font_v3" overlapStyle="@style/Liq7_font_3"/>
-<option name="@string/p7_font_v4" overlapStyle="@style/Liq7_font_4"/>
-<option name="@string/p7_font_v5" overlapStyle="@style/Liq7_font_5"/>
-<option name="@string/p7_font_v6" overlapStyle="@style/Liq7_font_6"/>
-<option name="@string/p7_font_v7" overlapStyle="@style/Liq7_font_7"/>
-<option name="@string/p7_font_v8" overlapStyle="@style/Liq7_font_8"/>
-<option name="@string/p7_font_v9" overlapStyle="@style/Liq7_font_9"/>
-<option name="@string/p7_font_v10" overlapStyle="@style/Liq7_font_10"/>
+<multiSwitch key="p8_font" name="@string/p8_font" defaultValue="@style/Liq8_font_11">
+<option name="@string/p8_font_v0" overlapStyle="@style/Liq8_font_0"/>
+<option name="@string/p8_font_v1" overlapStyle="@style/Liq8_font_1"/>
+<option name="@string/p8_font_v2" overlapStyle="@style/Liq8_font_2"/>
+<option name="@string/p8_font_v3" overlapStyle="@style/Liq8_font_3"/>
+<option name="@string/p8_font_v4" overlapStyle="@style/Liq8_font_4"/>
+<option name="@string/p8_font_v5" overlapStyle="@style/Liq8_font_5"/>
+<option name="@string/p8_font_v6" overlapStyle="@style/Liq8_font_6"/>
+<option name="@string/p8_font_v7" overlapStyle="@style/Liq8_font_7"/>
+<option name="@string/p8_font_v8" overlapStyle="@style/Liq8_font_8"/>
+<option name="@string/p8_font_v9" overlapStyle="@style/Liq8_font_9"/>
+<option name="@string/p8_font_v10" overlapStyle="@style/Liq8_font_10"/>
+<option name="@string/p8_font_v11" overlapStyle="@style/Liq8_font_11"/>
+<option name="@string/p8_font_v12" overlapStyle="@style/Liq8_font_12"/>
+<option name="@string/p8_font_v13" overlapStyle="@style/Liq8_font_13"/>
+<option name="@string/p8_font_v14" overlapStyle="@style/Liq8_font_14"/>
+<option name="@string/p8_font_v15" overlapStyle="@style/Liq8_font_15"/>
+<option name="@string/p8_font_v16" overlapStyle="@style/Liq8_font_16"/>
+<option name="@string/p8_font_v17" overlapStyle="@style/Liq8_font_17"/>
+<option name="@string/p8_font_v18" overlapStyle="@style/Liq8_font_18"/>
+<option name="@string/p8_font_v19" overlapStyle="@style/Liq8_font_19"/>
+<option name="@string/p8_font_v20" overlapStyle="@style/Liq8_font_20"/>
+<option name="@string/p8_font_v21" overlapStyle="@style/Liq8_font_21"/>
+<option name="@string/p8_font_v22" overlapStyle="@style/Liq8_font_22"/>
+<option name="@string/p8_font_v23" overlapStyle="@style/Liq8_font_23"/>
+<option name="@string/p8_font_v24" overlapStyle="@style/Liq8_font_24"/>
+<option name="@string/p8_font_v25" overlapStyle="@style/Liq8_font_25"/>
+<option name="@string/p8_font_v26" overlapStyle="@style/Liq8_font_26"/>
+<option name="@string/p8_font_v27" overlapStyle="@style/Liq8_font_27"/>
+<option name="@string/p8_font_v28" overlapStyle="@style/Liq8_font_28"/>
+<option name="@string/p8_font_v29" overlapStyle="@style/Liq8_font_29"/>
+<option name="@string/p8_font_v30" overlapStyle="@style/Liq8_font_30"/>
+<option name="@string/p8_font_v31" overlapStyle="@style/Liq8_font_31"/>
 </multiSwitch>
+<seekbarOptions key="p8_fontsize" name="@string/p8_fontsize" defaultValue="@style/Liq8_fontsize_4" summary="%s" leftLabel="75%" rightLabel="125%">
+<option name="@string/p8_fontsize_v0" overlapStyle="@style/Liq8_fontsize_0"/>
+<option name="@string/p8_fontsize_v1" overlapStyle="@style/Liq8_fontsize_1"/>
+<option name="@string/p8_fontsize_v2" overlapStyle="@style/Liq8_fontsize_2"/>
+<option name="@string/p8_fontsize_v3" overlapStyle="@style/Liq8_fontsize_3"/>
+<option name="@string/p8_fontsize_v4" overlapStyle="@style/Liq8_fontsize_4"/>
+<option name="@string/p8_fontsize_v5" overlapStyle="@style/Liq8_fontsize_5"/>
+<option name="@string/p8_fontsize_v6" overlapStyle="@style/Liq8_fontsize_6"/>
+<option name="@string/p8_fontsize_v7" overlapStyle="@style/Liq8_fontsize_7"/>
+<option name="@string/p8_fontsize_v8" overlapStyle="@style/Liq8_fontsize_8"/>
+<option name="@string/p8_fontsize_v9" overlapStyle="@style/Liq8_fontsize_9"/>
+<option name="@string/p8_fontsize_v10" overlapStyle="@style/Liq8_fontsize_10"/>
+</seekbarOptions>
 <multiSwitch key="p6_titleweight" name="@string/cfg_titleweight" defaultValue="@style/LiqCfg_titleweight_1">
 <option name="@string/cfg_titleweight_0" overlapStyle="@style/LiqCfg_titleweight_0"/>
 <option name="@string/cfg_titleweight_1" overlapStyle="@style/LiqCfg_titleweight_1"/>
@@ -504,19 +603,40 @@
 </seekbarOptions>
 </category>
 <category name="@string/p6_lyrics">
-<multiSwitch key="p7_lyricsfont" name="@string/p7_lyricsfont" defaultValue="@style/Liq7_lyricsfont_0">
-<option name="@string/p7_lyricsfont_v0" overlapStyle="@style/Liq7_lyricsfont_0"/>
-<option name="@string/p7_lyricsfont_v1" overlapStyle="@style/Liq7_lyricsfont_1"/>
-<option name="@string/p7_lyricsfont_v2" overlapStyle="@style/Liq7_lyricsfont_2"/>
-<option name="@string/p7_lyricsfont_v3" overlapStyle="@style/Liq7_lyricsfont_3"/>
-<option name="@string/p7_lyricsfont_v4" overlapStyle="@style/Liq7_lyricsfont_4"/>
-<option name="@string/p7_lyricsfont_v5" overlapStyle="@style/Liq7_lyricsfont_5"/>
-<option name="@string/p7_lyricsfont_v6" overlapStyle="@style/Liq7_lyricsfont_6"/>
-<option name="@string/p7_lyricsfont_v7" overlapStyle="@style/Liq7_lyricsfont_7"/>
-<option name="@string/p7_lyricsfont_v8" overlapStyle="@style/Liq7_lyricsfont_8"/>
-<option name="@string/p7_lyricsfont_v9" overlapStyle="@style/Liq7_lyricsfont_9"/>
-<option name="@string/p7_lyricsfont_v10" overlapStyle="@style/Liq7_lyricsfont_10"/>
-<option name="@string/p7_lyricsfont_v11" overlapStyle="@style/Liq7_lyricsfont_11"/>
+<multiSwitch key="p8_lyricsfont" name="@string/p8_lyricsfont" defaultValue="@style/Liq8_lyricsfont_0">
+<option name="@string/p8_lyricsfont_v0" overlapStyle="@style/Liq8_lyricsfont_0"/>
+<option name="@string/p8_lyricsfont_v1" overlapStyle="@style/Liq8_lyricsfont_1"/>
+<option name="@string/p8_lyricsfont_v2" overlapStyle="@style/Liq8_lyricsfont_2"/>
+<option name="@string/p8_lyricsfont_v3" overlapStyle="@style/Liq8_lyricsfont_3"/>
+<option name="@string/p8_lyricsfont_v4" overlapStyle="@style/Liq8_lyricsfont_4"/>
+<option name="@string/p8_lyricsfont_v5" overlapStyle="@style/Liq8_lyricsfont_5"/>
+<option name="@string/p8_lyricsfont_v6" overlapStyle="@style/Liq8_lyricsfont_6"/>
+<option name="@string/p8_lyricsfont_v7" overlapStyle="@style/Liq8_lyricsfont_7"/>
+<option name="@string/p8_lyricsfont_v8" overlapStyle="@style/Liq8_lyricsfont_8"/>
+<option name="@string/p8_lyricsfont_v9" overlapStyle="@style/Liq8_lyricsfont_9"/>
+<option name="@string/p8_lyricsfont_v10" overlapStyle="@style/Liq8_lyricsfont_10"/>
+<option name="@string/p8_lyricsfont_v11" overlapStyle="@style/Liq8_lyricsfont_11"/>
+<option name="@string/p8_lyricsfont_v12" overlapStyle="@style/Liq8_lyricsfont_12"/>
+<option name="@string/p8_lyricsfont_v13" overlapStyle="@style/Liq8_lyricsfont_13"/>
+<option name="@string/p8_lyricsfont_v14" overlapStyle="@style/Liq8_lyricsfont_14"/>
+<option name="@string/p8_lyricsfont_v15" overlapStyle="@style/Liq8_lyricsfont_15"/>
+<option name="@string/p8_lyricsfont_v16" overlapStyle="@style/Liq8_lyricsfont_16"/>
+<option name="@string/p8_lyricsfont_v17" overlapStyle="@style/Liq8_lyricsfont_17"/>
+<option name="@string/p8_lyricsfont_v18" overlapStyle="@style/Liq8_lyricsfont_18"/>
+<option name="@string/p8_lyricsfont_v19" overlapStyle="@style/Liq8_lyricsfont_19"/>
+<option name="@string/p8_lyricsfont_v20" overlapStyle="@style/Liq8_lyricsfont_20"/>
+<option name="@string/p8_lyricsfont_v21" overlapStyle="@style/Liq8_lyricsfont_21"/>
+<option name="@string/p8_lyricsfont_v22" overlapStyle="@style/Liq8_lyricsfont_22"/>
+<option name="@string/p8_lyricsfont_v23" overlapStyle="@style/Liq8_lyricsfont_23"/>
+<option name="@string/p8_lyricsfont_v24" overlapStyle="@style/Liq8_lyricsfont_24"/>
+<option name="@string/p8_lyricsfont_v25" overlapStyle="@style/Liq8_lyricsfont_25"/>
+<option name="@string/p8_lyricsfont_v26" overlapStyle="@style/Liq8_lyricsfont_26"/>
+<option name="@string/p8_lyricsfont_v27" overlapStyle="@style/Liq8_lyricsfont_27"/>
+<option name="@string/p8_lyricsfont_v28" overlapStyle="@style/Liq8_lyricsfont_28"/>
+<option name="@string/p8_lyricsfont_v29" overlapStyle="@style/Liq8_lyricsfont_29"/>
+<option name="@string/p8_lyricsfont_v30" overlapStyle="@style/Liq8_lyricsfont_30"/>
+<option name="@string/p8_lyricsfont_v31" overlapStyle="@style/Liq8_lyricsfont_31"/>
+<option name="@string/p8_lyricsfont_v32" overlapStyle="@style/Liq8_lyricsfont_32"/>
 </multiSwitch>
 <multiSwitch key="p7_lyricsalign" name="@string/p7_lyricsalign" defaultValue="@style/Liq7_lyricsalign_1">
 <option name="@string/p7_lyricsalign_v0" overlapStyle="@style/Liq7_lyricsalign_0"/>
@@ -576,10 +696,13 @@
 <option name="@string/p7_artsize_v19" overlapStyle="@style/Liq7_artsize_19"/>
 <option name="@string/p7_artsize_v20" overlapStyle="@style/Liq7_artsize_20"/>
 </seekbarOptions>
-<multiSwitch key="p6_arttransition" name="@string/p6_arttransition" defaultValue="@style/Liq6_arttransition_0">
-<option name="@string/p6_arttransition_label_0" overlapStyle="@style/Liq6_arttransition_0"/>
-<option name="@string/p6_arttransition_label_1" overlapStyle="@style/Liq6_arttransition_1"/>
-<option name="@string/p6_arttransition_label_2" overlapStyle="@style/Liq6_arttransition_2"/>
+<multiSwitch key="p8_arttransition" name="@string/p8_arttransition" defaultValue="@style/Liq8_arttransition_0">
+<option name="@string/p8_arttransition_v0" overlapStyle="@style/Liq8_arttransition_0"/>
+<option name="@string/p8_arttransition_v1" overlapStyle="@style/Liq8_arttransition_1"/>
+<option name="@string/p8_arttransition_v2" overlapStyle="@style/Liq8_arttransition_2"/>
+<option name="@string/p8_arttransition_v3" overlapStyle="@style/Liq8_arttransition_3"/>
+<option name="@string/p8_arttransition_v4" overlapStyle="@style/Liq8_arttransition_4"/>
+<option name="@string/p8_arttransition_v5" overlapStyle="@style/Liq8_arttransition_5"/>
 </multiSwitch>
 <seekbarOptions key="p7_artcorner" name="@string/p7_artcorner" defaultValue="@style/Liq7_artcorner_26" summary="%s" leftLabel="-1 dp" rightLabel="60 dp">
 <option name="@string/p7_artcorner_v0" overlapStyle="@style/Liq7_artcorner_0"/>

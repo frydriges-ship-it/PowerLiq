@@ -73,6 +73,8 @@ jobs:
             echo "::warning::Permanent signing secret is missing. Build artifact is for testing only; no release will be published."
             echo "POWERLIQ_SIGNED=false" >> "$GITHUB_ENV"
           fi
+      - name: Fetch pinned OFL fonts
+        run: bash scripts/fetch-fonts.sh
       - name: Compile
         run: gradle :app:assembleDebug --stacktrace
       - name: Verify signature

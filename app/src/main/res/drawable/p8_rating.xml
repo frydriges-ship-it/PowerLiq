@@ -1,0 +1,1 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"><corners android:radius="18dp"/><gradient android:angle="0" android:startColor="?attr/liq_rating_start" android:endColor="?attr/liq_rating_end"/></shape>
