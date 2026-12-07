@@ -27,9 +27,11 @@ jobs:
           unzip -tq sdk/Poweramp-build-1007-resources.zip
       - name: Set up Android command-line tools
         uses: android-actions/setup-android@v3
-      - name: Install Android SDK
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Verify Android SDK
         run: |
-          sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
           test -f "$ANDROID_HOME/platforms/android-35/android.jar"
           test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
       - name: Configure signing
