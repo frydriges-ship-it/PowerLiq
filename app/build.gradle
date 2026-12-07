@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' version '8.13.0' }
+android {
+    namespace 'com.powerliq.poweramp.v3.skins.liquid'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.powerliq.poweramp.v3.skins.liquid'
+        minSdk 23
+        targetSdk 32
+        versionCode 1
+        versionName '0.1.0'
+    }
+    androidResources {
+        def ref = rootProject.file('sdk/Poweramp-build-1007-resources.zip')
+        additionalParameters = ['--package-id', '0x80', '-I', ref.absolutePath]
+    }
+    signingConfigs {
+        if (System.getenv('POWERLIQ_KEYSTORE')) {
+            preview {
+                storeFile file(System.getenv('POWERLIQ_KEYSTORE'))
+                storePassword System.getenv('POWERLIQ_STORE_PASSWORD')
+                keyAlias 'powerliq'
+                keyPassword System.getenv('POWERLIQ_STORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            if (System.getenv('POWERLIQ_KEYSTORE')) signingConfig signingConfigs.preview
+        }
+    }
+}

@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="com.maxmpz.audioplayer"/></queries>
+    <application android:allowBackup="false" android:label="PowerLiq" android:icon="@drawable/powerliq_icon" android:theme="@android:style/Theme.Material.NoActionBar">
+        <meta-data android:name="com.maxmpz.PowerampSkins" android:resource="@xml/skins"/>
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="com.maxmpz.audioplayer.SKIN_MAIN"/></intent-filter>
+        </activity>
+    </application>
+</manifest>

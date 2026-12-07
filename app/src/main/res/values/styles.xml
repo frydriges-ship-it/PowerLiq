@@ -1,0 +1,57 @@
+<resources>
+<style name="PowerLiq" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black"><item name="com.maxmpz.audioplayer:corners_navbar">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_popup">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium">16dp</item>
+<item name="com.maxmpz.audioplayer:corners_medium_plus">22dp</item>
+<item name="com.maxmpz.audioplayer:corners_searchbar">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_mini">12dp</item>
+<item name="com.maxmpz.audioplayer:corners_large">28dp</item>
+<item name="com.maxmpz.audioplayer:corners_small">9dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">24dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks">10dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">14dp</item>
+<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">18dp</item>
+<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">12dp</item>
+<item name="com.maxmpz.audioplayer:navbar_elevation">2dp</item>
+<item name="com.maxmpz.audioplayer:navbar_marginB">6dp</item>
+<item name="com.maxmpz.audioplayer:navbar_marginLR">12dp</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFF5FAFF</item>
+<item name="com.maxmpz.audioplayer:colorBgNavbar">#88334153</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarBg">#40FFFFFF</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFB8E5FF</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFF5FBFF</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFB8E5FF</item>
+<item name="com.maxmpz.audioplayer:main_play">@drawable/liq_play</item>
+<item name="com.maxmpz.audioplayer:main_pro_pause">@drawable/liq_pause</item>
+<item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbar</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheet</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwo</item>
+<item name="com.maxmpz.audioplayer:TopWaveseek">@style/LiqWave</item>
+<item name="android:colorAccent">#FFB8E5FF</item></style>
+<style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar"><item name="android:background">@drawable/liq_glass_clear</item></style>
+<style name="LiqNavbarSheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet"><item name="android:background">@drawable/liq_glass_clear</item></style>
+<style name="LiqNavbarTwo" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines"><item name="android:background">@drawable/liq_glass_clear</item></style>
+<style name="LiqWave" parent="com.maxmpz.audioplayer:TopWaveseek"><item name="com.maxmpz.audioplayer:barSpacing">1.5dp</item>
+<item name="com.maxmpz.audioplayer:minBarHeight">5dp</item></style>
+<style name="PowerLiqFrost"><item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbarFrost</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheetFrost</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwoFrost</item></style>
+<style name="LiqNavbarFrost" parent="LiqNavbar"><item name="android:background">@drawable/liq_glass_frost</item></style>
+<style name="LiqNavbarSheetFrost" parent="LiqNavbarSheet"><item name="android:background">@drawable/liq_glass_frost</item></style>
+<style name="LiqNavbarTwoFrost" parent="LiqNavbarTwo"><item name="android:background">@drawable/liq_glass_frost</item></style>
+<style name="PowerLiqDeep"><item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbarDeep</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheetDeep</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwoDeep</item></style>
+<style name="LiqNavbarDeep" parent="LiqNavbar"><item name="android:background">@drawable/liq_glass_deep</item></style>
+<style name="LiqNavbarSheetDeep" parent="LiqNavbarSheet"><item name="android:background">@drawable/liq_glass_deep</item></style>
+<style name="LiqNavbarTwoDeep" parent="LiqNavbarTwo"><item name="android:background">@drawable/liq_glass_deep</item></style>
+<style name="PowerLiqLavender"><item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFD7C5FF</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFD7C5FF</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFD7C5FF</item>
+<item name="android:colorAccent">#FFD7C5FF</item></style>
+<style name="PowerLiqMint"><item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFB3F5DC</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFB3F5DC</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFB3F5DC</item>
+<item name="android:colorAccent">#FFB3F5DC</item></style>
+</resources>

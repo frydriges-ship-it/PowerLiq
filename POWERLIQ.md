@@ -1,0 +1,6 @@
+# PowerLiq 0.1.0
+Experimental Liquid Glass skin for Poweramp v3 build 1025. Uses the official [Poweramp skin SDK reference](https://github.com/maxmpz/powerampapi/tree/29b5a63de922d7b4adac01a78585fb8e733e5a5d), build 1007, without introducing post-1025 resource IDs. The glass look is an approximation using gradients, transparency and outlines, not real-time refraction. Poweramp's own album-art background controls remain available. No music permissions or networking in the skin app.
+
+Builds run on GitHub Actions; successful APKs are attached to prereleases. Install the APK, then Poweramp → Settings → Look and Feel → Skin → PowerLiq. Device compatibility is not yet verified.
+
+Signing: first previews use a disposable debug certificate unless the repository owner supplies a private JKS key (alias powerliq, identical store and key passwords) through Actions secrets POWERLIQ_KEYSTORE_BASE64 and POWERLIQ_STORE_PASSWORD. Do not commit any signing key. Without a stable certificate, Android can require uninstalling the previous skin before updating; Poweramp itself is unaffected.

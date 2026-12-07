@@ -1,0 +1,4 @@
+<resources>
+<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Translucent glass surfaces, rounded artwork and icy accents.</string>
+<string name="glass">Liquid Glass</string><string name="glass_density">Glass density</string><string name="glass_clear">Clear</string><string name="glass_frost">Frosted</string><string name="glass_dark">Deep</string><string name="accent">Accent</string><string name="ice">Ice blue</string><string name="lavender">Lavender</string><string name="mint">Mint</string><string name="simple_seek">Simple progress bar</string><string name="alternative">Track labels below cover</string>
+</resources>

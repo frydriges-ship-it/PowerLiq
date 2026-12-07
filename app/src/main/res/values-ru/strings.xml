@@ -1,0 +1,4 @@
+<resources>
+<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Полупрозрачное стекло, скруглённые обложки и холодные акценты.</string>
+<string name="glass">Жидкое стекло</string><string name="glass_density">Плотность стекла</string><string name="glass_clear">Прозрачное</string><string name="glass_frost">Матовое</string><string name="glass_dark">Тёмное</string><string name="accent">Цвет акцента</string><string name="ice">Ледяной</string><string name="lavender">Лавандовый</string><string name="mint">Мятный</string><string name="simple_seek">Обычная шкала прогресса</string><string name="alternative">Названия под обложкой</string>
+</resources>
