@@ -7410,10 +7410,10 @@
 <item name="liq_line_text_size">17.5sp</item>
 <item name="liq_lyrics_text_size">27.5sp</item>
 </style>
-<style name="Liq8ItemMiniplayerTitle_Text" parent="com.maxmpz.audioplayer:style/ItemMiniplayerTitle_Text">
+<style name="Liq8ItemMiniplayerTitle_Text" parent="com.maxmpz.audioplayer:style/ItemGenericTitle_Text">
 <item name="android:fontFamily">?attr/liq_font</item>
 </style>
-<style name="Liq8ItemMiniplayerLine2_Text" parent="com.maxmpz.audioplayer:style/ItemMiniplayerLine2_Text">
+<style name="Liq8ItemMiniplayerLine2_Text" parent="com.maxmpz.audioplayer:style/ItemGenericLine2_Text">
 <item name="android:fontFamily">?attr/liq_font</item>
 </style>
 <style name="Liq8ItemGenericTitle_Text" parent="com.maxmpz.audioplayer:style/ItemGenericTitle_Text">
@@ -7536,7 +7536,7 @@
 <style name="Liq8_minicover_1" parent=""><item name="liq_mini_art_vis">0</item></style>
 <style name="Liq8_minioverlay_0" parent=""><item name="liq_mini_art_overlay">#00000000</item></style>
 <style name="Liq8_minioverlay_1" parent=""><item name="liq_mini_art_overlay">@drawable/p8_mini_overlay</item></style>
-<style name="Liq8_parameq_0" parent=""><item name="com.maxmpz.audioplayer:EqParamColorSet">@com.maxmpz.audioplayer:array/EqParamColorSet_Default</item></style>
+<style name="Liq8_parameq_0" parent=""></style>
 <style name="Liq8_parameq_1" parent=""><item name="com.maxmpz.audioplayer:EqParamColorSet">@array/p8_param_palette</item></style>
 <style name="Liq8_EqToneRoundKnob" parent="com.maxmpz.audioplayer:style/EqToneRoundKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
 <style name="Liq8_EqBassToneKnobLayout" parent="com.maxmpz.audioplayer:style/EqBassToneKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqToneRoundKnob</item></style>
