@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: powerliq-build
   cancel-in-progress: false
@@ -42,6 +43,13 @@ jobs:
             tag=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(any(.assets[]?; .name == "powerliq-resource-ids.txt"))][0].tag_name // empty')
             if [ -n "$tag" ]; then
               gh release download "$tag" --pattern powerliq-resource-ids.txt --output stable-ids.txt
+            else
+              previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[] | select(.expired == false and (.name | startswith("PowerLiq-")) and .workflow_run.head_branch == "main")][0] | [.workflow_run.id,.name] | @tsv')
+              if [ -n "$previous" ]; then
+                read -r run name <<< "$previous"
+                gh run download "$run" -n "$name" -D "$RUNNER_TEMP/previous-ids" || true
+                if [ -f "$RUNNER_TEMP/previous-ids/powerliq-resource-ids.txt" ]; then cp "$RUNNER_TEMP/previous-ids/powerliq-resource-ids.txt" stable-ids.txt; fi
+              fi
             fi
           fi
       - name: Configure signing
@@ -70,17 +78,17 @@ jobs:
       - name: Verify signature
         run: |
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose app/build/outputs/apk/debug/app-debug.apk
-          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.4.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.5.0.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: PowerLiq-0.4.0
+          name: PowerLiq-0.5.0
           path: |
-            PowerLiq-0.4.0.apk
+            PowerLiq-0.5.0.apk
             powerliq-resource-ids.txt
       - name: Publish preview
         if: env.POWERLIQ_SIGNED == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="preview-0.4.0-${GITHUB_RUN_NUMBER}"
-          gh release create "$TAG" PowerLiq-0.4.0.apk powerliq-resource-ids.txt --target "$GITHUB_SHA" --title "PowerLiq 0.4.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Unified dark layout, visual option previews, synchronized animation geometry. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Signed using the persistent project key." --prerelease
+          TAG="preview-0.5.0-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" PowerLiq-0.5.0.apk powerliq-resource-ids.txt --target "$GITHUB_SHA" --title "PowerLiq 0.5.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Coordinated materials, live local Studio preview and restored native scene behavior. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Signed using the persistent project key." --prerelease

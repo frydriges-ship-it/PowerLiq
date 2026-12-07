@@ -724,24 +724,32 @@
 <item name="liq_button_radius">0dp</item>
 </style>
 <style name="LiqCfg_buttonfill_0" parent="">
-<item name="liq_button_top">#27FFFFFF</item>
-<item name="liq_button_mid">#20FFFFFF</item>
-<item name="liq_button_end">#15FFFFFF</item>
+
+<item name="liq_button_top">#38FFFFFF</item>
+<item name="liq_button_mid">#1CFFFFFF</item>
+<item name="liq_button_end">#26FFFFFF</item>
+<item name="liq_button_glint">#36FFFFFF</item>
 </style>
 <style name="LiqCfg_buttonfill_1" parent="">
-<item name="liq_button_top">#55FFFFFF</item>
-<item name="liq_button_mid">#38FFFFFF</item>
-<item name="liq_button_end">#28FFFFFF</item>
+
+<item name="liq_button_top">#6AFFFFFF</item>
+<item name="liq_button_mid">#39FFFFFF</item>
+<item name="liq_button_end">#48FFFFFF</item>
+<item name="liq_button_glint">#52FFFFFF</item>
 </style>
 <style name="LiqCfg_buttonfill_2" parent="">
-<item name="liq_button_top">#A0282C34</item>
-<item name="liq_button_mid">#90242A31</item>
-<item name="liq_button_end">#90121318</item>
+
+<item name="liq_button_top">#C43B4049</item>
+<item name="liq_button_mid">#AA252930</item>
+<item name="liq_button_end">#C017191E</item>
+<item name="liq_button_glint">#26FFFFFF</item>
 </style>
 <style name="LiqCfg_buttonfill_3" parent="">
 <item name="liq_button_top">#00000000</item>
 <item name="liq_button_mid">#00000000</item>
 <item name="liq_button_end">#00000000</item>
+
+<item name="liq_button_glint">#00000000</item>
 </style>
 <style name="LiqCfg_buttonborder_0" parent="">
 <item name="liq_button_border">0dp</item>
@@ -1781,5 +1789,78 @@
 </style>
 <style name="LiqCfg_libbg_4" parent="">
 <item name="com.maxmpz.audioplayer:colorBgPrimary">#FF241B1B</item>
+</style>
+<style name="LiqPresetGlass" parent="">
+<item name="liq_button_top">#38FFFFFF</item>
+<item name="liq_button_mid">#1CFFFFFF</item>
+<item name="liq_button_end">#26FFFFFF</item>
+<item name="liq_button_radius">100dp</item>
+<item name="liq_button_ink">#FFF5F7FA</item>
+<item name="liq_button_glint">#36FFFFFF</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFC0CBD8</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFC0CBD8</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFE2EBF5</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFC2C7CF</item>
+<item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbar</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheet</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwo</item>
+</style>
+<style name="LiqPresetSmoke" parent="">
+<item name="liq_button_top">#C43B4049</item>
+<item name="liq_button_mid">#AA252930</item>
+<item name="liq_button_end">#C017191E</item>
+<item name="liq_button_radius">100dp</item>
+<item name="liq_button_ink">#FFF5F5F5</item>
+<item name="liq_button_glint">#26FFFFFF</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFE3B8A0</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFE3B8A0</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFE3B8A0</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFB7B1AA</item>
+<item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbarDeep</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheetDeep</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwoDeep</item>
+</style>
+<style name="LiqPresetSoft" parent="">
+<item name="liq_button_top">#6AFFFFFF</item>
+<item name="liq_button_mid">#39FFFFFF</item>
+<item name="liq_button_end">#48FFFFFF</item>
+<item name="liq_button_radius">18dp</item>
+<item name="liq_button_ink">#FFFFFFFF</item>
+<item name="liq_button_glint">#52FFFFFF</item>
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFD7C5FF</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFD7C5FF</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFF5E7FF</item>
+<item name="com.maxmpz.audioplayer:colorNavbarIcons">#FFE1D9ED</item>
+<item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbarFrost</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheetFrost</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwoFrost</item>
+</style>
+<style name="LiqUsePreset" parent="">
+
+</style>
+<style name="LiqWaveNeutral" parent="">
+<item name="com.maxmpz.audioplayer:colorWaveseekTint">#FFE8E8E8</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#FFE8E8E8</item>
+<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFF5FBFF</item>
+</style>
+<style name="LiqNavClear" parent="">
+<item name="com.maxmpz.audioplayer:Navbar">@style/LiqNavbar</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet">@style/LiqNavbarSheet</item>
+<item name="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines">@style/LiqNavbarTwo</item>
+</style>
+<style name="LiqGlintOff" parent="">
+<item name="liq_button_glint">#00000000</item>
+</style>
+<style name="LiqGlintSoft" parent="">
+<item name="liq_button_glint">#36FFFFFF</item>
+</style>
+<style name="LiqGlintBright" parent="">
+<item name="liq_button_glint">#60FFFFFF</item>
+</style>
+<style name="LiqCatsShow" parent="">
+<item name="liq_category_visibility">0</item>
+</style>
+<style name="LiqCatsHide" parent="">
+<item name="liq_category_visibility">8</item>
 </style>
 </resources>

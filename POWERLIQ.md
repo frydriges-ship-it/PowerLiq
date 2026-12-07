@@ -16,3 +16,6 @@ Native granular editor, independent controls across seven pages. Reference-only 
 
 ## 0.4.0
 Single dark reference layout; obsolete layout overlays and conflicting white fill/black icon choices removed. Grouped native settings with page icons and option swatches; preview icons are static, not a live player. Align play/pause geometry and keep transport visible during seeking; device animation verification pending. Permanent signing requires Actions secret POWERLIQ_SIGNING in password:base64-keystore format (or existing two-secret setup). Unsigned-key builds are test artifacts only. Resource IDs are attached to signed releases and restored in subsequent builds. A one-time reinstall is needed to switch from ephemeral signing.
+
+## 0.5.0
+Three coordinated presets with independent overrides, two-layer optical highlights, native animation-state restoration and optional three-button transport. The companion Studio uses a JSON model generated from the same skin styles/options. Studio previews demo content only; Android application sandbox and the documented SDK do not expose a supported write path into Poweramp's private skin settings. Copy the chosen values and apply them in Poweramp manually. Stable IDs are restored from a prior release or artifact where available. Signing secret is still required for a permanent release. Device validation remains required.
