@@ -15,7 +15,7 @@
 <item name="com.maxmpz.audioplayer:corners_miniplayer_aa">12dp</item>
 <item name="com.maxmpz.audioplayer:navbar_elevation">0dp</item>
 <item name="com.maxmpz.audioplayer:navbar_marginB">6dp</item>
-<item name="com.maxmpz.audioplayer:navbar_marginLR">8dp</item>
+
 <item name="com.maxmpz.audioplayer:colorSeekbarBg">#40FFFFFF</item>
 <item name="com.maxmpz.audioplayer:TopWaveseek">@style/RefTopWaveseek</item>
 <item name="android:colorAccent">#FFE8E8E8</item><item name="com.maxmpz.audioplayer:NavBarButton">@style/LiqNavButton</item>
@@ -224,7 +224,7 @@
 <item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">?attr/liq_menu_scene</item>
 <item name="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">?attr/liq_lyrics_scene</item>
 <item name="com.maxmpz.audioplayer:colorAABgColor">?attr/liq_bg_base</item>
-</style>
+<item name="liq_button_inset">2dp</item><item name="liq_side_surface">@drawable/p8_button_surface</item><item name="liq_seek_alpha">1</item><item name="liq_seek_progress">@drawable/p8_seek_gradient</item><item name="liq_volume_layout">@null</item><item name="liq_counter_layout">@null</item><item name="liq_volume_height">14dp</item><item name="liq_volume_margin">36dp</item><item name="liq_volume_color1">#FFBDC6D2</item><item name="liq_volume_color2">#FFBDC6D2</item><item name="liq_nav_floating_margin">8dp</item><item name="liq_nav_actual_margin">?attr/liq_nav_floating_margin</item><item name="liq_nav_draw_radius">?attr/liq_nav_radius</item><item name="liq_nav_main_bg">@drawable/p7_nav_bg</item><item name="liq_mini_art_vis">0</item><item name="liq_mini_art_overlay">#00000000</item><item name="liq_knob_ring_dash">0dp</item><item name="liq_knob_ring_gap">0dp</item><item name="liq_knob_ring_width">2dp</item><item name="liq_knob_body_bg">#FF292D34</item><item name="com.maxmpz.audioplayer:navbar_marginLR">?attr/liq_nav_actual_margin</item><item name="com.maxmpz.audioplayer:TopContainer_extraLayout">@layout/p8_extra</item><item name="com.maxmpz.audioplayer:OptionCounter">@style/Liq8Counter</item><item name="com.maxmpz.audioplayer:ItemMiniplayerAAImage">@style/Liq8MiniArt</item><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item></style>
 <style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar"><item name="android:background">@android:color/transparent</item></style>
 <style name="LiqNavbarSheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet"><item name="android:background">@android:color/transparent</item></style>
 <style name="LiqNavbarTwo" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_2lines"><item name="android:background">@android:color/transparent</item></style>
@@ -270,7 +270,7 @@
 <item name="com.maxmpz.audioplayer:minBarHeight">?attr/liq_wave_min</item>
 <item name="com.maxmpz.audioplayer:numBars">?attr/liq_wave_bars</item>
 <item name="com.maxmpz.audioplayer:barSpacing">?attr/liq_wave_gap</item>
-</style>
+<item name="android:alpha">?attr/liq_seek_alpha</item></style>
 <style name="RefTopWaveseekCursor" parent="com.maxmpz.audioplayer:style/TopWaveseekCursor">
 <item name="android:layout_height">?attr/liq_wave_height</item>
 <item name="android:layout_gravity">top</item>

@@ -90,4 +90,23 @@
 <attr name="liq_title_text_size" format="dimension"/>
 <attr name="liq_line_text_size" format="dimension"/>
 <attr name="liq_lyrics_text_size" format="dimension"/>
-</resources>
+<attr name="liq_button_inset" format="dimension"/>
+<attr name="liq_side_surface" format="reference"/>
+<attr name="liq_seek_alpha" format="float"/>
+<attr name="liq_seek_progress" format="reference"/>
+<attr name="liq_volume_layout" format="reference"/>
+<attr name="liq_counter_layout" format="reference"/>
+<attr name="liq_volume_height" format="dimension"/>
+<attr name="liq_volume_margin" format="dimension"/>
+<attr name="liq_volume_color1" format="color"/>
+<attr name="liq_volume_color2" format="color"/>
+<attr name="liq_nav_floating_margin" format="dimension"/>
+<attr name="liq_nav_actual_margin" format="dimension"/>
+<attr name="liq_nav_draw_radius" format="dimension"/>
+<attr name="liq_nav_main_bg" format="reference|color"/>
+<attr name="liq_mini_art_vis" format="integer"/>
+<attr name="liq_mini_art_overlay" format="reference|color"/>
+<attr name="liq_knob_ring_dash" format="dimension"/>
+<attr name="liq_knob_ring_gap" format="dimension"/>
+<attr name="liq_knob_ring_width" format="dimension"/>
+<attr name="liq_knob_body_bg" format="color"/></resources>

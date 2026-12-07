@@ -1,0 +1,1 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res/com.maxmpz.audioplayer"><include android:layout="?attr/liq_counter_layout" w:optional="true"/><include android:layout="?attr/liq_volume_layout" w:optional="true"/></merge>

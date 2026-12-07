@@ -1,0 +1,1 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval"><solid android:color="?attr/liq_knob_body_bg"/><stroke android:width="?attr/liq_knob_ring_width" android:color="?attr/liq_accent_start" android:dashWidth="?attr/liq_knob_ring_dash" android:dashGap="?attr/liq_knob_ring_gap"/></shape>

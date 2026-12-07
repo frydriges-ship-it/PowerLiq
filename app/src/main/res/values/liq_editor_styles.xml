@@ -6232,8 +6232,8 @@
 <item name="liq_lyrics_ink">?attr/liq_accent_start</item>
 </style>
 <style name="Liq7Nav" parent="LiqNavbar">
-<item name="android:background">@drawable/p7_nav_bg</item>
-</style>
+
+<item name="android:background">?attr/liq_nav_main_bg</item></style>
 <style name="Liq7NavSheet" parent="LiqNavbarSheet">
 <item name="android:background">@drawable/p7_nav_bg</item>
 </style>
@@ -7422,4 +7422,157 @@
 <style name="Liq8ItemGenericLine2_Text" parent="com.maxmpz.audioplayer:style/ItemGenericLine2_Text">
 <item name="android:fontFamily">?attr/liq_font</item>
 </style>
-</resources>
+<style name="Liq8_playonly_0" parent=""><item name="liq_side_surface">@drawable/p8_button_surface</item></style>
+<style name="Liq8_playonly_1" parent=""><item name="liq_side_surface">@drawable/p8_button_empty</item></style>
+<style name="Liq8_buttonwidth_0" parent=""><item name="liq_button_inset">12.5dp</item></style>
+<style name="Liq8_buttonwidth_1" parent=""><item name="liq_button_inset">12.0dp</item></style>
+<style name="Liq8_buttonwidth_2" parent=""><item name="liq_button_inset">11.5dp</item></style>
+<style name="Liq8_buttonwidth_3" parent=""><item name="liq_button_inset">11.0dp</item></style>
+<style name="Liq8_buttonwidth_4" parent=""><item name="liq_button_inset">10.5dp</item></style>
+<style name="Liq8_buttonwidth_5" parent=""><item name="liq_button_inset">10.0dp</item></style>
+<style name="Liq8_buttonwidth_6" parent=""><item name="liq_button_inset">9.5dp</item></style>
+<style name="Liq8_buttonwidth_7" parent=""><item name="liq_button_inset">9.0dp</item></style>
+<style name="Liq8_buttonwidth_8" parent=""><item name="liq_button_inset">8.5dp</item></style>
+<style name="Liq8_buttonwidth_9" parent=""><item name="liq_button_inset">8.0dp</item></style>
+<style name="Liq8_buttonwidth_10" parent=""><item name="liq_button_inset">7.5dp</item></style>
+<style name="Liq8_buttonwidth_11" parent=""><item name="liq_button_inset">7.0dp</item></style>
+<style name="Liq8_buttonwidth_12" parent=""><item name="liq_button_inset">6.5dp</item></style>
+<style name="Liq8_buttonwidth_13" parent=""><item name="liq_button_inset">6.0dp</item></style>
+<style name="Liq8_buttonwidth_14" parent=""><item name="liq_button_inset">5.5dp</item></style>
+<style name="Liq8_buttonwidth_15" parent=""><item name="liq_button_inset">5.0dp</item></style>
+<style name="Liq8_buttonwidth_16" parent=""><item name="liq_button_inset">4.5dp</item></style>
+<style name="Liq8_buttonwidth_17" parent=""><item name="liq_button_inset">4.0dp</item></style>
+<style name="Liq8_buttonwidth_18" parent=""><item name="liq_button_inset">3.5dp</item></style>
+<style name="Liq8_buttonwidth_19" parent=""><item name="liq_button_inset">3.0dp</item></style>
+<style name="Liq8_buttonwidth_20" parent=""><item name="liq_button_inset">2.5dp</item></style>
+<style name="Liq8_buttonwidth_21" parent=""><item name="liq_button_inset">2.0dp</item></style>
+<style name="Liq8_buttonwidth_22" parent=""><item name="liq_button_inset">1.5dp</item></style>
+<style name="Liq8_buttonwidth_23" parent=""><item name="liq_button_inset">1.0dp</item></style>
+<style name="Liq8_buttonwidth_24" parent=""><item name="liq_button_inset">0.5dp</item></style>
+<style name="Liq8_buttonwidth_25" parent=""><item name="liq_button_inset">0.0dp</item></style>
+<style name="Liq8PlainSeek" parent="com.maxmpz.audioplayer:style/PlainSeekbar"><item name="android:progressDrawable">?attr/liq_seek_progress</item><item name="android:alpha">?attr/liq_seek_alpha</item></style>
+<style name="Liq8DividedWave" parent="RefTopWaveseek"><item name="com.maxmpz.audioplayer:barSpacing">4dp</item><item name="com.maxmpz.audioplayer:minBarHeight">1dp</item></style>
+<style name="Liq8_seektype_0" parent="com.maxmpz.audioplayer:style/ActivityTheme_Whitepro_PlainSeekbar_Alt"><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="liq_seek_progress">@drawable/p8_seek_gradient</item></style>
+<style name="Liq8_seektype_1" parent="com.maxmpz.audioplayer:style/ActivityTheme_Whitepro_PlainSeekbar_Alt"><item name="com.maxmpz.audioplayer:PlainSeekbar">@style/Liq8PlainSeek</item><item name="liq_seek_progress">@drawable/p8_seek_dashed</item></style>
+<style name="Liq8_seektype_2" parent=""><item name="com.maxmpz.audioplayer:TopWaveseek">@style/RefTopWaveseek</item><item name="com.maxmpz.audioplayer:waveseek_bar">@com.maxmpz.audioplayer:drawable/inverse_narrow_bar</item><item name="com.maxmpz.audioplayer:waveseek_elapsedbar">@com.maxmpz.audioplayer:drawable/inverse_narrow_elapsedbar</item></style>
+<style name="Liq8_seektype_3" parent="com.maxmpz.audioplayer:style/ActivityTheme_Whitepro_StaticSeekbar"><item name="com.maxmpz.audioplayer:TopWaveseek">@style/RefTopWaveseek</item><item name="com.maxmpz.audioplayer:waveseek_bar">@com.maxmpz.audioplayer:drawable/inverse_narrow_bar</item><item name="com.maxmpz.audioplayer:waveseek_elapsedbar">@com.maxmpz.audioplayer:drawable/inverse_narrow_elapsedbar</item></style>
+<style name="Liq8_seektype_4" parent=""><item name="com.maxmpz.audioplayer:TopWaveseek">@style/Liq8DividedWave</item><item name="com.maxmpz.audioplayer:waveseek_bar">@com.maxmpz.audioplayer:drawable/inverse_bar</item><item name="com.maxmpz.audioplayer:waveseek_elapsedbar">@com.maxmpz.audioplayer:drawable/inverse_elapsedbar</item></style>
+<style name="Liq8_seektype_5" parent="com.maxmpz.audioplayer:style/ActivityTheme_Whitepro_StaticSeekbar"><item name="com.maxmpz.audioplayer:TopWaveseek">@style/Liq8DividedWave</item><item name="com.maxmpz.audioplayer:waveseek_bar">@com.maxmpz.audioplayer:drawable/inverse_bar</item><item name="com.maxmpz.audioplayer:waveseek_elapsedbar">@com.maxmpz.audioplayer:drawable/inverse_elapsedbar</item></style>
+<style name="Liq8_seektrans_0" parent=""><item name="liq_seek_alpha">1</item></style>
+<style name="Liq8_seektrans_1" parent=""><item name="liq_seek_alpha">.48</item></style>
+<style name="Liq8Volume" parent="com.maxmpz.audioplayer:style/EqPreampLinearKnob"><item name="android:layout_width">match_parent</item><item name="android:layout_height">30dp</item><item name="android:orientation">horizontal</item><item name="android:layout_gravity">center_horizontal|bottom</item><item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item><item name="android:layout_marginLeft">?attr/liq_volume_margin</item><item name="android:layout_marginRight">?attr/liq_volume_margin</item><item name="android:layout_marginBottom">0dp</item><item name="android:paddingLeft">6dp</item><item name="android:paddingRight">6dp</item><item name="android:paddingTop">8dp</item><item name="android:paddingBottom">8dp</item><item name="com.maxmpz.audioplayer:thumb">@drawable/p8_volume_thumb</item><item name="com.maxmpz.audioplayer:thumbWidth">18dp</item><item name="com.maxmpz.audioplayer:thumbHeight">?attr/liq_volume_height</item><item name="com.maxmpz.audioplayer:hole">@drawable/p8_volume_hole</item><item name="com.maxmpz.audioplayer:holeStartColor">?attr/liq_volume_color1</item><item name="com.maxmpz.audioplayer:holeEndColor">?attr/liq_volume_color2</item><item name="com.maxmpz.audioplayer:linesBackground">false</item><item name="android:background">@android:color/transparent</item><item name="com.maxmpz.audioplayer:labelBackground">@null</item><item name="com.maxmpz.audioplayer:textPadding">0dp</item></style>
+<style name="Liq8Counter" parent=""><item name="liq_counter_layout">@com.maxmpz.audioplayer:layout/merge_top_extralayout</item></style>
+<style name="Liq8_volume_0" parent=""><item name="liq_volume_layout">@null</item></style>
+<style name="Liq8_volume_1" parent=""><item name="liq_volume_layout">@layout/p8_volume</item></style>
+<style name="Liq8_volumestyle_0" parent=""><item name="liq_volume_color1">#FFBDC6D2</item><item name="liq_volume_color2">#FFBDC6D2</item></style>
+<style name="Liq8_volumestyle_1" parent=""><item name="liq_volume_color1">?attr/liq_accent_start</item><item name="liq_volume_color2">?attr/liq_accent_end</item></style>
+<style name="Liq8_volumestyle_2" parent=""><item name="liq_volume_color1">#70FFFFFF</item><item name="liq_volume_color2">#35FFFFFF</item></style>
+<style name="Liq8_volumesize_0" parent=""><item name="liq_volume_height">7dp</item></style>
+<style name="Liq8_volumesize_1" parent=""><item name="liq_volume_height">8dp</item></style>
+<style name="Liq8_volumesize_2" parent=""><item name="liq_volume_height">9dp</item></style>
+<style name="Liq8_volumesize_3" parent=""><item name="liq_volume_height">10dp</item></style>
+<style name="Liq8_volumesize_4" parent=""><item name="liq_volume_height">11dp</item></style>
+<style name="Liq8_volumesize_5" parent=""><item name="liq_volume_height">12dp</item></style>
+<style name="Liq8_volumesize_6" parent=""><item name="liq_volume_height">13dp</item></style>
+<style name="Liq8_volumesize_7" parent=""><item name="liq_volume_height">14dp</item></style>
+<style name="Liq8_volumesize_8" parent=""><item name="liq_volume_height">15dp</item></style>
+<style name="Liq8_volumewidth_0" parent=""><item name="liq_volume_margin">72dp</item></style>
+<style name="Liq8_volumewidth_1" parent=""><item name="liq_volume_margin">48dp</item></style>
+<style name="Liq8_volumewidth_2" parent=""><item name="liq_volume_margin">24dp</item></style>
+<style name="Liq8_volumewidth_3" parent=""><item name="liq_volume_margin">12dp</item></style>
+<style name="Liq8SleepDefault" parent="com.maxmpz.audioplayer:style/SleepTimerRoundKnob"></style>
+<style name="Liq8SleepColor" parent="com.maxmpz.audioplayer:style/SleepTimerRoundKnob"><item name="com.maxmpz.audioplayer:arcStartColor">?attr/liq_accent_start</item><item name="com.maxmpz.audioplayer:arcEndColor">?attr/liq_accent_end</item><item name="com.maxmpz.audioplayer:arcGlowStartColor">?attr/liq_accent_start</item><item name="com.maxmpz.audioplayer:arcGlowEndColor">?attr/liq_accent_end</item><item name="com.maxmpz.audioplayer:arcGlowWidth">2dp</item></style>
+<style name="Liq8SleepTrans" parent="com.maxmpz.audioplayer:style/SleepTimerRoundKnob"><item name="com.maxmpz.audioplayer:arcStartColor">#60FFFFFF</item><item name="com.maxmpz.audioplayer:arcEndColor">#25FFFFFF</item><item name="com.maxmpz.audioplayer:arcGlowWidth">0dp</item></style>
+<style name="Liq8_sleep_0" parent=""><item name="com.maxmpz.audioplayer:SleepTimerRoundKnob">@style/Liq8SleepDefault</item></style>
+<style name="Liq8_sleep_1" parent=""><item name="com.maxmpz.audioplayer:SleepTimerRoundKnob">@style/Liq8SleepColor</item></style>
+<style name="Liq8_sleep_2" parent=""><item name="com.maxmpz.audioplayer:SleepTimerRoundKnob">@style/Liq8SleepTrans</item></style>
+<style name="Liq8SubHidden" parent="RefTopSubAAButtons"><item name="android:visibility">gone</item></style>
+<style name="Liq8SubHiddenPlaying" parent="com.maxmpz.audioplayer:style/TopSubAAButtons_scenes_playing"><item name="android:visibility">gone</item></style>
+<style name="Liq8_screenbuttons_0" parent=""><item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Liq8SubHidden</item><item name="com.maxmpz.audioplayer:TopSubAAButtons_scenes_playing">@style/Liq8SubHiddenPlaying</item></style>
+<style name="Liq8_screenbuttons_1" parent=""><item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/RefTopSubAAButtons</item><item name="com.maxmpz.audioplayer:TopSubAAButtons_scenes_playing">@com.maxmpz.audioplayer:style/TopSubAAButtons_scenes_playing</item></style>
+<style name="Liq8_navmode_0" parent=""><item name="liq_nav_actual_margin">0dp</item></style>
+<style name="Liq8_navmode_1" parent=""><item name="liq_nav_actual_margin">?attr/liq_nav_floating_margin</item></style>
+<style name="Liq8_navwidth_0" parent=""><item name="liq_nav_floating_margin">36dp</item></style>
+<style name="Liq8_navwidth_1" parent=""><item name="liq_nav_floating_margin">34dp</item></style>
+<style name="Liq8_navwidth_2" parent=""><item name="liq_nav_floating_margin">32dp</item></style>
+<style name="Liq8_navwidth_3" parent=""><item name="liq_nav_floating_margin">31dp</item></style>
+<style name="Liq8_navwidth_4" parent=""><item name="liq_nav_floating_margin">29dp</item></style>
+<style name="Liq8_navwidth_5" parent=""><item name="liq_nav_floating_margin">27dp</item></style>
+<style name="Liq8_navwidth_6" parent=""><item name="liq_nav_floating_margin">25dp</item></style>
+<style name="Liq8_navwidth_7" parent=""><item name="liq_nav_floating_margin">23dp</item></style>
+<style name="Liq8_navwidth_8" parent=""><item name="liq_nav_floating_margin">22dp</item></style>
+<style name="Liq8_navwidth_9" parent=""><item name="liq_nav_floating_margin">20dp</item></style>
+<style name="Liq8_navwidth_10" parent=""><item name="liq_nav_floating_margin">18dp</item></style>
+<style name="Liq8_navwidth_11" parent=""><item name="liq_nav_floating_margin">16dp</item></style>
+<style name="Liq8_navwidth_12" parent=""><item name="liq_nav_floating_margin">14dp</item></style>
+<style name="Liq8_navwidth_13" parent=""><item name="liq_nav_floating_margin">13dp</item></style>
+<style name="Liq8_navwidth_14" parent=""><item name="liq_nav_floating_margin">11dp</item></style>
+<style name="Liq8_navwidth_15" parent=""><item name="liq_nav_floating_margin">9dp</item></style>
+<style name="Liq8_navwidth_16" parent=""><item name="liq_nav_floating_margin">7dp</item></style>
+<style name="Liq8_navwidth_17" parent=""><item name="liq_nav_floating_margin">5dp</item></style>
+<style name="Liq8_navwidth_18" parent=""><item name="liq_nav_floating_margin">4dp</item></style>
+<style name="Liq8_navwidth_19" parent=""><item name="liq_nav_floating_margin">2dp</item></style>
+<style name="Liq8_navwidth_20" parent=""><item name="liq_nav_floating_margin">0dp</item></style>
+<style name="Liq8_navfullcorners_0" parent=""><item name="liq_nav_draw_radius">0dp</item></style>
+<style name="Liq8_navfullcorners_1" parent=""><item name="liq_nav_draw_radius">?attr/liq_nav_radius</item></style>
+<style name="Liq8_navtrans_0" parent=""><item name="liq_nav_main_bg">@drawable/p7_nav_bg</item></style>
+<style name="Liq8_navtrans_1" parent=""><item name="liq_nav_main_bg">#00000000</item></style>
+<style name="Liq8NavLogoHidden" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">gone</item></style>
+<style name="Liq8NavLogoPA" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">visible</item><item name="android:drawable">@com.maxmpz.audioplayer:drawable/logo_navbar_hamburger</item></style>
+<style name="Liq8NavLogoPL" parent="com.maxmpz.audioplayer:style/NavbarExtensionLogo"><item name="android:visibility">visible</item><item name="android:drawable">@drawable/powerliq_icon</item><item name="com.maxmpz.audioplayer:drawableTint">@null</item></style>
+<style name="Liq8_navlogo_0" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoHidden</item></style>
+<style name="Liq8_navlogo_1" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoPA</item></style>
+<style name="Liq8_navlogo_2" parent=""><item name="com.maxmpz.audioplayer:NavbarExtensionLogo">@style/Liq8NavLogoPL</item></style>
+<style name="Liq8NavSeek0" parent="com.maxmpz.audioplayer:style/NavbarSeekbar"><item name="android:progressDrawable">@drawable/p8_seek_gradient</item><item name="android:alpha">1</item></style>
+<style name="Liq8NavSeek1" parent="com.maxmpz.audioplayer:style/NavbarSeekbar"><item name="android:progressDrawable">@drawable/p8_seek_gradient</item><item name="android:alpha">.48</item></style>
+<style name="Liq8NavSeek2" parent="com.maxmpz.audioplayer:style/NavbarSeekbar"><item name="android:progressDrawable">@drawable/p8_seek_dashed</item><item name="android:alpha">1</item></style>
+<style name="Liq8NavSeek3" parent="com.maxmpz.audioplayer:style/NavbarSeekbar"><item name="android:progressDrawable">@drawable/p8_seek_dashed</item><item name="android:alpha">.48</item></style>
+<style name="Liq8_navseek_0" parent=""><item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Liq8NavSeek0</item></style>
+<style name="Liq8_navseek_1" parent=""><item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Liq8NavSeek1</item></style>
+<style name="Liq8_navseek_2" parent=""><item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Liq8NavSeek2</item></style>
+<style name="Liq8_navseek_3" parent=""><item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Liq8NavSeek3</item></style>
+<style name="Liq8MiniArt" parent="com.maxmpz.audioplayer:style/ItemMiniplayerAAImage"><item name="android:visibility">?attr/liq_mini_art_vis</item><item name="android:foreground">?attr/liq_mini_art_overlay</item></style>
+<style name="Liq8_minicover_0" parent=""><item name="liq_mini_art_vis">2</item></style>
+<style name="Liq8_minicover_1" parent=""><item name="liq_mini_art_vis">0</item></style>
+<style name="Liq8_minioverlay_0" parent=""><item name="liq_mini_art_overlay">#00000000</item></style>
+<style name="Liq8_minioverlay_1" parent=""><item name="liq_mini_art_overlay">@drawable/p8_mini_overlay</item></style>
+<style name="Liq8_parameq_0" parent=""><item name="com.maxmpz.audioplayer:EqParamColorSet">@com.maxmpz.audioplayer:array/EqParamColorSet_Default</item></style>
+<style name="Liq8_parameq_1" parent=""><item name="com.maxmpz.audioplayer:EqParamColorSet">@array/p8_param_palette</item></style>
+<style name="Liq8_EqToneRoundKnob" parent="com.maxmpz.audioplayer:style/EqToneRoundKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
+<style name="Liq8_EqBassToneKnobLayout" parent="com.maxmpz.audioplayer:style/EqBassToneKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqToneRoundKnob</item></style>
+<style name="Liq8_EqTrebleToneKnobLayout" parent="com.maxmpz.audioplayer:style/EqTrebleToneKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqToneRoundKnob</item></style>
+<style name="Liq8_EqBalanceKnobLayoutKnob" parent="com.maxmpz.audioplayer:style/EqBalanceKnobLayoutKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
+<style name="Liq8_EqBalanceKnobLayout" parent="com.maxmpz.audioplayer:style/EqBalanceKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqBalanceKnobLayoutKnob</item></style>
+<style name="Liq8_EqSFXKnobLayoutKnob" parent="com.maxmpz.audioplayer:style/EqSFXKnobLayoutKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
+<style name="Liq8_EqSFXKnobLayout" parent="com.maxmpz.audioplayer:style/EqSFXKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqSFXKnobLayoutKnob</item></style>
+<style name="Liq8_EqTempoRoundKnob" parent="com.maxmpz.audioplayer:style/EqTempoRoundKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
+<style name="Liq8_EqTempoKnobLayout" parent="com.maxmpz.audioplayer:style/EqTempoKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqTempoRoundKnob</item></style>
+<style name="Liq8_EqLargerResizableRoundKnob" parent="com.maxmpz.audioplayer:style/EqLargerResizableRoundKnob"><item name="com.maxmpz.audioplayer:knob">@drawable/p8_knob_body</item></style>
+<style name="Liq8_EqVolumeKnobLayout" parent="com.maxmpz.audioplayer:style/EqVolumeKnobLayout"><item name="com.maxmpz.audioplayer:roundKnobStyle">@style/Liq8_EqLargerResizableRoundKnob</item></style>
+<style name="Liq8_knobstroke_0" parent=""><item name="liq_knob_ring_dash">0dp</item><item name="liq_knob_ring_gap">0dp</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item></style>
+<style name="Liq8_knobstroke_1" parent=""><item name="liq_knob_ring_dash">4dp</item><item name="liq_knob_ring_gap">3dp</item><item name="com.maxmpz.audioplayer:EqBassToneKnobLayout">@style/Liq8_EqBassToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqTrebleToneKnobLayout">@style/Liq8_EqTrebleToneKnobLayout</item><item name="com.maxmpz.audioplayer:EqBalanceKnobLayout">@style/Liq8_EqBalanceKnobLayout</item><item name="com.maxmpz.audioplayer:EqSFXKnobLayout">@style/Liq8_EqSFXKnobLayout</item><item name="com.maxmpz.audioplayer:EqTempoKnobLayout">@style/Liq8_EqTempoKnobLayout</item><item name="com.maxmpz.audioplayer:EqVolumeKnobLayout">@style/Liq8_EqVolumeKnobLayout</item></style>
+<style name="Liq8_knobstrokesize_0" parent=""><item name="liq_knob_ring_width">1dp</item><item name="com.maxmpz.audioplayer:arcWidth">1dp</item></style>
+<style name="Liq8_knobstrokesize_1" parent=""><item name="liq_knob_ring_width">2dp</item><item name="com.maxmpz.audioplayer:arcWidth">2dp</item></style>
+<style name="Liq8_knobstrokesize_2" parent=""><item name="liq_knob_ring_width">3dp</item><item name="com.maxmpz.audioplayer:arcWidth">3dp</item></style>
+<style name="Liq8_knobstrokesize_3" parent=""><item name="liq_knob_ring_width">4dp</item><item name="com.maxmpz.audioplayer:arcWidth">4dp</item></style>
+<style name="Liq8_knobstrokesize_4" parent=""><item name="liq_knob_ring_width">5dp</item><item name="com.maxmpz.audioplayer:arcWidth">5dp</item></style>
+<style name="Liq8_knobstrokesize_5" parent=""><item name="liq_knob_ring_width">6dp</item><item name="com.maxmpz.audioplayer:arcWidth">6dp</item></style>
+<style name="Liq8_knobstrokesize_6" parent=""><item name="liq_knob_ring_width">7dp</item><item name="com.maxmpz.audioplayer:arcWidth">7dp</item></style>
+<style name="Liq8_knobstrokesize_7" parent=""><item name="liq_knob_ring_width">8dp</item><item name="com.maxmpz.audioplayer:arcWidth">8dp</item></style>
+<style name="Liq8_knobstrokesize_8" parent=""><item name="liq_knob_ring_width">9dp</item><item name="com.maxmpz.audioplayer:arcWidth">9dp</item></style>
+<style name="Liq8_knobstrokesize_9" parent=""><item name="liq_knob_ring_width">10dp</item><item name="com.maxmpz.audioplayer:arcWidth">10dp</item></style>
+<style name="Liq8_knobbg_0" parent=""><item name="liq_knob_body_bg">#00000000</item><item name="com.maxmpz.audioplayer:colorKnobBg">#00000000</item></style>
+<style name="Liq8_knobbg_1" parent=""><item name="liq_knob_body_bg">#FF292D34</item><item name="com.maxmpz.audioplayer:colorKnobBg">#FF292D34</item></style>
+<style name="Liq8_knobbg_2" parent=""><item name="liq_knob_body_bg">#503B424C</item><item name="com.maxmpz.audioplayer:colorKnobBg">#503B424C</item></style>
+<style name="Liq8_spectrum_0" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-0.milk</item></style>
+<style name="Liq8_spectrum_1" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-1.milk</item></style>
+<style name="Liq8_spectrum_2" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-2.milk</item></style>
+<style name="Liq8_spectrum_3" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-3.milk</item></style>
+<style name="Liq8_spectrum_4" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-4.milk</item></style>
+<style name="Liq8_spectrum_5" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-5.milk</item></style>
+<style name="Liq8_spectrum_6" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-6.milk</item></style>
+<style name="Liq8_spectrum_7" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-7.milk</item></style>
+<style name="Liq8_spectrum_8" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-8.milk</item></style>
+<style name="Liq8_spectrum_9" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-9.milk</item></style>
+<style name="Liq8_spectrum_10" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-10.milk</item></style>
+<style name="Liq8_spectrum_11" parent=""><item name="com.maxmpz.audioplayer:EqMilkFrs_presetUri">apk://com.powerliq.poweramp.v3.skins.liquid#PowerLiq-spectrum-11.milk</item></style></resources>
