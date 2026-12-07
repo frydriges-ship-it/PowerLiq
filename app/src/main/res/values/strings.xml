@@ -1,4 +1,11 @@
 <resources>
 <string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Translucent glass surfaces, rounded artwork and icy accents.</string>
-<string name="glass">Liquid Glass</string><string name="glass_density">Glass density</string><string name="glass_clear">Clear</string><string name="glass_frost">Frosted</string><string name="glass_dark">Deep</string><string name="accent">Accent</string><string name="ice">Ice blue</string><string name="lavender">Lavender</string><string name="mint">Mint</string><string name="simple_seek">Simple progress bar</string><string name="alternative">Track labels below cover</string>
+<string name="glass">Liquid Glass</string><string name="glass_density">Glass density</string><string name="glass_clear">No background</string><string name="glass_frost">Frosted</string><string name="glass_dark">Deep</string><string name="accent">Accent</string><string name="ice">Ice blue</string><string name="lavender">Lavender</string><string name="mint">Mint</string><string name="simple_seek">Simple progress bar</string><string name="alternative">Track labels below cover</string>
+<string name="layout_section">Player layout</string>
+<string name="layout_mode">Player layout</string>
+<string name="reference_layout">Reference · compact waveform</string>
+<string name="linear_layout">Linear progress bar</string>
+<string name="original_layout">Classic Poweramp</string>
+<string name="red">Muted red</string>
+<string name="neutral">Neutral white</string>
 </resources>

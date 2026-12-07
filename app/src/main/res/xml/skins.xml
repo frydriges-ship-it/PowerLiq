@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <skins targetBuild="1025">
     <skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" allowNewPadding="true">
+        <category name="@string/layout_section">
+            <radio key="layout_v2" name="@string/layout_mode" defaultValue="@style/PowerLiqReference">
+                <option name="@string/reference_layout" overlapStyle="@style/PowerLiqReference"/>
+                <option name="@string/linear_layout" overlapStyle="@style/PowerLiqLinear"/>
+                <option name="@string/original_layout" overlapStyle=""/>
+            </radio>
+        </category>
         <category name="@string/glass">
             <radio key="glass_density" name="@string/glass_density" defaultValue="">
                 <option name="@string/glass_clear" overlapStyle=""/>
@@ -8,12 +15,11 @@
                 <option name="@string/glass_dark" overlapStyle="@style/PowerLiqDeep"/>
             </radio>
             <radio key="accent" name="@string/accent" defaultValue="">
-                <option name="@string/ice" overlapStyle=""/>
+                <option name="@string/neutral" overlapStyle=""/>
                 <option name="@string/lavender" overlapStyle="@style/PowerLiqLavender"/>
                 <option name="@string/mint" overlapStyle="@style/PowerLiqMint"/>
+                <option name="@string/red" overlapStyle="@style/PowerLiqRed"/>
             </radio>
-            <option key="alternative" name="@string/alternative" overlapAttr="@com.maxmpz.audioplayer:attr/overlap_alt_layout" checkedByDefault="false"/>
-            <option key="simple_seek" name="@string/simple_seek" overlapAttr="@com.maxmpz.audioplayer:attr/overlap_plain_seekbar" checkedByDefault="true"/>
         </category>
     </skin>
 </skins>

@@ -7,3 +7,6 @@ Signing: first previews use a disposable debug certificate unless the repository
 
 ## 0.1.1
 Use the SDK's native plain seekbar overlay, selected after the alternative layout option, rather than the static waveform overlay. The setting is on by default for new installs. Device testing of this correction is pending.
+
+## 0.2.0
+Reference-inspired layout: compact waveform near artwork, independent transport row, understated neutral glass, transparent navigation option, alternate linear seekbar. Experimental scene overrides; verify layout on device before treating as final. On upgrade select the new reference layout and no-background option explicitly if old settings were retained. No true refraction.

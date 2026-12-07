@@ -1,4 +1,11 @@
 <resources>
 <string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Полупрозрачное стекло, скруглённые обложки и холодные акценты.</string>
-<string name="glass">Жидкое стекло</string><string name="glass_density">Плотность стекла</string><string name="glass_clear">Прозрачное</string><string name="glass_frost">Матовое</string><string name="glass_dark">Тёмное</string><string name="accent">Цвет акцента</string><string name="ice">Ледяной</string><string name="lavender">Лавандовый</string><string name="mint">Мятный</string><string name="simple_seek">Обычная шкала прогресса</string><string name="alternative">Названия под обложкой</string>
+<string name="glass">Жидкое стекло</string><string name="glass_density">Плотность стекла</string><string name="glass_clear">Без фона</string><string name="glass_frost">Матовое</string><string name="glass_dark">Тёмное</string><string name="accent">Цвет акцента</string><string name="ice">Ледяной</string><string name="lavender">Лавандовый</string><string name="mint">Мятный</string><string name="simple_seek">Обычная шкала прогресса</string><string name="alternative">Названия под обложкой</string>
+<string name="layout_section">Компоновка плеера</string>
+<string name="layout_mode">Вид плеера</string>
+<string name="reference_layout">Референс · компактная волна</string>
+<string name="linear_layout">Линейная шкала</string>
+<string name="original_layout">Классический Poweramp</string>
+<string name="red">Приглушённый красный</string>
+<string name="neutral">Нейтральный белый</string>
 </resources>
