@@ -25,8 +25,13 @@ jobs:
           mkdir -p sdk
           curl --fail --location --retry 3 'https://raw.githubusercontent.com/maxmpz/powerampapi/29b5a63de922d7b4adac01a78585fb8e733e5a5d/Poweramp-build-1007-resources.zip' -o sdk/Poweramp-build-1007-resources.zip
           unzip -tq sdk/Poweramp-build-1007-resources.zip
+      - name: Set up Android command-line tools
+        uses: android-actions/setup-android@v3
       - name: Install Android SDK
-        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+        run: |
+          sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
       - name: Configure signing
         env:
           PRIVATE_KEY: ${{ secrets.POWERLIQ_KEYSTORE_BASE64 }}
