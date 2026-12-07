@@ -17,14 +17,8 @@
 <item name="com.maxmpz.audioplayer:navbar_marginB">6dp</item>
 <item name="com.maxmpz.audioplayer:navbar_marginLR">8dp</item>
 <item name="com.maxmpz.audioplayer:colorSeekbarBg">#40FFFFFF</item>
-<item name="com.maxmpz.audioplayer:main_play">@drawable/liq_play</item>
-<item name="com.maxmpz.audioplayer:main_pro_pause">@drawable/liq_pause</item>
 <item name="com.maxmpz.audioplayer:TopWaveseek">@style/RefTopWaveseek</item>
-<item name="android:colorAccent">#FFE8E8E8</item><item name="com.maxmpz.audioplayer:main_rw">@drawable/liq_prev</item>
-<item name="com.maxmpz.audioplayer:main_ff">@drawable/liq_next</item>
-<item name="com.maxmpz.audioplayer:main_prev_cat">@drawable/liq_category_prev</item>
-<item name="com.maxmpz.audioplayer:main_next_cat">@drawable/liq_category_next</item>
-<item name="com.maxmpz.audioplayer:NavBarButton">@style/LiqNavButton</item>
+<item name="android:colorAccent">#FFE8E8E8</item><item name="com.maxmpz.audioplayer:NavBarButton">@style/LiqNavButton</item>
 <item name="com.maxmpz.audioplayer:colorBgNavbar">#00101012</item>
 <item name="com.maxmpz.audioplayer:ItemTrackTitle_Text">@style/LiqTitleText</item>
 <item name="com.maxmpz.audioplayer:ItemTrackLine2_Text">@style/LiqLineText</item>
@@ -163,6 +157,46 @@
 <item name="com.maxmpz.audioplayer:aaBlurIntensity">.45</item>
 <item name="com.maxmpz.audioplayer:aaBlurSaturation">1.5</item>
 <item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
+
+<item name="liq_accent_start">#FFF2F3F5</item>
+<item name="liq_accent_end">#FFA6B6D1</item>
+<item name="liq_button_tl">100dp</item>
+<item name="liq_button_tr">100dp</item>
+<item name="liq_button_bl">100dp</item>
+<item name="liq_button_br">100dp</item>
+<item name="liq_library_tl">12dp</item>
+<item name="liq_library_tr">12dp</item>
+<item name="liq_library_bl">12dp</item>
+<item name="liq_library_br">12dp</item>
+<item name="liq_button_angle">270</item>
+<item name="liq_button_dash">0dp</item>
+<item name="liq_button_dashgap">0dp</item>
+<item name="liq_lib_fill1">#22FFFFFF</item>
+<item name="liq_lib_fill2">#0DFFFFFF</item>
+<item name="liq_lib_angle">270</item>
+<item name="liq_lib_stroke">#35FFFFFF</item>
+<item name="liq_selected_start">#30FFFFFF</item>
+<item name="liq_selected_end">#10FFFFFF</item>
+<item name="liq_selected_angle">270</item>
+<item name="liq_selected_radius">15dp</item>
+<item name="liq_selected_stroke">1dp</item>
+<item name="liq_selected_dash">0dp</item>
+<item name="liq_selected_dashgap">0dp</item>
+<item name="liq_lyrics_font">sans-serif</item>
+<item name="liq_lyrics_ink">#FFF5F5F5</item>
+<item name="liq_nav_start">#00000000</item>
+<item name="liq_nav_end">#00000000</item>
+<item name="liq_nav_angle">270</item>
+<item name="liq_eqwidth">32dp</item>
+<item name="com.maxmpz.audioplayer:ItemLyricsTitle_Text">@style/Liq7LyricsText</item>
+<item name="com.maxmpz.audioplayer:ItemTrack">@style/Liq7Track</item>
+<item name="com.maxmpz.audioplayer:ItemTrackCatImage">@style/Liq7CategoryImage</item>
+<item name="com.maxmpz.audioplayer:main_play">@drawable/p7_play_solid</item>
+<item name="com.maxmpz.audioplayer:main_pro_pause">@drawable/p7_pause_solid</item>
+<item name="com.maxmpz.audioplayer:main_rw">@drawable/p7_prev_solid</item>
+<item name="com.maxmpz.audioplayer:main_ff">@drawable/p7_next_solid</item>
+<item name="com.maxmpz.audioplayer:main_prev_cat">@drawable/p7_category_prev_solid</item>
+<item name="com.maxmpz.audioplayer:main_next_cat">@drawable/p7_category_next_solid</item>
 </style>
 <style name="LiqNavbar" parent="com.maxmpz.audioplayer:Navbar"><item name="android:background">@android:color/transparent</item></style>
 <style name="LiqNavbarSheet" parent="com.maxmpz.audioplayer:Navbar_scene_navbar_1line_sheet"><item name="android:background">@android:color/transparent</item></style>

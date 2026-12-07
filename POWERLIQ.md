@@ -22,3 +22,6 @@ Three coordinated presets with independent overrides, two-layer optical highligh
 
 ## 0.6.0
 Native-only settings reorganized using the eight-section structure of the inspected Proxima APK as a reference. Original resources and SDK assets only; no Proxima code, drawables, or licensing logic copied. Independent controls for accent, background, artwork, buttons, waveform, navigation, lyrics and limited equalizer cosmetics. Studio removed from the launcher. Device validation is still required; not full Proxima parity.
+
+## 0.7.0
+Expanded native settings based on analysis of the reference skin menu, not copied code or assets. Original palette of 68 accent pairs and 16 backgrounds, Material You colors on Android 12+, individual corner geometry for buttons and category backgrounds, selected track state styling, granular artwork settings, native seekbar variants, lyrics and mini-player options, and equalizer cosmetics. Some settings are approximate to the native SDK and need device verification; plain seekbar uses native scene geometry. No detached editor, no exact Proxima clone. Remaining parity gaps: original fonts, specialized layouts and visualizer presets, dedicated player gradient/transparent background modes, volume slider and sleep timer options. Permanent signing requires existing secret.
