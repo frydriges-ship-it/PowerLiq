@@ -78,17 +78,17 @@ jobs:
       - name: Verify signature
         run: |
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose app/build/outputs/apk/debug/app-debug.apk
-          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.5.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.6.0.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: PowerLiq-0.5.0
+          name: PowerLiq-0.6.0
           path: |
-            PowerLiq-0.5.0.apk
+            PowerLiq-0.6.0.apk
             powerliq-resource-ids.txt
       - name: Publish preview
         if: env.POWERLIQ_SIGNED == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="preview-0.5.0-${GITHUB_RUN_NUMBER}"
-          gh release create "$TAG" PowerLiq-0.5.0.apk powerliq-resource-ids.txt --target "$GITHUB_SHA" --title "PowerLiq 0.5.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Coordinated materials, live local Studio preview and restored native scene behavior. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Signed using the persistent project key." --prerelease
+          TAG="preview-0.6.0-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" PowerLiq-0.6.0.apk powerliq-resource-ids.txt --target "$GITHUB_SHA" --title "PowerLiq 0.6.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Native Proxima-inspired settings organization; no separate preview editor. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Signed using the persistent project key." --prerelease

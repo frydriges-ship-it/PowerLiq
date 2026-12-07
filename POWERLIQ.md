@@ -19,3 +19,6 @@ Single dark reference layout; obsolete layout overlays and conflicting white fil
 
 ## 0.5.0
 Three coordinated presets with independent overrides, two-layer optical highlights, native animation-state restoration and optional three-button transport. The companion Studio uses a JSON model generated from the same skin styles/options. Studio previews demo content only; Android application sandbox and the documented SDK do not expose a supported write path into Poweramp's private skin settings. Copy the chosen values and apply them in Poweramp manually. Stable IDs are restored from a prior release or artifact where available. Signing secret is still required for a permanent release. Device validation remains required.
+
+## 0.6.0
+Native-only settings reorganized using the eight-section structure of the inspected Proxima APK as a reference. Original resources and SDK assets only; no Proxima code, drawables, or licensing logic copied. Independent controls for accent, background, artwork, buttons, waveform, navigation, lyrics and limited equalizer cosmetics. Studio removed from the launcher. Device validation is still required; not full Proxima parity.
