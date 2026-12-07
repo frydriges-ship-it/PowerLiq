@@ -1,28 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <skins targetBuild="1025">
-    <skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" allowNewPadding="true">
-        <category name="@string/layout_section">
-            <radio key="layout_v2" name="@string/layout_mode" defaultValue="@style/PowerLiqReference">
-                <option name="@string/reference_layout" overlapStyle="@style/PowerLiqReference"/>
-                <option name="@string/linear_layout" overlapStyle="@style/PowerLiqLinear"/>
-                <option name="@string/original_layout" overlapStyle=""/>
-            </radio>
-        </category>
-        <category name="@string/glass">
-            <radio key="glass_density" name="@string/glass_density" defaultValue="">
-                <option name="@string/glass_clear" overlapStyle=""/>
-                <option name="@string/glass_frost" overlapStyle="@style/PowerLiqFrost"/>
-                <option name="@string/glass_dark" overlapStyle="@style/PowerLiqDeep"/>
-            </radio>
-            <radio key="accent" name="@string/accent" defaultValue="">
-                <option name="@string/neutral" overlapStyle=""/>
-                <option name="@string/lavender" overlapStyle="@style/PowerLiqLavender"/>
-                <option name="@string/mint" overlapStyle="@style/PowerLiqMint"/>
-                <option name="@string/red" overlapStyle="@style/PowerLiqRed"/>
-            </radio>
-        </category>
-    <page name="@string/page_art" summary="@string/page_art_summary">
-<seekbarOptions key="cfg_artcorner" name="@string/cfg_artcorner" defaultValue="@style/LiqCfg_artcorner_12" summary="%s">
+<skin name="@string/skin_name" author="@string/skin_author" description="@string/skin_description" style="@style/PowerLiq" forceGlobalOptions="false" allowNewPadding="true">
+<msg line1="@string/editor_intro" smallLine1="@string/editor_preview_hint"/>
+<page name="@string/page_art" summary="@string/page_art_summary" icon="@drawable/preview_page_art" iconTint="none">
+<msg icon="@drawable/preview_page_art" iconTint="none" line1="@string/page_art_summary" smallLine1="@string/editor_preview_hint"/>
+
+<seekbarOptions key="v4_artcorner" name="@string/cfg_artcorner" defaultValue="@style/LiqCfg_artcorner_12" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_artcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_artcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_artcorner_2"/>
@@ -57,7 +40,7 @@
 <option name="62dp" overlapStyle="@style/LiqCfg_artcorner_31"/>
 <option name="64dp" overlapStyle="@style/LiqCfg_artcorner_32"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_trackcorner" name="@string/cfg_trackcorner" defaultValue="@style/LiqCfg_trackcorner_5" summary="%s">
+<seekbarOptions key="v4_trackcorner" name="@string/cfg_trackcorner" defaultValue="@style/LiqCfg_trackcorner_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_trackcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_trackcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_trackcorner_2"/>
@@ -80,7 +63,7 @@
 <option name="38dp" overlapStyle="@style/LiqCfg_trackcorner_19"/>
 <option name="40dp" overlapStyle="@style/LiqCfg_trackcorner_20"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_albumcorner" name="@string/cfg_albumcorner" defaultValue="@style/LiqCfg_albumcorner_9" summary="%s">
+<seekbarOptions key="v4_albumcorner" name="@string/cfg_albumcorner" defaultValue="@style/LiqCfg_albumcorner_9" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_albumcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_albumcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_albumcorner_2"/>
@@ -108,7 +91,7 @@
 <option name="48dp" overlapStyle="@style/LiqCfg_albumcorner_24"/>
 <option name="50dp" overlapStyle="@style/LiqCfg_albumcorner_25"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_artshadow" name="@string/cfg_artshadow" defaultValue="@style/LiqCfg_artshadow_4" summary="%s">
+<seekbarOptions key="v4_artshadow" name="@string/cfg_artshadow" defaultValue="@style/LiqCfg_artshadow_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_artshadow_0"/>
 <option name="1dp" overlapStyle="@style/LiqCfg_artshadow_1"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_artshadow_2"/>
@@ -119,7 +102,7 @@
 <option name="7dp" overlapStyle="@style/LiqCfg_artshadow_7"/>
 <option name="8dp" overlapStyle="@style/LiqCfg_artshadow_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_libshadow" name="@string/cfg_libshadow" defaultValue="@style/LiqCfg_libshadow_2" summary="%s">
+<seekbarOptions key="v4_libshadow" name="@string/cfg_libshadow" defaultValue="@style/LiqCfg_libshadow_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_libshadow_0"/>
 <option name="1dp" overlapStyle="@style/LiqCfg_libshadow_1"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_libshadow_2"/>
@@ -130,7 +113,7 @@
 <option name="7dp" overlapStyle="@style/LiqCfg_libshadow_7"/>
 <option name="8dp" overlapStyle="@style/LiqCfg_libshadow_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_artscale" name="@string/cfg_artscale" defaultValue="@style/LiqCfg_artscale_6" summary="%s">
+<seekbarOptions key="v4_artscale" name="@string/cfg_artscale" defaultValue="@style/LiqCfg_artscale_6" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="70%" overlapStyle="@style/LiqCfg_artscale_0"/>
 <option name="75%" overlapStyle="@style/LiqCfg_artscale_1"/>
 <option name="80%" overlapStyle="@style/LiqCfg_artscale_2"/>
@@ -139,9 +122,12 @@
 <option name="95%" overlapStyle="@style/LiqCfg_artscale_5"/>
 <option name="100%" overlapStyle="@style/LiqCfg_artscale_6"/>
 </seekbarOptions>
+
 </page>
-<page name="@string/page_transport" summary="@string/page_transport_summary">
-<seekbarOptions key="cfg_playsize" name="@string/cfg_playsize" defaultValue="@style/LiqCfg_playsize_8" summary="%s">
+<page name="@string/page_transport" summary="@string/page_transport_summary" icon="@drawable/preview_page_transport" iconTint="none">
+<msg icon="@drawable/preview_page_transport" iconTint="none" line1="@string/page_transport_summary" smallLine1="@string/editor_preview_hint"/>
+
+<seekbarOptions key="v4_playsize" name="@string/cfg_playsize" defaultValue="@style/LiqCfg_playsize_8" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="48dp" overlapStyle="@style/LiqCfg_playsize_0"/>
 <option name="52dp" overlapStyle="@style/LiqCfg_playsize_1"/>
 <option name="56dp" overlapStyle="@style/LiqCfg_playsize_2"/>
@@ -156,7 +142,7 @@
 <option name="92dp" overlapStyle="@style/LiqCfg_playsize_11"/>
 <option name="96dp" overlapStyle="@style/LiqCfg_playsize_12"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_mediumsize" name="@string/cfg_mediumsize" defaultValue="@style/LiqCfg_mediumsize_5" summary="%s">
+<seekbarOptions key="v4_mediumsize" name="@string/cfg_mediumsize" defaultValue="@style/LiqCfg_mediumsize_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="32dp" overlapStyle="@style/LiqCfg_mediumsize_0"/>
 <option name="36dp" overlapStyle="@style/LiqCfg_mediumsize_1"/>
 <option name="40dp" overlapStyle="@style/LiqCfg_mediumsize_2"/>
@@ -168,7 +154,7 @@
 <option name="64dp" overlapStyle="@style/LiqCfg_mediumsize_8"/>
 <option name="68dp" overlapStyle="@style/LiqCfg_mediumsize_9"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_smallsize" name="@string/cfg_smallsize" defaultValue="@style/LiqCfg_smallsize_3" summary="%s">
+<seekbarOptions key="v4_smallsize" name="@string/cfg_smallsize" defaultValue="@style/LiqCfg_smallsize_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="20dp" overlapStyle="@style/LiqCfg_smallsize_0"/>
 <option name="24dp" overlapStyle="@style/LiqCfg_smallsize_1"/>
 <option name="28dp" overlapStyle="@style/LiqCfg_smallsize_2"/>
@@ -177,7 +163,7 @@
 <option name="40dp" overlapStyle="@style/LiqCfg_smallsize_5"/>
 <option name="44dp" overlapStyle="@style/LiqCfg_smallsize_6"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_rowposition" name="@string/cfg_rowposition" defaultValue="@style/LiqCfg_rowposition_4" summary="%s">
+<seekbarOptions key="v4_rowposition" name="@string/cfg_rowposition" defaultValue="@style/LiqCfg_rowposition_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="-16dp" overlapStyle="@style/LiqCfg_rowposition_0"/>
 <option name="-12dp" overlapStyle="@style/LiqCfg_rowposition_1"/>
 <option name="-8dp" overlapStyle="@style/LiqCfg_rowposition_2"/>
@@ -188,7 +174,7 @@
 <option name="12dp" overlapStyle="@style/LiqCfg_rowposition_7"/>
 <option name="16dp" overlapStyle="@style/LiqCfg_rowposition_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_buttongap" name="@string/cfg_buttongap" defaultValue="@style/LiqCfg_buttongap_5" summary="%s">
+<seekbarOptions key="v4_buttongap" name="@string/cfg_buttongap" defaultValue="@style/LiqCfg_buttongap_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="2dp" overlapStyle="@style/LiqCfg_buttongap_0"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_buttongap_1"/>
 <option name="6dp" overlapStyle="@style/LiqCfg_buttongap_2"/>
@@ -199,7 +185,7 @@
 <option name="16dp" overlapStyle="@style/LiqCfg_buttongap_7"/>
 <option name="18dp" overlapStyle="@style/LiqCfg_buttongap_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_categorygap" name="@string/cfg_categorygap" defaultValue="@style/LiqCfg_categorygap_4" summary="%s">
+<seekbarOptions key="v4_categorygap" name="@string/cfg_categorygap" defaultValue="@style/LiqCfg_categorygap_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="1dp" overlapStyle="@style/LiqCfg_categorygap_0"/>
 <option name="3dp" overlapStyle="@style/LiqCfg_categorygap_1"/>
 <option name="5dp" overlapStyle="@style/LiqCfg_categorygap_2"/>
@@ -208,26 +194,27 @@
 <option name="11dp" overlapStyle="@style/LiqCfg_categorygap_5"/>
 <option name="13dp" overlapStyle="@style/LiqCfg_categorygap_6"/>
 </seekbarOptions>
-<radio key="cfg_buttonshape" name="@string/cfg_buttonshape" defaultValue="@style/LiqCfg_buttonshape_0">
-<option name="@string/cfg_buttonshape_0" overlapStyle="@style/LiqCfg_buttonshape_0"/>
-<option name="@string/cfg_buttonshape_1" overlapStyle="@style/LiqCfg_buttonshape_1"/>
-<option name="@string/cfg_buttonshape_2" overlapStyle="@style/LiqCfg_buttonshape_2"/>
-<option name="@string/cfg_buttonshape_3" overlapStyle="@style/LiqCfg_buttonshape_3"/>
+<category name="@string/transport_material">
+<radio key="v4_buttonshape" name="@string/cfg_buttonshape" defaultValue="@style/LiqCfg_buttonshape_0">
+<option name="@string/cfg_buttonshape_0" overlapStyle="@style/LiqCfg_buttonshape_0" icon="@drawable/preview_shape0" iconTint="none"/>
+<option name="@string/cfg_buttonshape_1" overlapStyle="@style/LiqCfg_buttonshape_1" icon="@drawable/preview_shape1" iconTint="none"/>
+<option name="@string/cfg_buttonshape_2" overlapStyle="@style/LiqCfg_buttonshape_2" icon="@drawable/preview_shape2" iconTint="none"/>
+<option name="@string/cfg_buttonshape_3" overlapStyle="@style/LiqCfg_buttonshape_3" icon="@drawable/preview_shape3" iconTint="none"/>
 </radio>
-<radio key="cfg_buttonfill" name="@string/cfg_buttonfill" defaultValue="@style/LiqCfg_buttonfill_0">
-<option name="@string/cfg_buttonfill_0" overlapStyle="@style/LiqCfg_buttonfill_0"/>
-<option name="@string/cfg_buttonfill_1" overlapStyle="@style/LiqCfg_buttonfill_1"/>
-<option name="@string/cfg_buttonfill_2" overlapStyle="@style/LiqCfg_buttonfill_2"/>
-<option name="@string/cfg_buttonfill_3" overlapStyle="@style/LiqCfg_buttonfill_3"/>
-<option name="@string/cfg_buttonfill_4" overlapStyle="@style/LiqCfg_buttonfill_4"/>
+<radio key="v4_buttonfill" name="@string/cfg_buttonfill" defaultValue="@style/LiqCfg_buttonfill_0">
+<option name="@string/cfg_buttonfill_0" overlapStyle="@style/LiqCfg_buttonfill_0" icon="@drawable/preview_fill0" iconTint="none"/>
+<option name="@string/cfg_buttonfill_1" overlapStyle="@style/LiqCfg_buttonfill_1" icon="@drawable/preview_fill1" iconTint="none"/>
+<option name="@string/cfg_buttonfill_2" overlapStyle="@style/LiqCfg_buttonfill_2" icon="@drawable/preview_fill2" iconTint="none"/>
+<option name="@string/cfg_buttonfill_3" overlapStyle="@style/LiqCfg_buttonfill_3" icon="@drawable/preview_fill3" iconTint="none"/>
+
 </radio>
-<seekbarOptions key="cfg_buttonborder" name="@string/cfg_buttonborder" defaultValue="@style/LiqCfg_buttonborder_1" summary="%s">
+<seekbarOptions key="v4_buttonborder" name="@string/cfg_buttonborder" defaultValue="@style/LiqCfg_buttonborder_1" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_buttonborder_0"/>
 <option name="1dp" overlapStyle="@style/LiqCfg_buttonborder_1"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_buttonborder_2"/>
 <option name="3dp" overlapStyle="@style/LiqCfg_buttonborder_3"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_borderopacity" name="@string/cfg_borderopacity" defaultValue="@style/LiqCfg_borderopacity_2" summary="%s">
+<seekbarOptions key="v4_borderopacity" name="@string/cfg_borderopacity" defaultValue="@style/LiqCfg_borderopacity_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0%" overlapStyle="@style/LiqCfg_borderopacity_0"/>
 <option name="10%" overlapStyle="@style/LiqCfg_borderopacity_1"/>
 <option name="20%" overlapStyle="@style/LiqCfg_borderopacity_2"/>
@@ -238,18 +225,28 @@
 <option name="80%" overlapStyle="@style/LiqCfg_borderopacity_7"/>
 <option name="100%" overlapStyle="@style/LiqCfg_borderopacity_8"/>
 </seekbarOptions>
-<radio key="cfg_buttonink" name="@string/cfg_buttonink" defaultValue="@style/LiqCfg_buttonink_0">
-<option name="@string/cfg_buttonink_0" overlapStyle="@style/LiqCfg_buttonink_0"/>
-<option name="@string/cfg_buttonink_1" overlapStyle="@style/LiqCfg_buttonink_1"/>
-<option name="@string/cfg_buttonink_2" overlapStyle="@style/LiqCfg_buttonink_2"/>
-<option name="@string/cfg_buttonink_3" overlapStyle="@style/LiqCfg_buttonink_3"/>
-<option name="@string/cfg_buttonink_4" overlapStyle="@style/LiqCfg_buttonink_4"/>
-<option name="@string/cfg_buttonink_5" overlapStyle="@style/LiqCfg_buttonink_5"/>
-<option name="@string/cfg_buttonink_6" overlapStyle="@style/LiqCfg_buttonink_6"/>
+<radio key="v4_buttonink" name="@string/cfg_buttonink" defaultValue="@style/LiqCfg_buttonink_0">
+<option name="@string/cfg_buttonink_0" overlapStyle="@style/LiqCfg_buttonink_0" icon="@drawable/preview_ink0" iconTint="none"/>
+
+<option name="@string/cfg_buttonink_2" overlapStyle="@style/LiqCfg_buttonink_2" icon="@drawable/preview_ink2" iconTint="none"/>
+<option name="@string/cfg_buttonink_3" overlapStyle="@style/LiqCfg_buttonink_3" icon="@drawable/preview_ink3" iconTint="none"/>
+<option name="@string/cfg_buttonink_4" overlapStyle="@style/LiqCfg_buttonink_4" icon="@drawable/preview_ink4" iconTint="none"/>
+<option name="@string/cfg_buttonink_5" overlapStyle="@style/LiqCfg_buttonink_5" icon="@drawable/preview_ink5" iconTint="none"/>
+<option name="@string/cfg_buttonink_6" overlapStyle="@style/LiqCfg_buttonink_6" icon="@drawable/preview_ink6" iconTint="none"/>
 </radio>
+
+</category>
 </page>
-<page name="@string/page_wave" summary="@string/page_wave_summary">
-<seekbarOptions key="cfg_waveheight" name="@string/cfg_waveheight" defaultValue="@style/LiqCfg_waveheight_6" summary="%s">
+<page name="@string/page_wave" summary="@string/page_wave_summary" icon="@drawable/preview_page_wave" iconTint="none">
+<msg icon="@drawable/preview_page_wave" iconTint="none" line1="@string/page_wave_summary" smallLine1="@string/editor_preview_hint"/>
+<radio key="wave_color_v4" name="@string/wave_color_name" defaultValue="">
+                <option name="@string/neutral" overlapStyle="" icon="@drawable/preview_wave_neutral" iconTint="none"/>
+                <option name="@string/lavender" overlapStyle="@style/PowerLiqLavender" icon="@drawable/preview_wave_lavender" iconTint="none"/>
+                <option name="@string/mint" overlapStyle="@style/PowerLiqMint" icon="@drawable/preview_wave_mint" iconTint="none"/>
+                <option name="@string/red" overlapStyle="@style/PowerLiqRed" icon="@drawable/preview_wave_red" iconTint="none"/>
+            </radio>
+
+<seekbarOptions key="v4_waveheight" name="@string/cfg_waveheight" defaultValue="@style/LiqCfg_waveheight_6" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="12dp" overlapStyle="@style/LiqCfg_waveheight_0"/>
 <option name="15dp" overlapStyle="@style/LiqCfg_waveheight_1"/>
 <option name="18dp" overlapStyle="@style/LiqCfg_waveheight_2"/>
@@ -264,7 +261,7 @@
 <option name="45dp" overlapStyle="@style/LiqCfg_waveheight_11"/>
 <option name="48dp" overlapStyle="@style/LiqCfg_waveheight_12"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_waveposition" name="@string/cfg_waveposition" defaultValue="@style/LiqCfg_waveposition_2" summary="%s">
+<seekbarOptions key="v4_waveposition" name="@string/cfg_waveposition" defaultValue="@style/LiqCfg_waveposition_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_waveposition_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_waveposition_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_waveposition_2"/>
@@ -275,7 +272,7 @@
 <option name="14dp" overlapStyle="@style/LiqCfg_waveposition_7"/>
 <option name="16dp" overlapStyle="@style/LiqCfg_waveposition_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_wavepadding" name="@string/cfg_wavepadding" defaultValue="@style/LiqCfg_wavepadding_4" summary="%s">
+<seekbarOptions key="v4_wavepadding" name="@string/cfg_wavepadding" defaultValue="@style/LiqCfg_wavepadding_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="8dp" overlapStyle="@style/LiqCfg_wavepadding_0"/>
 <option name="12dp" overlapStyle="@style/LiqCfg_wavepadding_1"/>
 <option name="16dp" overlapStyle="@style/LiqCfg_wavepadding_2"/>
@@ -288,7 +285,7 @@
 <option name="44dp" overlapStyle="@style/LiqCfg_wavepadding_9"/>
 <option name="48dp" overlapStyle="@style/LiqCfg_wavepadding_10"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_wavebars" name="@string/cfg_wavebars" defaultValue="@style/LiqCfg_wavebars_4" summary="%s">
+<seekbarOptions key="v4_wavebars" name="@string/cfg_wavebars" defaultValue="@style/LiqCfg_wavebars_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="24" overlapStyle="@style/LiqCfg_wavebars_0"/>
 <option name="36" overlapStyle="@style/LiqCfg_wavebars_1"/>
 <option name="48" overlapStyle="@style/LiqCfg_wavebars_2"/>
@@ -299,7 +296,7 @@
 <option name="108" overlapStyle="@style/LiqCfg_wavebars_7"/>
 <option name="120" overlapStyle="@style/LiqCfg_wavebars_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_wavegap" name="@string/cfg_wavegap" defaultValue="@style/LiqCfg_wavegap_3" summary="%s">
+<seekbarOptions key="v4_wavegap" name="@string/cfg_wavegap" defaultValue="@style/LiqCfg_wavegap_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0.5dp" overlapStyle="@style/LiqCfg_wavegap_0"/>
 <option name="1dp" overlapStyle="@style/LiqCfg_wavegap_1"/>
 <option name="1.5dp" overlapStyle="@style/LiqCfg_wavegap_2"/>
@@ -308,7 +305,7 @@
 <option name="3dp" overlapStyle="@style/LiqCfg_wavegap_5"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_wavegap_6"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_wavemin" name="@string/cfg_wavemin" defaultValue="@style/LiqCfg_wavemin_1" summary="%s">
+<seekbarOptions key="v4_wavemin" name="@string/cfg_wavemin" defaultValue="@style/LiqCfg_wavemin_1" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="1dp" overlapStyle="@style/LiqCfg_wavemin_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_wavemin_1"/>
 <option name="3dp" overlapStyle="@style/LiqCfg_wavemin_2"/>
@@ -318,7 +315,7 @@
 <option name="7dp" overlapStyle="@style/LiqCfg_wavemin_6"/>
 <option name="8dp" overlapStyle="@style/LiqCfg_wavemin_7"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_timesize" name="@string/cfg_timesize" defaultValue="@style/LiqCfg_timesize_3" summary="%s">
+<seekbarOptions key="v4_timesize" name="@string/cfg_timesize" defaultValue="@style/LiqCfg_timesize_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="65%" overlapStyle="@style/LiqCfg_timesize_0"/>
 <option name="70%" overlapStyle="@style/LiqCfg_timesize_1"/>
 <option name="75%" overlapStyle="@style/LiqCfg_timesize_2"/>
@@ -328,7 +325,7 @@
 <option name="100%" overlapStyle="@style/LiqCfg_timesize_6"/>
 <option name="110%" overlapStyle="@style/LiqCfg_timesize_7"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_timeopacity" name="@string/cfg_timeopacity" defaultValue="@style/LiqCfg_timeopacity_4" summary="%s">
+<seekbarOptions key="v4_timeopacity" name="@string/cfg_timeopacity" defaultValue="@style/LiqCfg_timeopacity_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="30%" overlapStyle="@style/LiqCfg_timeopacity_0"/>
 <option name="40%" overlapStyle="@style/LiqCfg_timeopacity_1"/>
 <option name="50%" overlapStyle="@style/LiqCfg_timeopacity_2"/>
@@ -338,7 +335,7 @@
 <option name="90%" overlapStyle="@style/LiqCfg_timeopacity_6"/>
 <option name="100%" overlapStyle="@style/LiqCfg_timeopacity_7"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_timeinset" name="@string/cfg_timeinset" defaultValue="@style/LiqCfg_timeinset_7" summary="%s">
+<seekbarOptions key="v4_timeinset" name="@string/cfg_timeinset" defaultValue="@style/LiqCfg_timeinset_7" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="8dp" overlapStyle="@style/LiqCfg_timeinset_0"/>
 <option name="10dp" overlapStyle="@style/LiqCfg_timeinset_1"/>
 <option name="12dp" overlapStyle="@style/LiqCfg_timeinset_2"/>
@@ -355,9 +352,12 @@
 <option name="34dp" overlapStyle="@style/LiqCfg_timeinset_13"/>
 <option name="36dp" overlapStyle="@style/LiqCfg_timeinset_14"/>
 </seekbarOptions>
+
 </page>
-<page name="@string/page_text" summary="@string/page_text_summary">
-<seekbarOptions key="cfg_titlesize" name="@string/cfg_titlesize" defaultValue="@style/LiqCfg_titlesize_5" summary="%s">
+<page name="@string/page_text" summary="@string/page_text_summary" icon="@drawable/preview_page_text" iconTint="none">
+<msg icon="@drawable/preview_page_text" iconTint="none" line1="@string/page_text_summary" smallLine1="@string/editor_preview_hint"/>
+
+<seekbarOptions key="v4_titlesize" name="@string/cfg_titlesize" defaultValue="@style/LiqCfg_titlesize_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="75%" overlapStyle="@style/LiqCfg_titlesize_0"/>
 <option name="80%" overlapStyle="@style/LiqCfg_titlesize_1"/>
 <option name="85%" overlapStyle="@style/LiqCfg_titlesize_2"/>
@@ -368,7 +368,7 @@
 <option name="110%" overlapStyle="@style/LiqCfg_titlesize_7"/>
 <option name="115%" overlapStyle="@style/LiqCfg_titlesize_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_artistsize" name="@string/cfg_artistsize" defaultValue="@style/LiqCfg_artistsize_7" summary="%s">
+<seekbarOptions key="v4_artistsize" name="@string/cfg_artistsize" defaultValue="@style/LiqCfg_artistsize_7" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="65%" overlapStyle="@style/LiqCfg_artistsize_0"/>
 <option name="70%" overlapStyle="@style/LiqCfg_artistsize_1"/>
 <option name="75%" overlapStyle="@style/LiqCfg_artistsize_2"/>
@@ -379,7 +379,7 @@
 <option name="100%" overlapStyle="@style/LiqCfg_artistsize_7"/>
 <option name="105%" overlapStyle="@style/LiqCfg_artistsize_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_titleopacity" name="@string/cfg_titleopacity" defaultValue="@style/LiqCfg_titleopacity_5" summary="%s">
+<seekbarOptions key="v4_titleopacity" name="@string/cfg_titleopacity" defaultValue="@style/LiqCfg_titleopacity_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="50%" overlapStyle="@style/LiqCfg_titleopacity_0"/>
 <option name="60%" overlapStyle="@style/LiqCfg_titleopacity_1"/>
 <option name="70%" overlapStyle="@style/LiqCfg_titleopacity_2"/>
@@ -387,7 +387,7 @@
 <option name="90%" overlapStyle="@style/LiqCfg_titleopacity_4"/>
 <option name="100%" overlapStyle="@style/LiqCfg_titleopacity_5"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_artistopacity" name="@string/cfg_artistopacity" defaultValue="@style/LiqCfg_artistopacity_4" summary="%s">
+<seekbarOptions key="v4_artistopacity" name="@string/cfg_artistopacity" defaultValue="@style/LiqCfg_artistopacity_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="30%" overlapStyle="@style/LiqCfg_artistopacity_0"/>
 <option name="40%" overlapStyle="@style/LiqCfg_artistopacity_1"/>
 <option name="50%" overlapStyle="@style/LiqCfg_artistopacity_2"/>
@@ -397,7 +397,7 @@
 <option name="90%" overlapStyle="@style/LiqCfg_artistopacity_6"/>
 <option name="100%" overlapStyle="@style/LiqCfg_artistopacity_7"/>
 </seekbarOptions>
-<radio key="cfg_font" name="@string/cfg_font" defaultValue="@style/LiqCfg_font_0">
+<radio key="v4_font" name="@string/cfg_font" defaultValue="@style/LiqCfg_font_0">
 <option name="@string/cfg_font_0" overlapStyle="@style/LiqCfg_font_0"/>
 <option name="@string/cfg_font_1" overlapStyle="@style/LiqCfg_font_1"/>
 <option name="@string/cfg_font_2" overlapStyle="@style/LiqCfg_font_2"/>
@@ -405,18 +405,26 @@
 <option name="@string/cfg_font_4" overlapStyle="@style/LiqCfg_font_4"/>
 <option name="@string/cfg_font_5" overlapStyle="@style/LiqCfg_font_5"/>
 </radio>
-<radio key="cfg_titleweight" name="@string/cfg_titleweight" defaultValue="@style/LiqCfg_titleweight_1">
+<radio key="v4_titleweight" name="@string/cfg_titleweight" defaultValue="@style/LiqCfg_titleweight_1">
 <option name="@string/cfg_titleweight_0" overlapStyle="@style/LiqCfg_titleweight_0"/>
 <option name="@string/cfg_titleweight_1" overlapStyle="@style/LiqCfg_titleweight_1"/>
 </radio>
-<radio key="cfg_menubg" name="@string/cfg_menubg" defaultValue="@style/LiqCfg_menubg_0">
+<radio key="v4_menubg" name="@string/cfg_menubg" defaultValue="@style/LiqCfg_menubg_0">
 <option name="@string/cfg_menubg_0" overlapStyle="@style/LiqCfg_menubg_0"/>
 <option name="@string/cfg_menubg_1" overlapStyle="@style/LiqCfg_menubg_1"/>
 <option name="@string/cfg_menubg_2" overlapStyle="@style/LiqCfg_menubg_2"/>
 </radio>
+
 </page>
-<page name="@string/page_nav" summary="@string/page_nav_summary">
-<seekbarOptions key="cfg_navsize" name="@string/cfg_navsize" defaultValue="@style/LiqCfg_navsize_2" summary="%s">
+<page name="@string/page_nav" summary="@string/page_nav_summary" icon="@drawable/preview_page_nav" iconTint="none">
+<msg icon="@drawable/preview_page_nav" iconTint="none" line1="@string/page_nav_summary" smallLine1="@string/editor_preview_hint"/>
+<radio key="nav_panel_v4" name="@string/nav_panel_name" defaultValue="">
+                <option name="@string/glass_clear" overlapStyle="" icon="@drawable/preview_panel_glass_clear" iconTint="none"/>
+                <option name="@string/glass_frost" overlapStyle="@style/PowerLiqFrost" icon="@drawable/preview_panel_glass_frost" iconTint="none"/>
+                <option name="@string/glass_dark" overlapStyle="@style/PowerLiqDeep" icon="@drawable/preview_panel_glass_dark" iconTint="none"/>
+            </radio>
+
+<seekbarOptions key="v4_navsize" name="@string/cfg_navsize" defaultValue="@style/LiqCfg_navsize_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="16dp" overlapStyle="@style/LiqCfg_navsize_0"/>
 <option name="18dp" overlapStyle="@style/LiqCfg_navsize_1"/>
 <option name="20dp" overlapStyle="@style/LiqCfg_navsize_2"/>
@@ -427,7 +435,7 @@
 <option name="30dp" overlapStyle="@style/LiqCfg_navsize_7"/>
 <option name="32dp" overlapStyle="@style/LiqCfg_navsize_8"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_navinset" name="@string/cfg_navinset" defaultValue="@style/LiqCfg_navinset_4" summary="%s">
+<seekbarOptions key="v4_navinset" name="@string/cfg_navinset" defaultValue="@style/LiqCfg_navinset_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_navinset_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_navinset_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_navinset_2"/>
@@ -444,7 +452,7 @@
 <option name="26dp" overlapStyle="@style/LiqCfg_navinset_13"/>
 <option name="28dp" overlapStyle="@style/LiqCfg_navinset_14"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_navbottom" name="@string/cfg_navbottom" defaultValue="@style/LiqCfg_navbottom_3" summary="%s">
+<seekbarOptions key="v4_navbottom" name="@string/cfg_navbottom" defaultValue="@style/LiqCfg_navbottom_3" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_navbottom_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_navbottom_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_navbottom_2"/>
@@ -456,7 +464,7 @@
 <option name="16dp" overlapStyle="@style/LiqCfg_navbottom_8"/>
 <option name="18dp" overlapStyle="@style/LiqCfg_navbottom_9"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_navradius" name="@string/cfg_navradius" defaultValue="@style/LiqCfg_navradius_23" summary="%s">
+<seekbarOptions key="v4_navradius" name="@string/cfg_navradius" defaultValue="@style/LiqCfg_navradius_23" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_navradius_0"/>
 <option name="1dp" overlapStyle="@style/LiqCfg_navradius_1"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_navradius_2"/>
@@ -491,17 +499,20 @@
 <option name="31dp" overlapStyle="@style/LiqCfg_navradius_31"/>
 <option name="32dp" overlapStyle="@style/LiqCfg_navradius_32"/>
 </seekbarOptions>
-<radio key="cfg_navcolor" name="@string/cfg_navcolor" defaultValue="@style/LiqCfg_navcolor_0">
-<option name="@string/cfg_navcolor_0" overlapStyle="@style/LiqCfg_navcolor_0"/>
-<option name="@string/cfg_navcolor_1" overlapStyle="@style/LiqCfg_navcolor_1"/>
-<option name="@string/cfg_navcolor_2" overlapStyle="@style/LiqCfg_navcolor_2"/>
-<option name="@string/cfg_navcolor_3" overlapStyle="@style/LiqCfg_navcolor_3"/>
-<option name="@string/cfg_navcolor_4" overlapStyle="@style/LiqCfg_navcolor_4"/>
-<option name="@string/cfg_navcolor_5" overlapStyle="@style/LiqCfg_navcolor_5"/>
+<radio key="v4_navcolor" name="@string/cfg_navcolor" defaultValue="@style/LiqCfg_navcolor_0">
+<option name="@string/cfg_navcolor_0" overlapStyle="@style/LiqCfg_navcolor_0" icon="@drawable/preview_nav0" iconTint="none"/>
+<option name="@string/cfg_navcolor_1" overlapStyle="@style/LiqCfg_navcolor_1" icon="@drawable/preview_nav1" iconTint="none"/>
+<option name="@string/cfg_navcolor_2" overlapStyle="@style/LiqCfg_navcolor_2" icon="@drawable/preview_nav2" iconTint="none"/>
+<option name="@string/cfg_navcolor_3" overlapStyle="@style/LiqCfg_navcolor_3" icon="@drawable/preview_nav3" iconTint="none"/>
+<option name="@string/cfg_navcolor_4" overlapStyle="@style/LiqCfg_navcolor_4" icon="@drawable/preview_nav4" iconTint="none"/>
+<option name="@string/cfg_navcolor_5" overlapStyle="@style/LiqCfg_navcolor_5" icon="@drawable/preview_nav5" iconTint="none"/>
 </radio>
+
 </page>
-<page name="@string/page_background" summary="@string/page_background_summary">
-<seekbarOptions key="cfg_blurintensity" name="@string/cfg_blurintensity" defaultValue="@style/LiqCfg_blurintensity_2" summary="%s">
+<page name="@string/page_background" summary="@string/page_background_summary" icon="@drawable/preview_page_background" iconTint="none">
+<msg icon="@drawable/preview_page_background" iconTint="none" line1="@string/page_background_summary" smallLine1="@string/editor_preview_hint"/>
+
+<seekbarOptions key="v4_blurintensity" name="@string/cfg_blurintensity" defaultValue="@style/LiqCfg_blurintensity_2" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0.5" overlapStyle="@style/LiqCfg_blurintensity_0"/>
 <option name="0.75" overlapStyle="@style/LiqCfg_blurintensity_1"/>
 <option name="1" overlapStyle="@style/LiqCfg_blurintensity_2"/>
@@ -511,7 +522,7 @@
 <option name="2" overlapStyle="@style/LiqCfg_blurintensity_6"/>
 <option name="2.5" overlapStyle="@style/LiqCfg_blurintensity_7"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_blursaturation" name="@string/cfg_blursaturation" defaultValue="@style/LiqCfg_blursaturation_4" summary="%s">
+<seekbarOptions key="v4_blursaturation" name="@string/cfg_blursaturation" defaultValue="@style/LiqCfg_blursaturation_4" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0" overlapStyle="@style/LiqCfg_blursaturation_0"/>
 <option name="0.5" overlapStyle="@style/LiqCfg_blursaturation_1"/>
 <option name="1" overlapStyle="@style/LiqCfg_blursaturation_2"/>
@@ -521,7 +532,7 @@
 <option name="2.25" overlapStyle="@style/LiqCfg_blursaturation_6"/>
 <option name="2.5" overlapStyle="@style/LiqCfg_blursaturation_7"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_blurdarken" name="@string/cfg_blurdarken" defaultValue="@style/LiqCfg_blurdarken_5" summary="%s">
+<seekbarOptions key="v4_blurdarken" name="@string/cfg_blurdarken" defaultValue="@style/LiqCfg_blurdarken_5" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0.25" overlapStyle="@style/LiqCfg_blurdarken_0"/>
 <option name="0.4" overlapStyle="@style/LiqCfg_blurdarken_1"/>
 <option name="0.55" overlapStyle="@style/LiqCfg_blurdarken_2"/>
@@ -529,17 +540,13 @@
 <option name="0.85" overlapStyle="@style/LiqCfg_blurdarken_4"/>
 <option name="1" overlapStyle="@style/LiqCfg_blurdarken_5"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_blurlight" name="@string/cfg_blurlight" defaultValue="@style/LiqCfg_blurlight_4" summary="%s">
-<option name="0.25" overlapStyle="@style/LiqCfg_blurlight_0"/>
-<option name="0.4" overlapStyle="@style/LiqCfg_blurlight_1"/>
-<option name="0.55" overlapStyle="@style/LiqCfg_blurlight_2"/>
-<option name="0.7" overlapStyle="@style/LiqCfg_blurlight_3"/>
-<option name="0.85" overlapStyle="@style/LiqCfg_blurlight_4"/>
-<option name="1" overlapStyle="@style/LiqCfg_blurlight_5"/>
-</seekbarOptions>
+
+
 </page>
-<page name="@string/page_library" summary="@string/page_library_summary">
-<seekbarOptions key="cfg_minicorner" name="@string/cfg_minicorner" defaultValue="@style/LiqCfg_minicorner_6" summary="%s">
+<page name="@string/page_library" summary="@string/page_library_summary" icon="@drawable/preview_page_library" iconTint="none">
+<msg icon="@drawable/preview_page_library" iconTint="none" line1="@string/page_library_summary" smallLine1="@string/editor_preview_hint"/>
+
+<seekbarOptions key="v4_minicorner" name="@string/cfg_minicorner" defaultValue="@style/LiqCfg_minicorner_6" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_minicorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_minicorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_minicorner_2"/>
@@ -554,7 +561,7 @@
 <option name="22dp" overlapStyle="@style/LiqCfg_minicorner_11"/>
 <option name="24dp" overlapStyle="@style/LiqCfg_minicorner_12"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_popupcorner" name="@string/cfg_popupcorner" defaultValue="@style/LiqCfg_popupcorner_11" summary="%s">
+<seekbarOptions key="v4_popupcorner" name="@string/cfg_popupcorner" defaultValue="@style/LiqCfg_popupcorner_11" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_popupcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_popupcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_popupcorner_2"/>
@@ -573,7 +580,7 @@
 <option name="30dp" overlapStyle="@style/LiqCfg_popupcorner_15"/>
 <option name="32dp" overlapStyle="@style/LiqCfg_popupcorner_16"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_searchcorner" name="@string/cfg_searchcorner" defaultValue="@style/LiqCfg_searchcorner_12" summary="%s">
+<seekbarOptions key="v4_searchcorner" name="@string/cfg_searchcorner" defaultValue="@style/LiqCfg_searchcorner_12" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_searchcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_searchcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_searchcorner_2"/>
@@ -592,7 +599,7 @@
 <option name="30dp" overlapStyle="@style/LiqCfg_searchcorner_15"/>
 <option name="32dp" overlapStyle="@style/LiqCfg_searchcorner_16"/>
 </seekbarOptions>
-<seekbarOptions key="cfg_genericcorner" name="@string/cfg_genericcorner" defaultValue="@style/LiqCfg_genericcorner_8" summary="%s">
+<seekbarOptions key="v4_genericcorner" name="@string/cfg_genericcorner" defaultValue="@style/LiqCfg_genericcorner_8" summary="%s" leftLabel="@string/preview_less" rightLabel="@string/preview_more">
 <option name="0dp" overlapStyle="@style/LiqCfg_genericcorner_0"/>
 <option name="2dp" overlapStyle="@style/LiqCfg_genericcorner_1"/>
 <option name="4dp" overlapStyle="@style/LiqCfg_genericcorner_2"/>
@@ -609,13 +616,14 @@
 <option name="26dp" overlapStyle="@style/LiqCfg_genericcorner_13"/>
 <option name="28dp" overlapStyle="@style/LiqCfg_genericcorner_14"/>
 </seekbarOptions>
-<radio key="cfg_libbg" name="@string/cfg_libbg" defaultValue="@style/LiqCfg_libbg_0">
-<option name="@string/cfg_libbg_0" overlapStyle="@style/LiqCfg_libbg_0"/>
-<option name="@string/cfg_libbg_1" overlapStyle="@style/LiqCfg_libbg_1"/>
-<option name="@string/cfg_libbg_2" overlapStyle="@style/LiqCfg_libbg_2"/>
-<option name="@string/cfg_libbg_3" overlapStyle="@style/LiqCfg_libbg_3"/>
-<option name="@string/cfg_libbg_4" overlapStyle="@style/LiqCfg_libbg_4"/>
+<radio key="v4_libbg" name="@string/cfg_libbg" defaultValue="@style/LiqCfg_libbg_0">
+<option name="@string/cfg_libbg_0" overlapStyle="@style/LiqCfg_libbg_0" icon="@drawable/preview_lib0" iconTint="none"/>
+<option name="@string/cfg_libbg_1" overlapStyle="@style/LiqCfg_libbg_1" icon="@drawable/preview_lib1" iconTint="none"/>
+<option name="@string/cfg_libbg_2" overlapStyle="@style/LiqCfg_libbg_2" icon="@drawable/preview_lib2" iconTint="none"/>
+<option name="@string/cfg_libbg_3" overlapStyle="@style/LiqCfg_libbg_3" icon="@drawable/preview_lib3" iconTint="none"/>
+<option name="@string/cfg_libbg_4" overlapStyle="@style/LiqCfg_libbg_4" icon="@drawable/preview_lib4" iconTint="none"/>
 </radio>
+
 </page>
 </skin>
 </skins>

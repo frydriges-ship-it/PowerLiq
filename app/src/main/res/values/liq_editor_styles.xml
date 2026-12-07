@@ -743,11 +743,6 @@
 <item name="liq_button_mid">#00000000</item>
 <item name="liq_button_end">#00000000</item>
 </style>
-<style name="LiqCfg_buttonfill_4" parent="">
-<item name="liq_button_top">#FFF2F2F2</item>
-<item name="liq_button_mid">#FFE0E0E0</item>
-<item name="liq_button_end">#FFD0D0D0</item>
-</style>
 <style name="LiqCfg_buttonborder_0" parent="">
 <item name="liq_button_border">0dp</item>
 </style>
@@ -789,9 +784,6 @@
 </style>
 <style name="LiqCfg_buttonink_0" parent="">
 <item name="liq_button_ink">#FFF7F7F7</item>
-</style>
-<style name="LiqCfg_buttonink_1" parent="">
-<item name="liq_button_ink">#FF101014</item>
 </style>
 <style name="LiqCfg_buttonink_2" parent="">
 <item name="liq_button_ink">#FFB9C1CB</item>

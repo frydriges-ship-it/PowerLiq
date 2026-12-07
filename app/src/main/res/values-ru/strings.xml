@@ -1,5 +1,5 @@
 <resources>
-<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Полупрозрачное стекло, скруглённые обложки и холодные акценты.</string>
+<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Единый тёмный интерфейс, визуальные варианты и точная настройка элементов.</string>
 <string name="glass">Жидкое стекло</string><string name="glass_density">Плотность стекла</string><string name="glass_clear">Без фона</string><string name="glass_frost">Матовое</string><string name="glass_dark">Тёмное</string><string name="accent">Цвет акцента</string><string name="ice">Ледяной</string><string name="lavender">Лавандовый</string><string name="mint">Мятный</string><string name="simple_seek">Обычная шкала прогресса</string><string name="alternative">Названия под обложкой</string>
 <string name="layout_section">Компоновка плеера</string>
 <string name="layout_mode">Вид плеера</string>
@@ -107,4 +107,13 @@
 <string name="cfg_libbg_2">Графит</string>
 <string name="cfg_libbg_3">Полночь</string>
 <string name="cfg_libbg_4">Тёплый тёмный</string>
+<string name="editor_intro">Единый тёмный интерфейс. Выбери нужный элемент для настройки.</string>
+<string name="editor_preview_hint">Значки показывают вариант. Чтобы увидеть результат на плеере, вернись на главный экран.</string>
+<string name="nav_panel_name">Материал нижней панели</string>
+<string name="wave_color_name">Цвет звуковой волны</string>
+<string name="preview_smaller">Меньше</string>
+<string name="preview_larger">Больше</string>
+<string name="preview_less">Меньше</string>
+<string name="preview_more">Больше</string>
+<string name="transport_material">Форма и материал</string>
 </resources>

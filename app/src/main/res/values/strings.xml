@@ -1,5 +1,5 @@
 <resources>
-<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Translucent glass surfaces, rounded artwork and icy accents.</string>
+<string name="skin_name">PowerLiq · Liquid Glass</string><string name="skin_author">PowerLiq</string><string name="skin_description">Unified dark player, visual choices and granular controls.</string>
 <string name="glass">Liquid Glass</string><string name="glass_density">Glass density</string><string name="glass_clear">No background</string><string name="glass_frost">Frosted</string><string name="glass_dark">Deep</string><string name="accent">Accent</string><string name="ice">Ice blue</string><string name="lavender">Lavender</string><string name="mint">Mint</string><string name="simple_seek">Simple progress bar</string><string name="alternative">Track labels below cover</string>
 <string name="layout_section">Player layout</string>
 <string name="layout_mode">Player layout</string>
@@ -107,4 +107,13 @@
 <string name="cfg_libbg_2">Graphite</string>
 <string name="cfg_libbg_3">Midnight</string>
 <string name="cfg_libbg_4">Warm dark</string>
+<string name="editor_intro">One dark player layout. Select a section to customize it.</string>
+<string name="editor_preview_hint">Icons show the option; return to the player to see the actual result.</string>
+<string name="nav_panel_name">Navigation panel material</string>
+<string name="wave_color_name">Waveform color</string>
+<string name="preview_smaller">Smaller</string>
+<string name="preview_larger">Larger</string>
+<string name="preview_less">Less</string>
+<string name="preview_more">More</string>
+<string name="transport_material">Shape and material</string>
 </resources>

@@ -34,33 +34,53 @@ jobs:
         run: |
           test -f "$ANDROID_HOME/platforms/android-35/android.jar"
           test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
+      - name: Restore resource IDs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f stable-ids.txt ]; then
+            tag=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(any(.assets[]?; .name == "powerliq-resource-ids.txt"))][0].tag_name // empty')
+            if [ -n "$tag" ]; then
+              gh release download "$tag" --pattern powerliq-resource-ids.txt --output stable-ids.txt
+            fi
+          fi
       - name: Configure signing
         env:
+          SIGNING: ${{ secrets.POWERLIQ_SIGNING }}
           PRIVATE_KEY: ${{ secrets.POWERLIQ_KEYSTORE_BASE64 }}
           PRIVATE_PASSWORD: ${{ secrets.POWERLIQ_STORE_PASSWORD }}
         run: |
+          if [ -n "$SIGNING" ]; then
+            PRIVATE_PASSWORD="${SIGNING%%:*}"
+            PRIVATE_KEY="${SIGNING#*:}"
+            echo "::add-mask::$PRIVATE_PASSWORD"
+            echo "::add-mask::$PRIVATE_KEY"
+          fi
           if [ -n "$PRIVATE_KEY" ] && [ -n "$PRIVATE_PASSWORD" ]; then
             printf '%s' "$PRIVATE_KEY" | base64 --decode > "$RUNNER_TEMP/powerliq.jks"
             echo "POWERLIQ_KEYSTORE=$RUNNER_TEMP/powerliq.jks" >> "$GITHUB_ENV"
             echo "POWERLIQ_STORE_PASSWORD=$PRIVATE_PASSWORD" >> "$GITHUB_ENV"
+            echo "POWERLIQ_SIGNED=true" >> "$GITHUB_ENV"
           else
-            echo "::warning::Preview build uses an ephemeral debug certificate; updates may require reinstalling the skin."
+            echo "::warning::Permanent signing secret is missing. Build artifact is for testing only; no release will be published."
+            echo "POWERLIQ_SIGNED=false" >> "$GITHUB_ENV"
           fi
       - name: Compile
         run: gradle :app:assembleDebug --stacktrace
       - name: Verify signature
         run: |
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose app/build/outputs/apk/debug/app-debug.apk
-          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.3.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk PowerLiq-0.4.0.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: PowerLiq-0.3.0
+          name: PowerLiq-0.4.0
           path: |
-            PowerLiq-0.3.0.apk
+            PowerLiq-0.4.0.apk
             powerliq-resource-ids.txt
       - name: Publish preview
+        if: env.POWERLIQ_SIGNED == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="preview-0.3.0-${GITHUB_RUN_NUMBER}"
-          gh release create "$TAG" PowerLiq-0.3.0.apk --target "$GITHUB_SHA" --title "PowerLiq 0.3.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Native granular editor: artwork, transport, waveform, text, navigation, background and library. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Preview APK may use a temporary debug signature." --prerelease
+          TAG="preview-0.4.0-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" PowerLiq-0.4.0.apk powerliq-resource-ids.txt --target "$GITHUB_SHA" --title "PowerLiq 0.4.0 · Preview #${GITHUB_RUN_NUMBER}" --notes "Experimental skin for Poweramp build 1025. Unified dark layout, visual option previews, synchronized animation geometry. Install and select PowerLiq in Poweramp skin settings. Not device-tested. Signed using the persistent project key." --prerelease

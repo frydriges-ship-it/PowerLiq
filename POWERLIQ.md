@@ -13,3 +13,6 @@ Reference-inspired layout: compact waveform near artwork, independent transport 
 
 ## 0.3.0
 Native granular editor, independent controls across seven pages. Reference-only geometry options retain the 0.2 layout. Glass is gradient-based. Resource IDs emitted with the build for future pinning. Device verification required; overlapping controls are possible at extreme sizes. The settings architecture is independently implemented using the official SDK; no assets or code from other commercial skins are included.
+
+## 0.4.0
+Single dark reference layout; obsolete layout overlays and conflicting white fill/black icon choices removed. Grouped native settings with page icons and option swatches; preview icons are static, not a live player. Align play/pause geometry and keep transport visible during seeking; device animation verification pending. Permanent signing requires Actions secret POWERLIQ_SIGNING in password:base64-keystore format (or existing two-secret setup). Unsigned-key builds are test artifacts only. Resource IDs are attached to signed releases and restored in subsequent builds. A one-time reinstall is needed to switch from ephemeral signing.

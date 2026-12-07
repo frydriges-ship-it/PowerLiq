@@ -6,8 +6,8 @@ android {
         applicationId 'com.powerliq.poweramp.v3.skins.liquid'
         minSdk 23
         targetSdk 32
-        versionCode 4
-        versionName '0.3.0'
+        versionCode 5
+        versionName '0.4.0'
     }
     androidResources {
         def ref = rootProject.file('sdk/Poweramp-build-1007-resources.zip')
