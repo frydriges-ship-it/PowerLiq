@@ -75,6 +75,33 @@ jobs:
           fi
       - name: Fetch pinned OFL fonts
         run: bash scripts/fetch-fonts.sh
+      - name: Validate native skin option references
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          res = Path('app/src/main/res')
+          styles = set()
+          for f in (res / 'values').glob('*.xml'):
+              for el in ET.parse(f).getroot().findall('style'):
+                  name = el.attrib['name']
+                  assert name not in styles, f'Duplicate style: {name}'
+                  styles.add(name)
+          keys = set()
+          for control in ET.parse(res / 'xml/skins.xml').getroot().iter():
+              key = control.get('key')
+              if key:
+                  assert key not in keys, f'Duplicate option key: {key}'
+                  keys.add(key)
+              refs = [el.get('overlapStyle') for el in control.findall('option')]
+              default = control.get('defaultValue')
+              if default and refs:
+                  assert default in refs, f'Invalid default: {key}'
+              for ref in refs:
+                  if ref and ref.startswith('@style/'):
+                      assert ref[7:] in styles, f'Missing style: {ref}'
+          print(f'Validated {len(keys)} controls and {len(styles)} styles')
+          PY
       - name: Compile
         run: gradle :app:assembleDebug --stacktrace
       - name: Verify signature
